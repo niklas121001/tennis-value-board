@@ -1,18 +1,18 @@
 {
  "hinweis": "Demo: Partien und Quoten aus dem aktuellen DASHBOARD der Excel. Live-Daten nach Einrichtung des OddsPapi-Keys.",
- "elo_update": "2026-11-29T13:45Z",
- "quoten_update": "2026-11-29T13:46:14Z",
+ "elo_update": "2026-11-29T15:45Z",
+ "quoten_update": "2026-11-29T15:46:15Z",
  "quoten_hinweis": null,
  "kontingent": {
-  "verbraucht": 197,
+  "verbraucht": 200,
   "limit": 250
  },
  "unbekannte_namen": [],
  "buchmacher_fehlen": [],
  "abdeckung": {},
  "historisch": {
-  "partien": 100,
-  "mit_quote": 40,
+  "partien": 86,
+  "mit_quote": 56,
   "mit_pinnacle": 0,
   "fehler": 5,
   "fehler_beispiele": [
@@ -20,9 +20,9 @@
   ]
  },
  "pin_schluss": {
-  "stand": "2026-11-29T13:48Z",
-  "abgerufen": 2,
-  "offen": 47,
+  "stand": "2026-11-29T15:50Z",
+  "abgerufen": 0,
+  "offen": 50,
   "fehler": 6,
   "fehler_beispiele": [
    "OddsPapi historical-odds: HTTP 403 – {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are only "
