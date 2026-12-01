@@ -6277,7 +6277,7 @@
 "hL": "US",
 "aL": "BG",
 "hR": null,
-"aR": 1360,
+"aR": 1358,
 "st": "finished",
 "desc": "Ended",
 "w": 2,
@@ -6307,7 +6307,7 @@
 "aId": 455675,
 "hL": "CZ",
 "aL": "GR",
-"hR": 1053,
+"hR": 1050,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -6339,7 +6339,7 @@
 "hL": "GR",
 "aL": "GR",
 "hR": null,
-"aR": 1378,
+"aR": 1376,
 "st": "finished",
 "desc": "Ended",
 "w": 2,
@@ -6560,7 +6560,7 @@
 "hL": "US",
 "aL": "ES",
 "hR": null,
-"aR": 1061,
+"aR": 1240,
 "st": "finished",
 "desc": "Ended",
 "w": 2,
@@ -6594,7 +6594,7 @@
 "aId": 935231,
 "hL": "ES",
 "aL": "GR",
-"hR": 607,
+"hR": 611,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -6625,8 +6625,8 @@
 "aId": 215346,
 "hL": "IT",
 "aL": "HR",
-"hR": 797,
-"aR": 1486,
+"hR": 795,
+"aR": 1473,
 "st": "finished",
 "desc": "Ended",
 "w": 1,
@@ -6754,7 +6754,7 @@
 "hL": "IT",
 "aL": "IT",
 "hR": null,
-"aR": 1426,
+"aR": 1424,
 "st": "finished",
 "desc": "Ended",
 "w": 2,
@@ -6784,7 +6784,7 @@
 "aId": 95939,
 "hL": "FR",
 "aL": "GB",
-"hR": 698,
+"hR": 671,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -6815,7 +6815,7 @@
 "aId": 447335,
 "hL": "US",
 "aL": "ES",
-"hR": 711,
+"hR": 680,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -6846,8 +6846,8 @@
 "aId": 298051,
 "hL": "IT",
 "aL": "GB",
-"hR": 1417,
-"aR": 1293,
+"hR": 1418,
+"aR": 1295,
 "st": "finished",
 "desc": "Ended",
 "w": 1,
@@ -6877,7 +6877,7 @@
 "aId": 291010,
 "hL": "IT",
 "aL": "IT",
-"hR": 852,
+"hR": 853,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -6912,8 +6912,8 @@
 "aId": 493425,
 "hL": "RU",
 "aL": "ES",
-"hR": 902,
-"aR": null,
+"hR": 906,
+"aR": 1425,
 "st": "finished",
 "desc": "Ended",
 "w": 1,
@@ -7119,7 +7119,7 @@
 "hL": "EG",
 "aL": "EG",
 "hR": null,
-"aR": 1085,
+"aR": 1062,
 "st": "finished",
 "desc": "Ended",
 "w": 1,
@@ -7296,8 +7296,8 @@
 },
 "17654313": {
 "id": 17654313,
-"start": "2026-12-01T11:15:00Z",
-"min": null,
+"start": "2026-12-01T11:45:00Z",
+"min": 50,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
 "belag": "hard",
@@ -7310,15 +7310,24 @@
 "aL": "US",
 "hR": 593,
 "aR": 335,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Retired",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+2
+],
+[
+4,
+1
+]
+]
 },
 "17654317": {
 "id": 17654317,
-"start": "2026-12-01T12:20:00Z",
+"start": "2026-12-01T14:20:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -7341,7 +7350,7 @@
 "17654311": {
 "id": 17654311,
 "start": "2026-12-01T10:00:00Z",
-"min": null,
+"min": 65,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
 "belag": "hard",
@@ -7354,21 +7363,25 @@
 "aL": "NL",
 "hR": 391,
 "aR": 299,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
 "satz": [
 [
 3,
-5
+6
+],
+[
+2,
+6
 ]
 ]
 },
 "17654310": {
 "id": 17654310,
-"start": "2026-12-01T11:10:00Z",
-"min": null,
+"start": "2026-12-01T12:40:00Z",
+"min": 57,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
 "belag": "hard",
@@ -7381,15 +7394,24 @@
 "aL": "IT",
 "hR": 472,
 "aR": 383,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+2
+],
+[
+6,
+1
+]
+]
 },
 "17654319": {
 "id": 17654319,
-"start": "2026-12-01T11:20:00Z",
+"start": "2026-12-01T13:45:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -7433,7 +7455,7 @@
 },
 "17654314": {
 "id": 17654314,
-"start": "2026-12-01T11:10:00Z",
+"start": "2026-12-01T11:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -7447,15 +7469,28 @@
 "aL": "IT",
 "hR": 409,
 "aR": 519,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "3rd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+4
+],
+[
+4,
+6
+],
+[
+2,
+2
+]
+]
 },
 "17654316": {
 "id": 17654316,
-"start": "2026-12-01T13:20:00Z",
+"start": "2026-12-01T15:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -7477,7 +7512,7 @@
 },
 "17654320": {
 "id": 17654320,
-"start": "2026-12-01T12:10:00Z",
+"start": "2026-12-01T14:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -7499,7 +7534,7 @@
 },
 "17654309": {
 "id": 17654309,
-"start": "2026-12-01T11:00:00Z",
+"start": "2026-12-01T12:45:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -7513,15 +7548,24 @@
 "aL": "RO",
 "hR": 401,
 "aR": 289,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+2
+],
+[
+2,
+2
+]
+]
 },
 "17654312": {
 "id": 17654312,
-"start": "2026-12-01T11:00:00Z",
+"start": "2026-12-01T11:35:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -7535,11 +7579,24 @@
 "aL": "GR",
 "hR": 363,
 "aR": 533,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "3rd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+1,
+6
+],
+[
+6,
+4
+],
+[
+5,
+4
+]
+]
 },
 "17654290": {
 "id": 17654290,
@@ -7587,7 +7644,7 @@
 "hL": "GR",
 "aL": "IT",
 "hR": null,
-"aR": 1151,
+"aR": 1145,
 "st": "finished",
 "desc": "Ended",
 "w": 2,
@@ -7636,7 +7693,7 @@
 },
 "17654334": {
 "id": 17654334,
-"start": "2026-12-01T13:10:00Z",
+"start": "2026-12-01T13:45:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
@@ -7658,7 +7715,7 @@
 },
 "17654339": {
 "id": 17654339,
-"start": "2026-12-01T10:50:00Z",
+"start": "2026-12-01T12:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
@@ -7672,11 +7729,20 @@
 "aL": "NL",
 "hR": 547,
 "aR": 443,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+4
+],
+[
+2,
+3
+]
+]
 },
 "17654335": {
 "id": 17654335,
@@ -7724,7 +7790,7 @@
 },
 "17654193": {
 "id": 17654193,
-"start": "2026-12-01T12:00:00Z",
+"start": "2026-12-01T12:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
@@ -7738,11 +7804,20 @@
 "aL": "DE",
 "hR": 638,
 "aR": 448,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+1
+],
+[
+4,
+3
+]
+]
 },
 "17654337": {
 "id": 17654337,
@@ -7768,7 +7843,7 @@
 },
 "17654340": {
 "id": 17654340,
-"start": "2026-12-01T12:00:00Z",
+"start": "2026-12-01T13:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
@@ -8956,7 +9031,7 @@
 "17654405": {
 "id": 17654405,
 "start": "2026-12-01T10:00:00Z",
-"min": null,
+"min": 88,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
@@ -8969,14 +9044,18 @@
 "aL": "JP",
 "hR": 264,
 "aR": 469,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
 "satz": [
 [
-2,
-5
+3,
+6
+],
+[
+4,
+6
 ]
 ]
 },
@@ -9066,7 +9145,7 @@
 },
 "17654413": {
 "id": 17654413,
-"start": "2026-12-01T13:30:00Z",
+"start": "2026-12-01T14:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -9260,7 +9339,7 @@
 "17655013": {
 "id": 17655013,
 "start": "2026-12-01T11:20:00Z",
-"min": null,
+"min": 131,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
@@ -9273,11 +9352,24 @@
 "aL": "GB",
 "hR": 502,
 "aR": 369,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+2,
+6
+],
+[
+6,
+4
+]
+]
 },
 "17655017": {
 "id": 17655017,
@@ -9417,8 +9509,8 @@
 },
 "17655012": {
 "id": 17655012,
-"start": "2026-12-01T10:10:00Z",
-"min": null,
+"start": "2026-12-01T10:45:00Z",
+"min": 99,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
@@ -9431,15 +9523,24 @@
 "aL": "EG",
 "hR": 465,
 "aR": 1020,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+7,
+5
+],
+[
+6,
+3
+]
+]
 },
 "17655015": {
 "id": 17655015,
-"start": "2026-12-01T13:10:00Z",
+"start": "2026-12-01T13:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
@@ -9462,7 +9563,7 @@
 "17655018": {
 "id": 17655018,
 "start": "2026-12-01T09:00:00Z",
-"min": null,
+"min": 89,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
@@ -9475,15 +9576,24 @@
 "aL": "NO",
 "hR": 272,
 "aR": 532,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+1,
+6
+],
+[
+6,
+7
+]
+]
 },
 "17655014": {
 "id": 17655014,
-"start": "2026-12-01T12:00:00Z",
+"start": "2026-12-01T12:45:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
@@ -9497,11 +9607,20 @@
 "aL": "CZ",
 "hR": 648,
 "aR": 656,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+2,
+5
+],
+[
+0,
+5
+]
+]
 },
 "17656020": {
 "id": 17656020,
@@ -10088,7 +10207,7 @@
 "17657752": {
 "id": 17657752,
 "start": "2026-12-01T10:00:00Z",
-"min": null,
+"min": 162,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece, Qualifying",
 "belag": "hard",
@@ -10101,9 +10220,9 @@
 "aL": "GR",
 "hR": 795,
 "aR": 1376,
-"st": "inprogress",
-"desc": "3rd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Qualification Final",
 "satz": [
 [
@@ -10115,8 +10234,8 @@
 7
 ],
 [
-0,
-1
+6,
+4
 ]
 ]
 },
@@ -10189,7 +10308,7 @@
 "17658654": {
 "id": 17658654,
 "start": "2026-12-01T10:00:00Z",
-"min": null,
+"min": 97,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece, Qualifying",
 "belag": "hard",
@@ -10202,14 +10321,18 @@
 "aL": "ES",
 "hR": 671,
 "aR": 1448,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Qualification Final",
 "satz": [
 [
-4,
+7,
 5
+],
+[
+6,
+4
 ]
 ]
 },
@@ -10441,7 +10564,7 @@
 "17658800": {
 "id": 17658800,
 "start": "2026-12-01T10:20:00Z",
-"min": null,
+"min": 146,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece, Qualifying",
 "belag": "hard",
@@ -10454,14 +10577,22 @@
 "aL": "ES",
 "hR": 647,
 "aR": 1240,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Qualification Final",
 "satz": [
 [
-3,
+4,
+6
+],
+[
+7,
 5
+],
+[
+6,
+2
 ]
 ]
 },
@@ -11203,19 +11334,19 @@
 },
 "17631185": {
 "id": 17631185,
-"start": "2026-12-02T08:00:00Z",
+"start": "2026-12-02T11:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "R16P7",
+"h": "Radu Albot",
 "a": "Jack Loge",
-"hId": 393282,
+"hId": 44547,
 "aId": 425564,
-"hL": null,
+"hL": "MD",
 "aL": "BE",
-"hR": null,
+"hR": 613,
 "aR": 408,
 "st": "notstarted",
 "desc": "Not started",
@@ -11292,7 +11423,7 @@
 "17665854": {
 "id": 17665854,
 "start": "2026-12-01T09:00:00Z",
-"min": null,
+"min": 29,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
@@ -11305,16 +11436,21 @@
 "aL": "RU",
 "hR": 481,
 "aR": 906,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Retired",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+3,
+4
+]
+]
 },
 "17665853": {
 "id": 17665853,
 "start": "2026-12-01T09:00:00Z",
-"min": null,
+"min": 89,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
@@ -11327,11 +11463,20 @@
 "aL": "IT",
 "hR": 515,
 "aR": 853,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+6,
+4
+]
+]
 },
 "17665967": {
 "id": 17665967,
@@ -11389,7 +11534,7 @@
 "17665765": {
 "id": 17665765,
 "start": "2026-12-01T10:00:00Z",
-"min": null,
+"min": 166,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
@@ -11402,21 +11547,29 @@
 "aL": "CZ",
 "hR": 392,
 "aR": 938,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
 "satz": [
 [
-5,
+6,
+7
+],
+[
+6,
 4
+],
+[
+7,
+5
 ]
 ]
 },
 "17665897": {
 "id": 17665897,
 "start": "2026-12-01T10:00:00Z",
-"min": null,
+"min": 82,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
@@ -11429,25 +11582,25 @@
 "aL": "US",
 "hR": 556,
 "aR": null,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
 "satz": [
 [
 6,
-2
+1
 ],
 [
-0,
-0
+6,
+4
 ]
 ]
 },
 "17665857": {
 "id": 17665857,
-"start": "2026-12-01T10:10:00Z",
-"min": null,
+"start": "2026-12-01T10:45:00Z",
+"min": 102,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
@@ -11460,16 +11613,25 @@
 "aL": "PL",
 "hR": 321,
 "aR": 1070,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+4
+],
+[
+7,
+6
+]
+]
 },
 "17665852": {
 "id": 17665852,
-"start": "2026-12-01T10:10:00Z",
-"min": null,
+"start": "2026-12-01T09:45:00Z",
+"min": 67,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
@@ -11482,11 +11644,20 @@
 "aL": "DZ",
 "hR": 759,
 "aR": 712,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+0
+],
+[
+6,
+4
+]
+]
 },
 "17665966": {
 "id": 17665966,
@@ -11512,8 +11683,8 @@
 },
 "17665764": {
 "id": 17665764,
-"start": "2026-12-01T11:10:00Z",
-"min": null,
+"start": "2026-12-01T11:40:00Z",
+"min": 73,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
@@ -11526,16 +11697,25 @@
 "aL": "US",
 "hR": 646,
 "aR": 536,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+3,
+6
+],
+[
+2,
+6
+]
+]
 },
 "17665919": {
 "id": 17665919,
-"start": "2026-12-01T11:10:00Z",
-"min": null,
+"start": "2026-12-01T11:50:00Z",
+"min": 88,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
@@ -11548,15 +11728,24 @@
 "aL": "CZ",
 "hR": 386,
 "aR": 798,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+7
+],
+[
+3,
+6
+]
+]
 },
 "17665898": {
 "id": 17665898,
-"start": "2026-12-01T11:10:00Z",
+"start": "2026-12-01T13:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -11570,15 +11759,20 @@
 "aL": "BG",
 "hR": 608,
 "aR": 458,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+2,
+4
+]
+]
 },
 "17665856": {
 "id": 17665856,
-"start": "2026-12-01T12:00:00Z",
+"start": "2026-12-01T12:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
@@ -11592,15 +11786,24 @@
 "aL": "SE",
 "hR": 777,
 "aR": 598,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+1
+],
+[
+3,
+3
+]
+]
 },
 "17665965": {
 "id": 17665965,
-"start": "2026-12-01T13:10:00Z",
+"start": "2026-12-01T13:25:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
@@ -11622,7 +11825,7 @@
 },
 "17665763": {
 "id": 17665763,
-"start": "2026-12-01T12:20:00Z",
+"start": "2026-12-01T13:35:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -11636,15 +11839,20 @@
 "aL": "CZ",
 "hR": 464,
 "aR": 923,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+0,
+0
+]
+]
 },
 "17665855": {
 "id": 17665855,
-"start": "2026-12-01T13:10:00Z",
+"start": "2026-12-01T13:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
@@ -11710,19 +11918,19 @@
 },
 "17631097": {
 "id": 17631097,
-"start": "2026-12-02T09:00:00Z",
+"start": "2026-12-02T10:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
 "gt": "Hardcourt outdoor",
-"h": "R16P13",
+"h": "Karim Bennani",
 "a": "Filip Misolic",
-"hId": 393288,
+"hId": 420998,
 "aId": 216488,
-"hL": null,
+"hL": "MA",
 "aL": "AT",
-"hR": null,
+"hR": 465,
 "aR": 554,
 "st": "notstarted",
 "desc": "Not started",
@@ -11732,19 +11940,19 @@
 },
 "17631103": {
 "id": 17631103,
-"start": "2026-12-02T09:00:00Z",
+"start": "2026-12-02T10:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
 "gt": "Hardcourt outdoor",
-"h": "R16P15",
+"h": "Jelle Sels",
 "a": "Hazem Naw",
-"hId": 393290,
+"hId": 56361,
 "aId": 197446,
-"hL": null,
+"hL": "NL",
 "aL": "SY",
-"hR": null,
+"hR": 759,
 "aR": 897,
 "st": "notstarted",
 "desc": "Not started",
@@ -11776,19 +11984,19 @@
 },
 "17631184": {
 "id": 17631184,
-"start": "2026-12-02T08:00:00Z",
+"start": "2026-12-02T09:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "R16P5",
+"h": "Luka Talan Lopatic",
 "a": "Nikita Belozertsev",
-"hId": 393280,
+"hId": 464859,
 "aId": 507853,
-"hL": null,
+"hL": "SI",
 "aL": "UZ",
-"hR": null,
+"hR": 793,
 "aR": 783,
 "st": "notstarted",
 "desc": "Not started",
@@ -11798,19 +12006,19 @@
 },
 "17631206": {
 "id": 17631206,
-"start": "2026-12-02T09:00:00Z",
+"start": "2026-12-02T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "R16P7",
+"h": "Max Wiskandt",
 "a": "Duncan Chan",
-"hId": 393282,
+"hId": 300296,
 "aId": 455334,
-"hL": null,
+"hL": "DE",
 "aL": "CA",
-"hR": null,
+"hR": 392,
 "aR": 600,
 "st": "notstarted",
 "desc": "Not started",
@@ -11820,19 +12028,19 @@
 },
 "17631208": {
 "id": 17631208,
-"start": "2026-12-02T09:00:00Z",
+"start": "2026-12-02T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "R16P15",
+"h": "Petr Brunclik",
 "a": "Robin Catry",
-"hId": 393290,
+"hId": 414847,
 "aId": 370164,
-"hL": null,
+"hL": "CZ",
 "aL": "FR",
-"hR": null,
+"hR": 556,
 "aR": 621,
 "st": "notstarted",
 "desc": "Not started",
@@ -11848,13 +12056,13 @@
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
 "gt": "Hardcourt outdoor",
-"h": "R16P1",
+"h": "Viktor Durasović",
 "a": "Faris Zakaria",
-"hId": 393276,
+"hId": 96239,
 "aId": 265632,
-"hL": null,
+"hL": "NO",
 "aL": "EG",
-"hR": null,
+"hR": 532,
 "aR": 551,
 "st": "notstarted",
 "desc": "Not started",
@@ -12172,20 +12380,20 @@
 },
 "17631189": {
 "id": 17631189,
-"start": "2026-12-02T08:00:00Z",
+"start": "2026-12-02T09:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
 "belag": "hard",
 "gt": "Hardcourt indoor",
 "h": "Johannus Monday",
-"a": "R16P10",
+"a": "Aidan McHugh",
 "hId": 313822,
-"aId": 393285,
+"aId": 220541,
 "hL": "GB",
-"aL": null,
+"aL": "GB",
 "hR": 486,
-"aR": null,
+"aR": 714,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -12194,19 +12402,195 @@
 },
 "17631102": {
 "id": 17631102,
-"start": "2026-12-02T09:00:00Z",
+"start": "2026-12-03T09:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
 "belag": "hard",
 "gt": "Hardcourt outdoor",
 "h": "Alexander Binda",
-"a": "R16P10",
+"a": "Peter Makk",
 "hId": 295881,
-"aId": 393285,
+"aId": 217878,
 "hL": "IT",
-"aL": null,
+"aL": "HU",
 "hR": 481,
+"aR": 515,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17652506": {
+"id": 17652506,
+"start": "2026-12-02T08:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Hersonissos 5, Greece",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "Michael Geerts",
+"a": "R16P14",
+"hId": 103625,
+"aId": 393289,
+"hL": "BE",
+"aL": null,
+"hR": 472,
+"aR": null,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17652499": {
+"id": 17652499,
+"start": "2026-12-02T08:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Hersonissos 5, Greece",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "R16P7",
+"a": "Andres Martin",
+"hId": 393282,
+"aId": 321862,
+"hL": null,
+"aL": "US",
+"hR": null,
+"aR": 335,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17652508": {
+"id": 17652508,
+"start": "2026-12-02T08:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Hersonissos 5, Greece",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "R16P11",
+"a": "Mees Rottgering",
+"hId": 393286,
+"aId": 445470,
+"hL": null,
+"aL": "NL",
+"hR": null,
+"aR": 299,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17631211": {
+"id": 17631211,
+"start": "2026-12-02T09:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Trnava, Slovakia",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "R16P11",
+"a": "Michael Vrbensky",
+"hId": 393286,
+"aId": 235930,
+"hL": null,
+"aL": "CZ",
+"hR": null,
+"aR": 798,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17631216": {
+"id": 17631216,
+"start": "2026-12-02T10:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Trnava, Slovakia",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Kenta Miyoshi",
+"a": "Gavin Young",
+"hId": 191305,
+"aId": 479876,
+"hL": "JP",
+"aL": "US",
+"hR": 469,
+"aR": 536,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17672828": {
+"id": 17672828,
+"start": "2026-12-02T10:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Hersonissos 5, Greece",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "Imanol Lopez Morillo",
+"a": "Alejo Sanchez Quilez",
+"hId": 213951,
+"aId": 451920,
+"hL": "ES",
+"aL": "ES",
+"hR": 611,
+"aR": 308,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 32",
+"satz": []
+},
+"17631186": {
+"id": 17631186,
+"start": "2026-12-02T08:30:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Chisinau Indoors, Moldova",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Kalin Ivanovski",
+"a": "Thomas Faurel",
+"hId": 333508,
+"aId": 462179,
+"hL": "MK",
+"aL": "FR",
+"hR": 713,
+"aR": 273,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17631111": {
+"id": 17631111,
+"start": "2026-12-02T09:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Soma Bay 2, Egypt",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "Giles Hussey",
+"a": "R16P6",
+"hId": 289173,
+"aId": 393281,
+"hL": "GB",
+"aL": null,
+"hR": 321,
 "aR": null,
 "st": "notstarted",
 "desc": "Not started",
