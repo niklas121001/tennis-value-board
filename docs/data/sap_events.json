@@ -9291,7 +9291,7 @@
 "hR": 613,
 "aR": 408,
 "st": "inprogress",
-"desc": "2nd set",
+"desc": "3rd set",
 "w": null,
 "runde": "Round of 16",
 "satz": [
@@ -9300,8 +9300,12 @@
 6
 ],
 [
-3,
-4
+4,
+6
+],
+[
+0,
+1
 ]
 ]
 },
@@ -9886,7 +9890,7 @@
 "17631202": {
 "id": 17631202,
 "start": "2026-12-02T12:40:00Z",
-"min": null,
+"min": 27,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
@@ -9899,14 +9903,14 @@
 "aL": "BG",
 "hR": 307,
 "aR": 458,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Retired",
+"w": 2,
 "runde": "Round of 16",
 "satz": [
 [
 4,
-1
+2
 ]
 ]
 },
@@ -10037,7 +10041,7 @@
 "17631184": {
 "id": 17631184,
 "start": "2026-12-02T10:55:00Z",
-"min": null,
+"min": 142,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
 "belag": "hard",
@@ -10050,9 +10054,9 @@
 "aL": "UZ",
 "hR": 793,
 "aR": 783,
-"st": "inprogress",
-"desc": "3rd set",
-"w": null,
+"st": "finished",
+"desc": "Retired",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10064,7 +10068,7 @@
 4
 ],
 [
-3,
+4,
 0
 ]
 ]
@@ -10126,8 +10130,8 @@
 6
 ],
 [
-3,
-3
+5,
+6
 ]
 ]
 },
@@ -10589,7 +10593,7 @@
 "17631189": {
 "id": 17631189,
 "start": "2026-12-02T11:20:00Z",
-"min": null,
+"min": 126,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
 "belag": "hard",
@@ -10602,9 +10606,9 @@
 "aL": "GB",
 "hR": 486,
 "aR": 714,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10612,7 +10616,7 @@
 2
 ],
 [
-4,
+7,
 5
 ]
 ]
@@ -11644,20 +11648,42 @@
 },
 "17631205": {
 "id": 17631205,
-"start": "2026-12-04T09:00:00Z",
+"start": "2026-12-03T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "Qf3",
+"h": "Ivan Ivanov",
 "a": "Max Wiskandt",
-"hId": 393294,
+"hId": 460276,
 "aId": 300296,
-"hL": null,
+"hL": "BG",
 "aL": "DE",
-"hR": null,
+"hR": 458,
 "aR": 392,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17631183": {
+"id": 17631183,
+"start": "2026-12-04T08:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Chisinau Indoors, Moldova",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Luka Talan Lopatic",
+"a": "Qf4",
+"hId": 464859,
+"aId": 393295,
+"hL": "SI",
+"aL": null,
+"hR": 793,
+"aR": null,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,

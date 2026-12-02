@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-02T13:18:59Z",
+"stand": "2026-12-02T13:34:35Z",
 "partien": [
 {
 "id": "id1204772277397444",
@@ -14,9 +14,16 @@
 "bRoh": "Cizek, Jiri",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.34,
+2.95
+]
+},
+"pausiert": [
+"winamax"
+],
 "pinnacle": null,
 "maerkte": null,
 "tid": 47722,
@@ -71,8 +78,13 @@
 "bRoh": "Oliel, Yshai",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.42,
+2.65
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -128,8 +140,13 @@
 "bRoh": "Jones, Miles",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+2.3,
+1.52
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -191,8 +208,13 @@
 "bRoh": "Castagnola, Luca",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.31,
+3.1
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -264,8 +286,13 @@
 "bRoh": "Kuhar, Matt",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.41,
+2.65
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -337,9 +364,16 @@
 "bRoh": "Sanchez Quilez, Alejo",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+4.8,
+1.14
+]
+},
+"pausiert": [
+"winamax"
+],
 "pinnacle": null,
 "maerkte": null,
 "tid": 47722,
@@ -410,8 +444,13 @@
 "bRoh": "Bilardo, Jacopo",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.86,
+1.82
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -473,8 +512,13 @@
 "bRoh": "Meligeni Alves, Felipe",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+5.4,
+1.11
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -546,8 +590,13 @@
 "bRoh": "Janvier, Maxime",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.72,
+1.98
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -619,8 +668,13 @@
 "bRoh": "Haita, Stefan Horia",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.68,
+2.0
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -692,8 +746,13 @@
 "bRoh": "Marcondes, Igor",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+5.8,
+1.1
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -765,8 +824,13 @@
 "bRoh": "Monzon, Ignacio",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.04,
+8.0
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -911,9 +975,16 @@
 "bRoh": "Rottoli, Lorenzo",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.05,
+7.25
+]
+},
+"pausiert": [
+"winamax"
+],
 "pinnacle": null,
 "maerkte": null,
 "tid": 52748,
@@ -984,9 +1055,16 @@
 "bRoh": "de Jonge, Daniel",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.58,
+2.2
+]
+},
+"pausiert": [
+"winamax"
+],
 "pinnacle": null,
 "maerkte": null,
 "tid": 52748,
@@ -1045,78 +1123,6 @@
 "rangB": 547
 },
 {
-"id": "id1200385577169078",
-"start": "2026-12-03T09:00:00.000Z",
-"turnier": "Trnava Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Tadeas Paroulek",
-"b": "Michael Vrbensky",
-"aRoh": "Paroulek, Tadeas",
-"bRoh": "Vrbensky, Michael",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 3855,
-"p1Id": 291272,
-"p2Id": 295508,
-"sapId": 17631211,
-"landA": "CZ",
-"landB": "CZ",
-"runde": "Round of 16",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 20,
-"min7": 109,
-"minN": 1,
-"letztesMin": 109,
-"letztesGames": 20,
-"dreisatz7": 0,
-"siege7": 1,
-"letztes": "2026-12-02T10:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "SK",
-"tz": 1,
-"start": "2026-12-01T11:50:00Z",
-"turnier": "Trnava, Slovakia"
-}
-},
-"b": {
-"spiele7": 3,
-"saetze7": 6,
-"games7": 61,
-"min7": 268,
-"minN": 3,
-"letztesMin": 88,
-"letztesGames": 22,
-"dreisatz7": 0,
-"siege7": 3,
-"letztes": "2026-12-01T11:50:00Z",
-"quali": true,
-"vorOrt": {
-"land": "SK",
-"tz": 1,
-"start": "2026-12-02T10:00:00Z",
-"turnier": "Trnava, Slovakia"
-}
-}
-},
-"ort": {
-"land": "SK",
-"tz": 1
-},
-"rangB": 798
-},
-{
 "id": "id1205275477167920",
 "start": "2026-12-03T09:00:00.000Z",
 "turnier": "Soma Bay 2 Challenger",
@@ -1129,9 +1135,16 @@
 "bRoh": "Borg, Leo",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.3,
+3.15
+]
+},
+"pausiert": [
+"winamax"
+],
 "pinnacle": null,
 "maerkte": null,
 "tid": 52754,
@@ -1202,8 +1215,13 @@
 "bRoh": "Ehab, Marwan",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.04,
+8.0
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -1273,9 +1291,16 @@
 "bRoh": "Makk, Peter",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+3.1,
+1.31
+]
+},
+"pausiert": [
+"winamax"
+],
 "pinnacle": null,
 "maerkte": null,
 "tid": 52754,
@@ -1346,8 +1371,13 @@
 "bRoh": "Ursu, Vadym",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.23,
+3.7
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -1407,6 +1437,78 @@
 "rangB": 464
 },
 {
+"id": "id1200385577169078",
+"start": "2026-12-03T10:00:00.000Z",
+"turnier": "Trnava Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Tadeas Paroulek",
+"b": "Michael Vrbensky",
+"aRoh": "Paroulek, Tadeas",
+"bRoh": "Vrbensky, Michael",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": false,
+"quoten": {},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 3855,
+"p1Id": 291272,
+"p2Id": 295508,
+"sapId": 17631211,
+"landA": "CZ",
+"landB": "CZ",
+"runde": "Round of 16",
+"gt": "Hardcourt indoor",
+"form": {
+"a": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 20,
+"min7": 109,
+"minN": 1,
+"letztesMin": 109,
+"letztesGames": 20,
+"dreisatz7": 0,
+"siege7": 1,
+"letztes": "2026-12-02T10:00:00Z",
+"quali": false,
+"vorOrt": {
+"land": "SK",
+"tz": 1,
+"start": "2026-12-01T11:50:00Z",
+"turnier": "Trnava, Slovakia"
+}
+},
+"b": {
+"spiele7": 3,
+"saetze7": 6,
+"games7": 61,
+"min7": 268,
+"minN": 3,
+"letztesMin": 88,
+"letztesGames": 22,
+"dreisatz7": 0,
+"siege7": 3,
+"letztes": "2026-12-01T11:50:00Z",
+"quali": true,
+"vorOrt": {
+"land": "SK",
+"tz": 1,
+"start": "2026-12-02T10:00:00Z",
+"turnier": "Trnava, Slovakia"
+}
+}
+},
+"ort": {
+"land": "SK",
+"tz": 1
+},
+"rangB": 798
+},
+{
 "id": "id1204772277268202",
 "start": "2026-12-03T10:45:00.000Z",
 "turnier": "Hersonissos 5 Challenger",
@@ -1419,9 +1521,16 @@
 "bRoh": "Tsitsipas, Pavlos",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.05,
+7.25
+]
+},
+"pausiert": [
+"winamax"
+],
 "pinnacle": null,
 "maerkte": null,
 "tid": 47722,
