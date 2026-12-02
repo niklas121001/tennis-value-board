@@ -10549,7 +10549,7 @@
 "17631070": {
 "id": 17631070,
 "start": "2026-12-02T15:00:00Z",
-"min": null,
+"min": 70,
 "kat": "Challenger",
 "turnier": "Temuco, Chile",
 "belag": "hard",
@@ -10562,20 +10562,24 @@
 "aL": "US",
 "hR": 332,
 "aR": 946,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
-4,
+6,
 1
+],
+[
+6,
+2
 ]
 ]
 },
 "17631064": {
 "id": 17631064,
-"start": "2026-12-02T16:10:00Z",
+"start": "2026-12-02T16:35:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Temuco, Chile",
@@ -10589,11 +10593,24 @@
 "aL": "FR",
 "hR": 333,
 "aR": 591,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "3rd set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+3,
+6
+],
+[
+6,
+3
+],
+[
+2,
+3
+]
+]
 },
 "17631189": {
 "id": 17631189,
@@ -10672,7 +10689,7 @@
 },
 "17652499": {
 "id": 17652499,
-"start": "2026-12-03T16:30:00Z",
+"start": "2026-12-03T09:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -10760,7 +10777,7 @@
 },
 "17672828": {
 "id": 17672828,
-"start": "2026-12-02T17:40:00Z",
+"start": "2026-12-03T18:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -10927,7 +10944,7 @@
 },
 "17673166": {
 "id": 17673166,
-"start": "2026-12-02T16:30:00Z",
+"start": "2026-12-03T08:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -10949,7 +10966,7 @@
 },
 "17673164": {
 "id": 17673164,
-"start": "2026-12-02T17:40:00Z",
+"start": "2026-12-03T18:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -10971,7 +10988,7 @@
 },
 "17673163": {
 "id": 17673163,
-"start": "2026-12-02T16:30:00Z",
+"start": "2026-12-03T17:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -10993,7 +11010,7 @@
 },
 "17673162": {
 "id": 17673162,
-"start": "2026-12-02T16:30:00Z",
+"start": "2026-12-02T17:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -11015,7 +11032,7 @@
 },
 "17673165": {
 "id": 17673165,
-"start": "2026-12-02T16:30:00Z",
+"start": "2026-12-02T17:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -11191,7 +11208,7 @@
 },
 "17652502": {
 "id": 17652502,
-"start": "2026-12-03T16:30:00Z",
+"start": "2026-12-03T09:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -11213,7 +11230,7 @@
 },
 "17631062": {
 "id": 17631062,
-"start": "2026-12-02T18:30:00Z",
+"start": "2026-12-02T18:35:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Temuco, Chile",
@@ -11227,11 +11244,16 @@
 "aL": "BR",
 "hR": 1402,
 "aR": 295,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+0,
+1
+]
+]
 },
 "17631066": {
 "id": 17631066,
@@ -11257,8 +11279,8 @@
 },
 "17631063": {
 "id": 17631063,
-"start": "2026-12-02T16:10:00Z",
-"min": null,
+"start": "2026-12-02T16:25:00Z",
+"min": 115,
 "kat": "Challenger",
 "turnier": "Temuco, Chile",
 "belag": "hard",
@@ -11271,16 +11293,25 @@
 "aL": "BR",
 "hR": 852,
 "aR": 446,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+4,
+6
+],
+[
+4,
+6
+]
+]
 },
 "17631133": {
 "id": 17631133,
 "start": "2026-12-02T16:00:00Z",
-"min": null,
+"min": 112,
 "kat": "Challenger",
 "turnier": "Bogota (Los Lagartos), Colombia",
 "belag": "clay",
@@ -11293,11 +11324,20 @@
 "aL": "BR",
 "hR": 431,
 "aR": 235,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+7
+],
+[
+4,
+6
+]
+]
 },
 "17631130": {
 "id": 17631130,
@@ -11324,7 +11364,7 @@
 "17631136": {
 "id": 17631136,
 "start": "2026-12-02T16:00:00Z",
-"min": null,
+"min": 85,
 "kat": "Challenger",
 "turnier": "Bogota (Los Lagartos), Colombia",
 "belag": "clay",
@@ -11337,11 +11377,20 @@
 "aL": "US",
 "hR": 510,
 "aR": 270,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+3,
+6
+],
+[
+2,
+6
+]
+]
 },
 "17631124": {
 "id": 17631124,
@@ -11367,7 +11416,7 @@
 },
 "17631134": {
 "id": 17631134,
-"start": "2026-12-02T17:10:00Z",
+"start": "2026-12-02T17:55:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Bogota (Los Lagartos), Colombia",
@@ -11381,11 +11430,16 @@
 "aL": "RO",
 "hR": 673,
 "aR": 670,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+4,
+2
+]
+]
 },
 "17631069": {
 "id": 17631069,
@@ -11543,7 +11597,7 @@
 },
 "17631213": {
 "id": 17631213,
-"start": "2026-12-03T11:30:00Z",
+"start": "2026-12-03T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -11565,7 +11619,7 @@
 },
 "17631107": {
 "id": 17631107,
-"start": "2026-12-03T09:00:00Z",
+"start": "2026-12-04T09:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
@@ -11587,7 +11641,7 @@
 },
 "17631105": {
 "id": 17631105,
-"start": "2026-12-03T09:00:00Z",
+"start": "2026-12-04T09:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Soma Bay 2, Egypt",
@@ -11609,7 +11663,7 @@
 },
 "17631176": {
 "id": 17631176,
-"start": "2026-12-04T08:00:00Z",
+"start": "2026-12-04T08:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
@@ -11653,7 +11707,7 @@
 },
 "17631205": {
 "id": 17631205,
-"start": "2026-12-03T10:00:00Z",
+"start": "2026-12-04T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -11675,7 +11729,7 @@
 },
 "17631183": {
 "id": 17631183,
-"start": "2026-12-03T08:30:00Z",
+"start": "2026-12-04T08:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Chisinau Indoors, Moldova",
