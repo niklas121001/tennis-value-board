@@ -343,12 +343,23 @@ def main():
     monat = now_utc().strftime("%Y-%m")
     eigen = meta.setdefault("verbrauch", {}).get(monat, 0)   # eigener Zähler je Kalendermonat
     used = max(used_api or 0, eigen)
-    # Budget gleichmäßig auf die restlichen Läufe im Monat verteilen
     import calendar
     heute = now_utc()
-    tage_rest = calendar.monthrange(heute.year, heute.month)[1] - heute.day + 1
-    laeufe_rest = max(1, tage_rest * cfg.get("laeufe_pro_tag", 1))
-    budget = (limit - cfg.get("anfragen_reserve", 0) - used) // laeufe_rest
+    if cfg.get("quoten_quelle", "historisch") == "kontingent_takt":
+        # Seit 02.12.2026 (OddsPapi-Gratistarif: historical-odds nur noch für beendete Partien): Quoten nur noch über das
+        # Monatskontingent. „Takt“: bis zu diesem Zeitpunkt des Monats darf anteilig verbraucht sein, was dem vergangenen
+        # Monatsanteil entspricht. Läufe, die nichts holen, sparen so für spätere – die Anfragen verteilen sich von selbst
+        # auf die Tage, und kein Lauf verbraucht im Voraus das Kontingent der folgenden Tage.
+        tage = calendar.monthrange(heute.year, heute.month)[1]
+        anteil = ((heute.day - 1) + (heute.hour + heute.minute / 60) / 24 + cfg.get("takt_vorlauf_tage", 0.5)) / tage
+        erlaubt = int((limit - cfg.get("anfragen_reserve", 0)) * min(1.0, anteil))
+        budget = min(erlaubt - used, cfg.get("max_anfragen_pro_lauf", 4))
+        print(f"Takt: bis jetzt erlaubt {erlaubt}, verbraucht {used} -> dieser Lauf bis zu {max(0, budget)} Anfragen")
+    else:
+        # Budget gleichmäßig auf die restlichen Läufe im Monat verteilen
+        tage_rest = calendar.monthrange(heute.year, heute.month)[1] - heute.day + 1
+        laeufe_rest = max(1, tage_rest * cfg.get("laeufe_pro_tag", 1))
+        budget = (limit - cfg.get("anfragen_reserve", 0) - used) // laeufe_rest
     budget -= 0 if meta.get("markets_geprueft") else 3
     n_books = max(0, budget - 1)  # Anfragen für Quoten (1 geht an den Spielplan)
     print(f"Kontingent: {used}/{limit} verbraucht (API: {used_api}, eigener Zähler: {eigen}), "
@@ -357,7 +368,8 @@ def main():
         n_books = max(n_books, 0)
         print("Quoten über historical-odds (ohne Kontingent) – nur der Spielplan zählt")
     elif n_books == 0:
-        state["quoten_hinweis"] = f"Kontingent fast aufgebraucht ({used}/{limit}) – Update übersprungen"
+        state["quoten_hinweis"] = (f"Quoten in diesem Lauf nicht abgerufen (Kontingent {used}/{limit}, Takt) – es gelten die zuletzt geholten Quoten"
+                                   if cfg.get("quoten_quelle") == "kontingent_takt" else f"Kontingent fast aufgebraucht ({used}/{limit}) – Update übersprungen")
         save("meta.json", state)
         print(state["quoten_hinweis"])
         return 0
