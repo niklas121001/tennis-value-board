@@ -9362,7 +9362,7 @@
 },
 "17652506": {
 "id": 17652506,
-"start": "2026-12-04T08:00:00Z",
+"start": "2026-12-04T09:50:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9384,7 +9384,7 @@
 },
 "17652499": {
 "id": 17652499,
-"start": "2026-12-03T14:10:00Z",
+"start": "2026-12-04T08:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9406,7 +9406,7 @@
 },
 "17652508": {
 "id": 17652508,
-"start": "2026-12-04T08:00:00Z",
+"start": "2026-12-04T11:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9494,7 +9494,7 @@
 },
 "17672828": {
 "id": 17672828,
-"start": "2026-12-03T13:00:00Z",
+"start": "2026-12-04T07:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9582,7 +9582,7 @@
 },
 "17652507": {
 "id": 17652507,
-"start": "2026-12-04T08:00:00Z",
+"start": "2026-12-04T09:50:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9626,7 +9626,7 @@
 },
 "17652498": {
 "id": 17652498,
-"start": "2026-12-04T08:00:00Z",
+"start": "2026-12-04T11:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9679,7 +9679,7 @@
 },
 "17673166": {
 "id": 17673166,
-"start": "2026-12-03T13:00:00Z",
+"start": "2026-12-04T07:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9701,7 +9701,7 @@
 },
 "17673164": {
 "id": 17673164,
-"start": "2026-12-03T14:10:00Z",
+"start": "2026-12-04T08:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9723,7 +9723,7 @@
 },
 "17673163": {
 "id": 17673163,
-"start": "2026-12-03T13:00:00Z",
+"start": "2026-12-03T16:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9737,15 +9737,15 @@
 "aL": "IL",
 "hR": 671,
 "aR": 1443,
-"st": "notstarted",
-"desc": "Not started",
+"st": "canceled",
+"desc": "Canceled",
 "w": null,
 "runde": "Round of 32",
 "satz": []
 },
 "17673162": {
 "id": 17673162,
-"start": "2026-12-03T14:10:00Z",
+"start": "2026-12-04T08:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9767,7 +9767,7 @@
 },
 "17673165": {
 "id": 17673165,
-"start": "2026-12-03T13:00:00Z",
+"start": "2026-12-04T07:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9944,7 +9944,7 @@
 },
 "17652512": {
 "id": 17652512,
-"start": "2026-12-04T08:00:00Z",
+"start": "2026-12-04T09:50:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9966,7 +9966,7 @@
 },
 "17652504": {
 "id": 17652504,
-"start": "2026-12-04T08:00:00Z",
+"start": "2026-12-04T09:50:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9988,7 +9988,7 @@
 },
 "17652502": {
 "id": 17652502,
-"start": "2026-12-03T14:10:00Z",
+"start": "2026-12-04T08:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -10037,7 +10037,7 @@
 },
 "17631066": {
 "id": 17631066,
-"start": "2026-12-03T16:10:00Z",
+"start": "2026-12-03T16:55:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Temuco, Chile",
@@ -10051,11 +10051,20 @@
 "aL": "AR",
 "hR": 1157,
 "aR": 429,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+4
+],
+[
+0,
+4
+]
+]
 },
 "17631063": {
 "id": 17631063,
@@ -10122,7 +10131,7 @@
 "17631130": {
 "id": 17631130,
 "start": "2026-12-03T15:00:00Z",
-"min": null,
+"min": 99,
 "kat": "Challenger",
 "turnier": "Bogota (Los Lagartos), Colombia",
 "belag": "clay",
@@ -10135,14 +10144,18 @@
 "aL": "IT",
 "hR": 224,
 "aR": 667,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
-4,
-3
+6,
+4
+],
+[
+6,
+4
 ]
 ]
 },
@@ -10268,7 +10281,7 @@
 "17631060": {
 "id": 17631060,
 "start": "2026-12-03T15:00:00Z",
-"min": null,
+"min": 103,
 "kat": "Challenger",
 "turnier": "Temuco, Chile",
 "belag": "hard",
@@ -10281,13 +10294,17 @@
 "aL": "ES",
 "hR": 349,
 "aR": 548,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
-5,
+7,
+6
+],
+[
+6,
 4
 ]
 ]
@@ -10317,7 +10334,7 @@
 "17631128": {
 "id": 17631128,
 "start": "2026-12-03T15:00:00Z",
-"min": null,
+"min": 96,
 "kat": "Challenger",
 "turnier": "Bogota (Los Lagartos), Colombia",
 "belag": "clay",
@@ -10330,20 +10347,24 @@
 "aL": "RO",
 "hR": 399,
 "aR": 630,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
 "satz": [
 [
+6,
+7
+],
+[
 3,
-4
+6
 ]
 ]
 },
 "17631123": {
 "id": 17631123,
-"start": "2026-12-03T16:10:00Z",
+"start": "2026-12-03T16:55:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Bogota (Los Lagartos), Colombia",
@@ -10357,16 +10378,25 @@
 "aL": "IT",
 "hR": 1345,
 "aR": 374,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+2,
+6
+],
+[
+2,
+5
+]
+]
 },
 "17631122": {
 "id": 17631122,
 "start": "2026-12-03T15:00:00Z",
-"min": null,
+"min": 129,
 "kat": "Challenger",
 "turnier": "Bogota (Los Lagartos), Colombia",
 "belag": "clay",
@@ -10379,14 +10409,22 @@
 "aL": "CO",
 "hR": 271,
 "aR": 789,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
 3,
-5
+6
+],
+[
+6,
+4
+],
+[
+6,
+3
 ]
 ]
 },
@@ -10542,7 +10580,7 @@
 },
 "17631205": {
 "id": 17631205,
-"start": "2026-12-04T10:00:00Z",
+"start": "2026-12-04T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -10740,7 +10778,7 @@
 },
 "17631210": {
 "id": 17631210,
-"start": "2026-12-04T10:00:00Z",
+"start": "2026-12-04T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -10820,6 +10858,94 @@
 "aL": "CL",
 "hR": null,
 "aR": 259,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17689325": {
+"id": 17689325,
+"start": "2026-12-04T07:30:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Hersonissos 5, Greece",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "Leo Raquillet",
+"a": "Ioannis Kountourakis",
+"hId": 405556,
+"aId": 277721,
+"hL": "FR",
+"aL": "GR",
+"hR": 671,
+"aR": 1376,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 32",
+"satz": []
+},
+"17631068": {
+"id": 17631068,
+"start": "2026-12-04T15:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Temuco, Chile",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "Federico Agustin Gomez",
+"a": "Qf2",
+"hId": 146040,
+"aId": 393293,
+"hL": "AR",
+"aL": null,
+"hR": 349,
+"aR": null,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17631127": {
+"id": 17631127,
+"start": "2026-12-04T15:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Bogota (Los Lagartos), Colombia",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Facundo Mena",
+"a": "Radu David Turcanu",
+"hId": 38180,
+"aId": 448137,
+"hL": "AR",
+"aL": "RO",
+"hR": 224,
+"aR": 630,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17631129": {
+"id": 17631129,
+"start": "2026-12-04T15:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Bogota (Los Lagartos), Colombia",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Valerio Aboian",
+"a": "Qf4",
+"hId": 297139,
+"aId": 393295,
+"hL": "AR",
+"aL": null,
+"hR": 271,
+"aR": null,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
