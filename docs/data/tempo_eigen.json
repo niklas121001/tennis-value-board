@@ -1,7 +1,7 @@
 {
  "stand": "2026-12-03",
  "quelle": "Eigene Schätzung aus Match-Statistiken (SportsAPIPro + Tennis Abstract): Asse je Aufschlagpunkt vs. Erwartung aus Aufschläger und Returner, 1,00 = Schnitt",
- "steigung_hold": 0.985,
+ "steigung_hold": 0.986,
  "turniere": [
   {
    "name": "sao leopoldo",
@@ -9,7 +9,7 @@
    "jahre": {
     "2026": {
      "seiten": 84,
-     "ass_index": 2.002,
+     "ass_index": 2.003,
      "hold_dev": 0.285,
      "hold": 0.713,
      "tb_satz": null
@@ -18,7 +18,7 @@
    "ch": true,
    "speed": 1.44,
    "roh": 1.643,
-   "ass": 2.002,
+   "ass": 2.003,
    "hold_skala": 1.283,
    "seiten": 84,
    "quelle": "eigen",
@@ -89,7 +89,7 @@
    "speed": 1.31,
    "roh": 1.542,
    "ass": 1.812,
-   "hold_skala": 1.272,
+   "hold_skala": 1.273,
    "seiten": 54,
    "quelle": "eigen",
    "alias": []
@@ -184,17 +184,17 @@
    "jahre": {
     "2026": {
      "seiten": 88,
-     "ass_index": 1.254,
-     "hold_dev": 0.377,
+     "ass_index": 1.249,
+     "hold_dev": 0.375,
      "hold": 0.782,
      "tb_satz": null
     }
    },
    "ch": true,
-   "speed": 1.22,
-   "roh": 1.314,
-   "ass": 1.254,
-   "hold_skala": 1.374,
+   "speed": 1.21,
+   "roh": 1.311,
+   "ass": 1.249,
+   "hold_skala": 1.372,
    "seiten": 88,
    "quelle": "eigen",
    "alias": []
@@ -299,7 +299,7 @@
    "speed": 1.18,
    "roh": 1.313,
    "ass": 1.348,
-   "hold_skala": 1.278,
+   "hold_skala": 1.279,
    "seiten": 54,
    "quelle": "eigen",
    "alias": []
@@ -332,7 +332,7 @@
     "2026": {
      "seiten": 88,
      "ass_index": 1.287,
-     "hold_dev": 0.199,
+     "hold_dev": 0.2,
      "hold": 0.764,
      "tb_satz": null
     }
@@ -341,7 +341,7 @@
    "speed": 1.17,
    "roh": 1.243,
    "ass": 1.287,
-   "hold_skala": 1.199,
+   "hold_skala": 1.2,
    "seiten": 88,
    "quelle": "eigen",
    "alias": []
@@ -360,7 +360,7 @@
    },
    "ch": true,
    "speed": 1.17,
-   "roh": 1.262,
+   "roh": 1.263,
    "ass": 1.348,
    "hold_skala": 1.177,
    "seiten": 68,
@@ -394,17 +394,17 @@
    "jahre": {
     "2026": {
      "seiten": 80,
-     "ass_index": 1.196,
-     "hold_dev": 0.266,
+     "ass_index": 1.19,
+     "hold_dev": 0.263,
      "hold": 0.767,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.15,
-   "roh": 1.23,
-   "ass": 1.196,
-   "hold_skala": 1.265,
+   "roh": 1.226,
+   "ass": 1.19,
+   "hold_skala": 1.262,
    "seiten": 80,
    "quelle": "eigen",
    "alias": []
@@ -465,7 +465,7 @@
    },
    "ch": true,
    "speed": 1.14,
-   "roh": 1.22,
+   "roh": 1.221,
    "ass": 1.264,
    "hold_skala": 1.177,
    "seiten": 64,
@@ -493,7 +493,7 @@
    },
    "ch": true,
    "speed": 1.13,
-   "roh": 1.161,
+   "roh": 1.162,
    "ass": 1.163,
    "hold_skala": 1.16,
    "seiten": 144,
@@ -528,16 +528,16 @@
     "2026": {
      "seiten": 72,
      "ass_index": 1.38,
-     "hold_dev": 0.018,
+     "hold_dev": 0.019,
      "hold": 0.643,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.13,
-   "roh": 1.2,
+   "roh": 1.201,
    "ass": 1.38,
-   "hold_skala": 1.02,
+   "hold_skala": 1.021,
    "seiten": 72,
    "quelle": "eigen",
    "alias": []
@@ -585,6 +585,27 @@
    "alias": []
   },
   {
+   "name": "cervia",
+   "belag": "clay",
+   "jahre": {
+    "2026": {
+     "seiten": 76,
+     "ass_index": 1.1,
+     "hold_dev": 0.253,
+     "hold": 0.741,
+     "tb_satz": null
+    }
+   },
+   "ch": true,
+   "speed": 1.12,
+   "roh": 1.176,
+   "ass": 1.1,
+   "hold_skala": 1.252,
+   "seiten": 76,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
    "name": "asuncion cit",
    "belag": "clay",
    "jahre": {
@@ -602,27 +623,6 @@
    "ass": 1.17,
    "hold_skala": 1.166,
    "seiten": 72,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
-   "name": "cervia",
-   "belag": "clay",
-   "jahre": {
-    "2026": {
-     "seiten": 76,
-     "ass_index": 1.1,
-     "hold_dev": 0.252,
-     "hold": 0.741,
-     "tb_satz": null
-    }
-   },
-   "ch": true,
-   "speed": 1.11,
-   "roh": 1.175,
-   "ass": 1.1,
-   "hold_skala": 1.251,
-   "seiten": 76,
    "quelle": "eigen",
    "alias": []
   },
@@ -838,7 +838,7 @@
    "speed": 1.08,
    "roh": 1.126,
    "ass": 1.041,
-   "hold_skala": 1.21,
+   "hold_skala": 1.211,
    "seiten": 66,
    "quelle": "eigen",
    "alias": []
@@ -892,16 +892,16 @@
     "2026": {
      "seiten": 62,
      "ass_index": 1.14,
-     "hold_dev": 0.108,
+     "hold_dev": 0.109,
      "hold": 0.782,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.08,
-   "roh": 1.124,
+   "roh": 1.125,
    "ass": 1.14,
-   "hold_skala": 1.109,
+   "hold_skala": 1.11,
    "seiten": 62,
    "quelle": "eigen",
    "alias": []
@@ -949,43 +949,22 @@
    "alias": []
   },
   {
-   "name": "lisbon",
-   "belag": "clay",
-   "jahre": {
-    "2026": {
-     "seiten": 96,
-     "ass_index": 1.098,
-     "hold_dev": 0.028,
-     "hold": 0.727,
-     "tb_satz": 0.112
-    }
-   },
-   "ch": true,
-   "speed": 1.05,
-   "roh": 1.064,
-   "ass": 1.098,
-   "hold_skala": 1.03,
-   "seiten": 96,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
    "name": "bunschoten",
    "belag": "clay",
    "jahre": {
     "2026": {
      "seiten": 82,
-     "ass_index": 1.134,
-     "hold_dev": 0.022,
+     "ass_index": 1.132,
+     "hold_dev": 0.019,
      "hold": 0.762,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.05,
-   "roh": 1.079,
-   "ass": 1.134,
-   "hold_skala": 1.024,
+   "roh": 1.077,
+   "ass": 1.132,
+   "hold_skala": 1.021,
    "seiten": 82,
    "quelle": "eigen",
    "alias": []
@@ -1017,39 +996,39 @@
    "jahre": {
     "2026": {
      "seiten": 176,
-     "ass_index": 1.038,
-     "hold_dev": 0.051,
+     "ass_index": 1.037,
+     "hold_dev": 0.05,
      "hold": 0.722,
      "tb_satz": 0.235
     }
    },
    "ch": true,
    "speed": 1.04,
-   "roh": 1.045,
-   "ass": 1.038,
-   "hold_skala": 1.053,
+   "roh": 1.044,
+   "ass": 1.037,
+   "hold_skala": 1.052,
    "seiten": 176,
    "quelle": "eigen",
    "alias": []
   },
   {
-   "name": "szczecin",
+   "name": "lisbon",
    "belag": "clay",
    "jahre": {
     "2026": {
-     "seiten": 66,
-     "ass_index": 1.038,
-     "hold_dev": 0.075,
-     "hold": 0.737,
-     "tb_satz": null
+     "seiten": 96,
+     "ass_index": 1.094,
+     "hold_dev": 0.027,
+     "hold": 0.727,
+     "tb_satz": 0.112
     }
    },
    "ch": true,
    "speed": 1.04,
-   "roh": 1.057,
-   "ass": 1.038,
-   "hold_skala": 1.076,
-   "seiten": 66,
+   "roh": 1.062,
+   "ass": 1.094,
+   "hold_skala": 1.029,
+   "seiten": 96,
    "quelle": "eigen",
    "alias": []
   },
@@ -1102,7 +1081,7 @@
     "2026": {
      "seiten": 78,
      "ass_index": 1.057,
-     "hold_dev": 0.049,
+     "hold_dev": 0.05,
      "hold": 0.698,
      "tb_satz": null
     }
@@ -1111,8 +1090,29 @@
    "speed": 1.04,
    "roh": 1.054,
    "ass": 1.057,
-   "hold_skala": 1.051,
+   "hold_skala": 1.052,
    "seiten": 78,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
+   "name": "szczecin",
+   "belag": "clay",
+   "jahre": {
+    "2026": {
+     "seiten": 66,
+     "ass_index": 1.035,
+     "hold_dev": 0.073,
+     "hold": 0.737,
+     "tb_satz": null
+    }
+   },
+   "ch": true,
+   "speed": 1.03,
+   "roh": 1.055,
+   "ass": 1.035,
+   "hold_skala": 1.075,
+   "seiten": 66,
    "quelle": "eigen",
    "alias": []
   },
@@ -1123,7 +1123,7 @@
     "2026": {
      "seiten": 74,
      "ass_index": 0.982,
-     "hold_dev": 0.11,
+     "hold_dev": 0.109,
      "hold": 0.719,
      "tb_satz": null
     }
@@ -1132,7 +1132,7 @@
    "speed": 1.03,
    "roh": 1.046,
    "ass": 0.982,
-   "hold_skala": 1.111,
+   "hold_skala": 1.11,
    "seiten": 74,
    "quelle": "eigen",
    "alias": []
@@ -1185,7 +1185,7 @@
    "jahre": {
     "2026": {
      "seiten": 262,
-     "ass_index": 1.031,
+     "ass_index": 1.03,
      "hold_dev": -0.022,
      "hold": 0.706,
      "tb_satz": 0.088
@@ -1193,16 +1193,16 @@
     "2025": {
      "seiten": 60,
      "ass_index": 1.181,
-     "hold_dev": 0.129,
+     "hold_dev": 0.128,
      "hold": 0.71,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.02,
-   "roh": 1.026,
-   "ass": 1.051,
-   "hold_skala": 1.001,
+   "roh": 1.025,
+   "ass": 1.05,
+   "hold_skala": 1.0,
    "seiten": 322,
    "quelle": "eigen",
    "alias": []
@@ -1487,16 +1487,16 @@
     "2026": {
      "seiten": 64,
      "ass_index": 1.023,
-     "hold_dev": -0.011,
+     "hold_dev": -0.01,
      "hold": 0.713,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.0,
-   "roh": 1.007,
+   "roh": 1.008,
    "ass": 1.023,
-   "hold_skala": 0.992,
+   "hold_skala": 0.993,
    "seiten": 64,
    "quelle": "eigen",
    "alias": []
@@ -1571,16 +1571,16 @@
     "2026": {
      "seiten": 78,
      "ass_index": 0.892,
-     "hold_dev": -0.024,
+     "hold_dev": -0.023,
      "hold": 0.735,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.96,
-   "roh": 0.935,
+   "roh": 0.936,
    "ass": 0.892,
-   "hold_skala": 0.979,
+   "hold_skala": 0.98,
    "seiten": 78,
    "quelle": "eigen",
    "alias": []
@@ -1633,7 +1633,7 @@
    "jahre": {
     "2026": {
      "seiten": 86,
-     "ass_index": 0.906,
+     "ass_index": 0.908,
      "hold_dev": -0.016,
      "hold": 0.731,
      "tb_satz": null
@@ -1641,8 +1641,8 @@
    },
    "ch": true,
    "speed": 0.96,
-   "roh": 0.946,
-   "ass": 0.906,
+   "roh": 0.947,
+   "ass": 0.908,
    "hold_skala": 0.987,
    "seiten": 86,
    "quelle": "eigen",
@@ -1655,16 +1655,16 @@
     "2026": {
      "seiten": 72,
      "ass_index": 0.968,
-     "hold_dev": -0.152,
+     "hold_dev": -0.151,
      "hold": 0.714,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.94,
-   "roh": 0.91,
+   "roh": 0.911,
    "ass": 0.968,
-   "hold_skala": 0.853,
+   "hold_skala": 0.854,
    "seiten": 72,
    "quelle": "eigen",
    "alias": []
@@ -1675,17 +1675,17 @@
    "jahre": {
     "2026": {
      "seiten": 72,
-     "ass_index": 0.895,
-     "hold_dev": -0.091,
+     "ass_index": 0.892,
+     "hold_dev": -0.093,
      "hold": 0.7,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.94,
-   "roh": 0.904,
-   "ass": 0.895,
-   "hold_skala": 0.913,
+   "roh": 0.901,
+   "ass": 0.892,
+   "hold_skala": 0.911,
    "seiten": 72,
    "quelle": "eigen",
    "alias": []
@@ -1727,7 +1727,7 @@
    "speed": 0.93,
    "roh": 0.889,
    "ass": 0.907,
-   "hold_skala": 0.872,
+   "hold_skala": 0.871,
    "seiten": 78,
    "quelle": "eigen",
    "alias": []
@@ -1781,16 +1781,16 @@
     "2026": {
      "seiten": 64,
      "ass_index": 0.783,
-     "hold_dev": -0.113,
+     "hold_dev": -0.112,
      "hold": 0.727,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.9,
-   "roh": 0.837,
+   "roh": 0.838,
    "ass": 0.783,
-   "hold_skala": 0.891,
+   "hold_skala": 0.892,
    "seiten": 64,
    "quelle": "eigen",
    "alias": []
@@ -1859,27 +1859,6 @@
    "alias": []
   },
   {
-   "name": "lyon",
-   "belag": "clay",
-   "jahre": {
-    "2026": {
-     "seiten": 78,
-     "ass_index": 0.881,
-     "hold_dev": -0.234,
-     "hold": 0.687,
-     "tb_satz": null
-    }
-   },
-   "ch": true,
-   "speed": 0.89,
-   "roh": 0.827,
-   "ass": 0.881,
-   "hold_skala": 0.772,
-   "seiten": 78,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
    "name": "iasi",
    "belag": "clay",
    "jahre": {
@@ -1901,22 +1880,43 @@
    "alias": []
   },
   {
+   "name": "lyon",
+   "belag": "clay",
+   "jahre": {
+    "2026": {
+     "seiten": 78,
+     "ass_index": 0.88,
+     "hold_dev": -0.235,
+     "hold": 0.687,
+     "tb_satz": null
+    }
+   },
+   "ch": true,
+   "speed": 0.88,
+   "roh": 0.825,
+   "ass": 0.88,
+   "hold_skala": 0.771,
+   "seiten": 78,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
    "name": "liege",
    "belag": "clay",
    "jahre": {
     "2026": {
      "seiten": 76,
-     "ass_index": 0.718,
-     "hold_dev": -0.107,
+     "ass_index": 0.715,
+     "hold_dev": -0.108,
      "hold": 0.692,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.87,
-   "roh": 0.808,
-   "ass": 0.718,
-   "hold_skala": 0.897,
+   "roh": 0.806,
+   "ass": 0.715,
+   "hold_skala": 0.896,
    "seiten": 76,
    "quelle": "eigen",
    "alias": []
@@ -1928,16 +1928,16 @@
     "2025": {
      "seiten": 58,
      "ass_index": 0.755,
-     "hold_dev": -0.207,
+     "hold_dev": -0.208,
      "hold": 0.626,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.87,
-   "roh": 0.777,
+   "roh": 0.776,
    "ass": 0.755,
-   "hold_skala": 0.799,
+   "hold_skala": 0.798,
    "seiten": 58,
    "quelle": "eigen",
    "alias": []
@@ -1949,16 +1949,16 @@
     "2026": {
      "seiten": 88,
      "ass_index": 0.736,
-     "hold_dev": -0.122,
+     "hold_dev": -0.121,
      "hold": 0.717,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.87,
-   "roh": 0.809,
+   "roh": 0.81,
    "ass": 0.736,
-   "hold_skala": 0.882,
+   "hold_skala": 0.883,
    "seiten": 88,
    "quelle": "eigen",
    "alias": []
@@ -2011,17 +2011,17 @@
    "jahre": {
     "2026": {
      "seiten": 66,
-     "ass_index": 0.771,
-     "hold_dev": -0.193,
+     "ass_index": 0.769,
+     "hold_dev": -0.194,
      "hold": 0.694,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.87,
-   "roh": 0.792,
-   "ass": 0.771,
-   "hold_skala": 0.812,
+   "roh": 0.79,
+   "ass": 0.769,
+   "hold_skala": 0.811,
    "seiten": 66,
    "quelle": "eigen",
    "alias": []
@@ -2053,17 +2053,17 @@
    "jahre": {
     "2026": {
      "seiten": 78,
-     "ass_index": 0.72,
-     "hold_dev": -0.219,
+     "ass_index": 0.719,
+     "hold_dev": -0.22,
      "hold": 0.655,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.84,
-   "roh": 0.753,
-   "ass": 0.72,
-   "hold_skala": 0.787,
+   "roh": 0.752,
+   "ass": 0.719,
+   "hold_skala": 0.786,
    "seiten": 78,
    "quelle": "eigen",
    "alias": []
@@ -2147,7 +2147,7 @@
    "speed": 0.82,
    "roh": 0.72,
    "ass": 0.705,
-   "hold_skala": 0.736,
+   "hold_skala": 0.735,
    "seiten": 78,
    "quelle": "eigen",
    "alias": []
@@ -2187,7 +2187,7 @@
    },
    "ch": true,
    "speed": 0.81,
-   "roh": 0.708,
+   "roh": 0.707,
    "ass": 0.639,
    "hold_skala": 0.776,
    "seiten": 70,
@@ -2243,16 +2243,16 @@
     "2026": {
      "seiten": 38,
      "ass_index": 0.542,
-     "hold_dev": -0.51,
+     "hold_dev": -0.512,
      "hold": 0.719,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.77,
-   "roh": 0.521,
+   "roh": 0.52,
    "ass": 0.542,
-   "hold_skala": 0.5,
+   "hold_skala": 0.498,
    "seiten": 38,
    "quelle": "eigen",
    "alias": []
@@ -2264,16 +2264,16 @@
     "2026": {
      "seiten": 58,
      "ass_index": 0.495,
-     "hold_dev": -0.287,
+     "hold_dev": -0.286,
      "hold": 0.707,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.77,
-   "roh": 0.607,
+   "roh": 0.608,
    "ass": 0.495,
-   "hold_skala": 0.72,
+   "hold_skala": 0.721,
    "seiten": 58,
    "quelle": "eigen",
    "alias": []
@@ -2294,7 +2294,7 @@
    "speed": 0.76,
    "roh": 0.629,
    "ass": 0.517,
-   "hold_skala": 0.742,
+   "hold_skala": 0.741,
    "seiten": 70,
    "quelle": "eigen",
    "alias": []
@@ -2368,17 +2368,17 @@
    "jahre": {
     "2026": {
      "seiten": 64,
-     "ass_index": 0.42,
-     "hold_dev": -0.437,
+     "ass_index": 0.421,
+     "hold_dev": -0.436,
      "hold": 0.618,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.69,
-   "roh": 0.496,
-   "ass": 0.42,
-   "hold_skala": 0.572,
+   "roh": 0.497,
+   "ass": 0.421,
+   "hold_skala": 0.573,
    "seiten": 64,
    "quelle": "eigen",
    "alias": []
@@ -2399,7 +2399,7 @@
    "speed": 0.66,
    "roh": 0.488,
    "ass": 0.43,
-   "hold_skala": 0.547,
+   "hold_skala": 0.546,
    "seiten": 76,
    "quelle": "eigen",
    "alias": []
@@ -2420,7 +2420,7 @@
    "speed": 0.65,
    "roh": 0.431,
    "ass": 0.317,
-   "hold_skala": 0.545,
+   "hold_skala": 0.544,
    "seiten": 64,
    "quelle": "eigen",
    "alias": []
@@ -2431,7 +2431,7 @@
    "jahre": {
     "2026": {
      "seiten": 86,
-     "ass_index": 1.075,
+     "ass_index": 1.076,
      "hold_dev": 0.088,
      "hold": 0.812,
      "tb_satz": null
@@ -2439,8 +2439,8 @@
    },
    "ch": true,
    "speed": 1.06,
-   "roh": 1.082,
-   "ass": 1.075,
+   "roh": 1.083,
+   "ass": 1.076,
    "hold_skala": 1.089,
    "seiten": 86,
    "quelle": "eigen",
@@ -2452,17 +2452,17 @@
    "jahre": {
     "2026": {
      "seiten": 72,
-     "ass_index": 1.139,
-     "hold_dev": 0.025,
+     "ass_index": 1.133,
+     "hold_dev": 0.023,
      "hold": 0.781,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.05,
-   "roh": 1.083,
-   "ass": 1.139,
-   "hold_skala": 1.027,
+   "roh": 1.079,
+   "ass": 1.133,
+   "hold_skala": 1.025,
    "seiten": 72,
    "quelle": "eigen",
    "alias": []
@@ -2483,7 +2483,7 @@
    "speed": 1.05,
    "roh": 1.088,
    "ass": 0.902,
-   "hold_skala": 1.273,
+   "hold_skala": 1.274,
    "seiten": 64,
    "quelle": "eigen",
    "alias": []
@@ -2536,7 +2536,7 @@
    "jahre": {
     "2026": {
      "seiten": 104,
-     "ass_index": 1.813,
+     "ass_index": 1.821,
      "hold_dev": 0.453,
      "hold": 0.817,
      "tb_satz": 0.196
@@ -2544,8 +2544,8 @@
    },
    "ch": true,
    "speed": 1.46,
-   "roh": 1.631,
-   "ass": 1.813,
+   "roh": 1.635,
+   "ass": 1.821,
    "hold_skala": 1.449,
    "seiten": 104,
    "quelle": "eigen",
@@ -2557,7 +2557,7 @@
    "jahre": {
     "2026": {
      "seiten": 104,
-     "ass_index": 1.586,
+     "ass_index": 1.587,
      "hold_dev": 0.384,
      "hold": 0.823,
      "tb_satz": 0.2
@@ -2565,8 +2565,8 @@
    },
    "ch": true,
    "speed": 1.35,
-   "roh": 1.483,
-   "ass": 1.586,
+   "roh": 1.484,
+   "ass": 1.587,
    "hold_skala": 1.381,
    "seiten": 104,
    "quelle": "eigen",
@@ -2609,7 +2609,7 @@
    "speed": 1.22,
    "roh": 1.365,
    "ass": 1.384,
-   "hold_skala": 1.346,
+   "hold_skala": 1.347,
    "seiten": 62,
    "quelle": "eigen",
    "alias": []
@@ -2620,7 +2620,7 @@
    "jahre": {
     "2026": {
      "seiten": 74,
-     "ass_index": 1.432,
+     "ass_index": 1.433,
      "hold_dev": 0.253,
      "hold": 0.766,
      "tb_satz": null
@@ -2629,7 +2629,7 @@
    "ch": true,
    "speed": 1.22,
    "roh": 1.342,
-   "ass": 1.432,
+   "ass": 1.433,
    "hold_skala": 1.252,
    "seiten": 74,
    "quelle": "eigen",
@@ -2672,7 +2672,7 @@
    "speed": 1.19,
    "roh": 1.253,
    "ass": 1.23,
-   "hold_skala": 1.276,
+   "hold_skala": 1.277,
    "seiten": 110,
    "quelle": "eigen",
    "alias": []
@@ -2733,7 +2733,7 @@
    },
    "ch": true,
    "speed": 1.18,
-   "roh": 1.278,
+   "roh": 1.279,
    "ass": 1.253,
    "hold_skala": 1.304,
    "seiten": 76,
@@ -2746,7 +2746,7 @@
    "jahre": {
     "2026": {
      "seiten": 78,
-     "ass_index": 1.321,
+     "ass_index": 1.322,
      "hold_dev": 0.214,
      "hold": 0.8,
      "tb_satz": null
@@ -2754,8 +2754,8 @@
    },
    "ch": true,
    "speed": 1.18,
-   "roh": 1.267,
-   "ass": 1.321,
+   "roh": 1.268,
+   "ass": 1.322,
    "hold_skala": 1.213,
    "seiten": 78,
    "quelle": "eigen",
@@ -2768,16 +2768,16 @@
     "2026": {
      "seiten": 74,
      "ass_index": 1.354,
-     "hold_dev": 0.201,
+     "hold_dev": 0.202,
      "hold": 0.821,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.18,
-   "roh": 1.277,
+   "roh": 1.278,
    "ass": 1.354,
-   "hold_skala": 1.201,
+   "hold_skala": 1.202,
    "seiten": 74,
    "quelle": "eigen",
    "alias": []
@@ -2810,7 +2810,7 @@
     "2026": {
      "seiten": 70,
      "ass_index": 1.409,
-     "hold_dev": 0.137,
+     "hold_dev": 0.136,
      "hold": 0.745,
      "tb_satz": null
     }
@@ -2819,7 +2819,7 @@
    "speed": 1.17,
    "roh": 1.273,
    "ass": 1.409,
-   "hold_skala": 1.138,
+   "hold_skala": 1.137,
    "seiten": 70,
    "quelle": "eigen",
    "alias": []
@@ -2838,31 +2838,10 @@
    },
    "ch": true,
    "speed": 1.16,
-   "roh": 1.231,
+   "roh": 1.232,
    "ass": 1.219,
    "hold_skala": 1.244,
    "seiten": 92,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
-   "name": "roanne",
-   "belag": "hard",
-   "jahre": {
-    "2026": {
-     "seiten": 178,
-     "ass_index": 1.173,
-     "hold_dev": 0.184,
-     "hold": 0.807,
-     "tb_satz": 0.234
-    }
-   },
-   "ch": true,
-   "speed": 1.15,
-   "roh": 1.178,
-   "ass": 1.173,
-   "hold_skala": 1.184,
-   "seiten": 178,
    "quelle": "eigen",
    "alias": []
   },
@@ -2905,6 +2884,27 @@
    "ass": 1.269,
    "hold_skala": 1.171,
    "seiten": 78,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
+   "name": "roanne",
+   "belag": "hard",
+   "jahre": {
+    "2026": {
+     "seiten": 178,
+     "ass_index": 1.171,
+     "hold_dev": 0.182,
+     "hold": 0.807,
+     "tb_satz": 0.234
+    }
+   },
+   "ch": true,
+   "speed": 1.14,
+   "roh": 1.176,
+   "ass": 1.171,
+   "hold_skala": 1.182,
+   "seiten": 178,
    "quelle": "eigen",
    "alias": []
   },
@@ -2978,7 +2978,7 @@
     "2026": {
      "seiten": 86,
      "ass_index": 1.078,
-     "hold_dev": 0.275,
+     "hold_dev": 0.276,
      "hold": 0.828,
      "tb_satz": null
     }
@@ -2987,7 +2987,7 @@
    "speed": 1.12,
    "roh": 1.176,
    "ass": 1.078,
-   "hold_skala": 1.273,
+   "hold_skala": 1.275,
    "seiten": 86,
    "quelle": "eigen",
    "alias": []
@@ -3019,7 +3019,7 @@
    "jahre": {
     "2026": {
      "seiten": 74,
-     "ass_index": 1.265,
+     "ass_index": 1.264,
      "hold_dev": 0.106,
      "hold": 0.774,
      "tb_satz": null
@@ -3028,7 +3028,7 @@
    "ch": true,
    "speed": 1.12,
    "roh": 1.186,
-   "ass": 1.265,
+   "ass": 1.264,
    "hold_skala": 1.107,
    "seiten": 74,
    "quelle": "eigen",
@@ -3041,17 +3041,38 @@
     "2026": {
      "seiten": 56,
      "ass_index": 1.111,
-     "hold_dev": 0.306,
+     "hold_dev": 0.307,
      "hold": 0.821,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.12,
-   "roh": 1.207,
+   "roh": 1.208,
    "ass": 1.111,
-   "hold_skala": 1.304,
+   "hold_skala": 1.305,
    "seiten": 56,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
+   "name": "taranto",
+   "belag": "hard",
+   "jahre": {
+    "2026": {
+     "seiten": 86,
+     "ass_index": 1.211,
+     "hold_dev": 0.098,
+     "hold": 0.747,
+     "tb_satz": 0.143
+    }
+   },
+   "ch": true,
+   "speed": 1.11,
+   "roh": 1.155,
+   "ass": 1.211,
+   "hold_skala": 1.099,
+   "seiten": 86,
    "quelle": "eigen",
    "alias": []
   },
@@ -3119,43 +3140,22 @@
    "alias": []
   },
   {
-   "name": "taranto",
-   "belag": "hard",
-   "jahre": {
-    "2026": {
-     "seiten": 86,
-     "ass_index": 1.207,
-     "hold_dev": 0.098,
-     "hold": 0.747,
-     "tb_satz": 0.143
-    }
-   },
-   "ch": true,
-   "speed": 1.1,
-   "roh": 1.153,
-   "ass": 1.207,
-   "hold_skala": 1.099,
-   "seiten": 86,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
    "name": "helsinki",
    "belag": "hard",
    "jahre": {
     "2026": {
      "seiten": 102,
-     "ass_index": 1.172,
-     "hold_dev": 0.111,
+     "ass_index": 1.171,
+     "hold_dev": 0.11,
      "hold": 0.772,
      "tb_satz": 0.117
     }
    },
    "ch": true,
    "speed": 1.1,
-   "roh": 1.142,
-   "ass": 1.172,
-   "hold_skala": 1.112,
+   "roh": 1.141,
+   "ass": 1.171,
+   "hold_skala": 1.111,
    "seiten": 102,
    "quelle": "eigen",
    "alias": []
@@ -3208,7 +3208,7 @@
    "jahre": {
     "2026": {
      "seiten": 70,
-     "ass_index": 1.014,
+     "ass_index": 1.017,
      "hold_dev": 0.262,
      "hold": 0.839,
      "tb_satz": null
@@ -3216,8 +3216,8 @@
    },
    "ch": true,
    "speed": 1.09,
-   "roh": 1.137,
-   "ass": 1.014,
+   "roh": 1.139,
+   "ass": 1.017,
    "hold_skala": 1.261,
    "seiten": 70,
    "quelle": "eigen",
@@ -3250,17 +3250,17 @@
    "jahre": {
     "2026": {
      "seiten": 74,
-     "ass_index": 1.12,
-     "hold_dev": 0.114,
+     "ass_index": 1.119,
+     "hold_dev": 0.113,
      "hold": 0.812,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.08,
-   "roh": 1.117,
-   "ass": 1.12,
-   "hold_skala": 1.115,
+   "roh": 1.116,
+   "ass": 1.119,
+   "hold_skala": 1.114,
    "seiten": 74,
    "quelle": "eigen",
    "alias": []
@@ -3313,17 +3313,17 @@
    "jahre": {
     "2026": {
      "seiten": 104,
-     "ass_index": 1.104,
-     "hold_dev": 0.05,
+     "ass_index": 1.103,
+     "hold_dev": 0.048,
      "hold": 0.787,
      "tb_satz": 0.206
     }
    },
    "ch": true,
    "speed": 1.06,
-   "roh": 1.078,
-   "ass": 1.104,
-   "hold_skala": 1.052,
+   "roh": 1.076,
+   "ass": 1.103,
+   "hold_skala": 1.05,
    "seiten": 104,
    "quelle": "eigen",
    "alias": []
@@ -3362,7 +3362,7 @@
    "jahre": {
     "2026": {
      "seiten": 72,
-     "ass_index": 1.1,
+     "ass_index": 1.101,
      "hold_dev": 0.076,
      "hold": 0.8,
      "tb_satz": null
@@ -3371,30 +3371,9 @@
    "ch": true,
    "speed": 1.06,
    "roh": 1.089,
-   "ass": 1.1,
+   "ass": 1.101,
    "hold_skala": 1.077,
    "seiten": 72,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
-   "name": "thionville",
-   "belag": "hard",
-   "jahre": {
-    "2026": {
-     "seiten": 78,
-     "ass_index": 1.094,
-     "hold_dev": 0.071,
-     "hold": 0.802,
-     "tb_satz": null
-    }
-   },
-   "ch": true,
-   "speed": 1.06,
-   "roh": 1.083,
-   "ass": 1.094,
-   "hold_skala": 1.073,
-   "seiten": 78,
    "quelle": "eigen",
    "alias": []
   },
@@ -3425,17 +3404,17 @@
    "jahre": {
     "2026": {
      "seiten": 104,
-     "ass_index": 1.074,
-     "hold_dev": 0.073,
+     "ass_index": 1.073,
+     "hold_dev": 0.07,
      "hold": 0.771,
      "tb_satz": 0.144
     }
    },
    "ch": true,
    "speed": 1.05,
-   "roh": 1.074,
-   "ass": 1.074,
-   "hold_skala": 1.074,
+   "roh": 1.072,
+   "ass": 1.073,
+   "hold_skala": 1.072,
    "seiten": 104,
    "quelle": "eigen",
    "alias": []
@@ -3447,17 +3426,38 @@
     "2026": {
      "seiten": 74,
      "ass_index": 1.092,
-     "hold_dev": 0.076,
+     "hold_dev": 0.075,
      "hold": 0.797,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.05,
-   "roh": 1.085,
+   "roh": 1.084,
    "ass": 1.092,
-   "hold_skala": 1.077,
+   "hold_skala": 1.076,
    "seiten": 74,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
+   "name": "thionville",
+   "belag": "hard",
+   "jahre": {
+    "2026": {
+     "seiten": 78,
+     "ass_index": 1.093,
+     "hold_dev": 0.07,
+     "hold": 0.802,
+     "tb_satz": null
+    }
+   },
+   "ch": true,
+   "speed": 1.05,
+   "roh": 1.082,
+   "ass": 1.093,
+   "hold_skala": 1.072,
+   "seiten": 78,
    "quelle": "eigen",
    "alias": []
   },
@@ -3468,16 +3468,16 @@
     "2026": {
      "seiten": 58,
      "ass_index": 1.098,
-     "hold_dev": 0.055,
+     "hold_dev": 0.056,
      "hold": 0.775,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 1.05,
-   "roh": 1.077,
+   "roh": 1.078,
    "ass": 1.098,
-   "hold_skala": 1.057,
+   "hold_skala": 1.058,
    "seiten": 58,
    "quelle": "eigen",
    "alias": []
@@ -3615,7 +3615,7 @@
     "2026": {
      "seiten": 60,
      "ass_index": 1.007,
-     "hold_dev": 0.114,
+     "hold_dev": 0.115,
      "hold": 0.785,
      "tb_satz": null
     }
@@ -3624,7 +3624,7 @@
    "speed": 1.04,
    "roh": 1.061,
    "ass": 1.007,
-   "hold_skala": 1.115,
+   "hold_skala": 1.116,
    "seiten": 60,
    "quelle": "eigen",
    "alias": []
@@ -3714,43 +3714,22 @@
    "alias": []
   },
   {
-   "name": "knoxville",
-   "belag": "hard",
-   "jahre": {
-    "2026": {
-     "seiten": 110,
-     "ass_index": 0.987,
-     "hold_dev": 0.059,
-     "hold": 0.772,
-     "tb_satz": 0.114
-    }
-   },
-   "ch": true,
-   "speed": 1.02,
-   "roh": 1.024,
-   "ass": 0.987,
-   "hold_skala": 1.061,
-   "seiten": 110,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
    "name": "monastir ii",
    "belag": "hard",
    "jahre": {
     "2026": {
      "seiten": 100,
      "ass_index": 1.073,
-     "hold_dev": -0.027,
+     "hold_dev": -0.026,
      "hold": 0.734,
      "tb_satz": 0.083
     }
    },
    "ch": true,
    "speed": 1.02,
-   "roh": 1.024,
+   "roh": 1.025,
    "ass": 1.073,
-   "hold_skala": 0.976,
+   "hold_skala": 0.977,
    "seiten": 100,
    "quelle": "eigen",
    "alias": []
@@ -3762,7 +3741,7 @@
     "2026": {
      "seiten": 78,
      "ass_index": 1.084,
-     "hold_dev": -0.024,
+     "hold_dev": -0.025,
      "hold": 0.792,
      "tb_satz": null
     }
@@ -3771,7 +3750,7 @@
    "speed": 1.02,
    "roh": 1.031,
    "ass": 1.084,
-   "hold_skala": 0.979,
+   "hold_skala": 0.978,
    "seiten": 78,
    "quelle": "eigen",
    "alias": []
@@ -3836,6 +3815,27 @@
    "ass": 1.008,
    "hold_skala": 1.025,
    "seiten": 174,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
+   "name": "knoxville",
+   "belag": "hard",
+   "jahre": {
+    "2026": {
+     "seiten": 110,
+     "ass_index": 0.984,
+     "hold_dev": 0.05,
+     "hold": 0.772,
+     "tb_satz": 0.114
+    }
+   },
+   "ch": true,
+   "speed": 1.01,
+   "roh": 1.018,
+   "ass": 0.984,
+   "hold_skala": 1.052,
+   "seiten": 110,
    "quelle": "eigen",
    "alias": []
   },
@@ -3971,7 +3971,7 @@
    "jahre": {
     "2026": {
      "seiten": 92,
-     "ass_index": 1.04,
+     "ass_index": 1.039,
      "hold_dev": -0.104,
      "hold": 0.753,
      "tb_satz": 0.092
@@ -3980,7 +3980,7 @@
    "ch": true,
    "speed": 0.98,
    "roh": 0.97,
-   "ass": 1.04,
+   "ass": 1.039,
    "hold_skala": 0.9,
    "seiten": 92,
    "quelle": "eigen",
@@ -4013,7 +4013,7 @@
    "jahre": {
     "2026": {
      "seiten": 66,
-     "ass_index": 0.977,
+     "ass_index": 0.978,
      "hold_dev": -0.046,
      "hold": 0.762,
      "tb_satz": null
@@ -4021,8 +4021,8 @@
    },
    "ch": true,
    "speed": 0.98,
-   "roh": 0.967,
-   "ass": 0.977,
+   "roh": 0.968,
+   "ass": 0.978,
    "hold_skala": 0.957,
    "seiten": 66,
    "quelle": "eigen",
@@ -4055,7 +4055,7 @@
    "jahre": {
     "2026": {
      "seiten": 62,
-     "ass_index": 0.904,
+     "ass_index": 0.905,
      "hold_dev": 0.015,
      "hold": 0.8,
      "tb_satz": null
@@ -4064,7 +4064,7 @@
    "ch": true,
    "speed": 0.98,
    "roh": 0.961,
-   "ass": 0.904,
+   "ass": 0.905,
    "hold_skala": 1.017,
    "seiten": 62,
    "quelle": "eigen",
@@ -4128,7 +4128,7 @@
    "speed": 0.98,
    "roh": 0.972,
    "ass": 1.003,
-   "hold_skala": 0.942,
+   "hold_skala": 0.941,
    "seiten": 64,
    "quelle": "eigen",
    "alias": []
@@ -4308,16 +4308,16 @@
     "2026": {
      "seiten": 64,
      "ass_index": 1.035,
-     "hold_dev": -0.18,
+     "hold_dev": -0.179,
      "hold": 0.726,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.96,
-   "roh": 0.93,
+   "roh": 0.931,
    "ass": 1.035,
-   "hold_skala": 0.825,
+   "hold_skala": 0.826,
    "seiten": 64,
    "quelle": "eigen",
    "alias": []
@@ -4441,7 +4441,7 @@
    },
    "ch": true,
    "speed": 0.94,
-   "roh": 0.904,
+   "roh": 0.903,
    "ass": 0.964,
    "hold_skala": 0.843,
    "seiten": 82,
@@ -4532,7 +4532,7 @@
     "2026": {
      "seiten": 70,
      "ass_index": 0.887,
-     "hold_dev": -0.177,
+     "hold_dev": -0.178,
      "hold": 0.72,
      "tb_satz": null
     },
@@ -4559,7 +4559,7 @@
    "jahre": {
     "2026": {
      "seiten": 68,
-     "ass_index": 0.978,
+     "ass_index": 0.979,
      "hold_dev": -0.196,
      "hold": 0.724,
      "tb_satz": null
@@ -4568,8 +4568,8 @@
    "ch": true,
    "speed": 0.93,
    "roh": 0.894,
-   "ass": 0.978,
-   "hold_skala": 0.81,
+   "ass": 0.979,
+   "hold_skala": 0.809,
    "seiten": 68,
    "quelle": "eigen",
    "alias": []
@@ -4644,7 +4644,7 @@
     "2026": {
      "seiten": 78,
      "ass_index": 0.83,
-     "hold_dev": -0.038,
+     "hold_dev": -0.037,
      "hold": 0.793,
      "tb_satz": null
     }
@@ -4653,7 +4653,7 @@
    "speed": 0.93,
    "roh": 0.898,
    "ass": 0.83,
-   "hold_skala": 0.965,
+   "hold_skala": 0.966,
    "seiten": 78,
    "quelle": "eigen",
    "alias": []
@@ -4706,17 +4706,17 @@
    "jahre": {
     "2026": {
      "seiten": 94,
-     "ass_index": 0.876,
-     "hold_dev": -0.096,
+     "ass_index": 0.875,
+     "hold_dev": -0.099,
      "hold": 0.763,
      "tb_satz": 0.216
     }
    },
    "ch": true,
    "speed": 0.92,
-   "roh": 0.892,
-   "ass": 0.876,
-   "hold_skala": 0.908,
+   "roh": 0.89,
+   "ass": 0.875,
+   "hold_skala": 0.905,
    "seiten": 94,
    "quelle": "eigen",
    "alias": []
@@ -4818,18 +4818,39 @@
    "jahre": {
     "2026": {
      "seiten": 96,
-     "ass_index": 0.858,
-     "hold_dev": -0.125,
+     "ass_index": 0.857,
+     "hold_dev": -0.126,
      "hold": 0.759,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.91,
-   "roh": 0.869,
-   "ass": 0.858,
-   "hold_skala": 0.879,
+   "roh": 0.868,
+   "ass": 0.857,
+   "hold_skala": 0.878,
    "seiten": 96,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
+   "name": "chisinau indoors",
+   "belag": "hard",
+   "jahre": {
+    "2026": {
+     "seiten": 80,
+     "ass_index": 0.829,
+     "hold_dev": -0.123,
+     "hold": 0.74,
+     "tb_satz": 0.115
+    }
+   },
+   "ch": true,
+   "speed": 0.9,
+   "roh": 0.855,
+   "ass": 0.829,
+   "hold_skala": 0.881,
+   "seiten": 80,
    "quelle": "eigen",
    "alias": []
   },
@@ -4872,27 +4893,6 @@
    "ass": 0.821,
    "hold_skala": 0.858,
    "seiten": 82,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
-   "name": "chisinau indoors",
-   "belag": "hard",
-   "jahre": {
-    "2026": {
-     "seiten": 74,
-     "ass_index": 0.797,
-     "hold_dev": -0.173,
-     "hold": 0.732,
-     "tb_satz": 0.118
-    }
-   },
-   "ch": true,
-   "speed": 0.88,
-   "roh": 0.815,
-   "ass": 0.797,
-   "hold_skala": 0.832,
-   "seiten": 74,
    "quelle": "eigen",
    "alias": []
   },
@@ -4986,7 +4986,7 @@
    "jahre": {
     "2026": {
      "seiten": 98,
-     "ass_index": 0.676,
+     "ass_index": 0.675,
      "hold_dev": -0.064,
      "hold": 0.691,
      "tb_satz": 0.171
@@ -4994,9 +4994,9 @@
    },
    "ch": true,
    "speed": 0.86,
-   "roh": 0.808,
-   "ass": 0.676,
-   "hold_skala": 0.94,
+   "roh": 0.807,
+   "ass": 0.675,
+   "hold_skala": 0.939,
    "seiten": 98,
    "quelle": "eigen",
    "alias": []
@@ -5008,7 +5008,7 @@
     "2026": {
      "seiten": 46,
      "ass_index": 0.793,
-     "hold_dev": -0.315,
+     "hold_dev": -0.314,
      "hold": 0.717,
      "tb_satz": null
     }
@@ -5017,7 +5017,7 @@
    "speed": 0.86,
    "roh": 0.743,
    "ass": 0.793,
-   "hold_skala": 0.692,
+   "hold_skala": 0.693,
    "seiten": 46,
    "quelle": "eigen",
    "alias": []
@@ -5101,7 +5101,7 @@
    "speed": 0.81,
    "roh": 0.636,
    "ass": 0.671,
-   "hold_skala": 0.602,
+   "hold_skala": 0.601,
    "seiten": 44,
    "quelle": "eigen",
    "alias": []
@@ -5124,6 +5124,27 @@
    "ass": 0.663,
    "hold_skala": 0.721,
    "seiten": 68,
+   "quelle": "eigen",
+   "alias": []
+  },
+  {
+   "name": "seoul",
+   "belag": "hard",
+   "jahre": {
+    "2026": {
+     "seiten": 106,
+     "ass_index": 0.74,
+     "hold_dev": -0.311,
+     "hold": 0.743,
+     "tb_satz": 0.121
+    }
+   },
+   "ch": true,
+   "speed": 0.8,
+   "roh": 0.718,
+   "ass": 0.74,
+   "hold_skala": 0.696,
+   "seiten": 106,
    "quelle": "eigen",
    "alias": []
   },
@@ -5170,43 +5191,22 @@
    "alias": []
   },
   {
-   "name": "seoul",
-   "belag": "hard",
-   "jahre": {
-    "2026": {
-     "seiten": 106,
-     "ass_index": 0.739,
-     "hold_dev": -0.311,
-     "hold": 0.743,
-     "tb_satz": 0.121
-    }
-   },
-   "ch": true,
-   "speed": 0.79,
-   "roh": 0.718,
-   "ass": 0.739,
-   "hold_skala": 0.696,
-   "seiten": 106,
-   "quelle": "eigen",
-   "alias": []
-  },
-  {
    "name": "hersonissos ii",
    "belag": "hard",
    "jahre": {
     "2026": {
      "seiten": 90,
      "ass_index": 0.624,
-     "hold_dev": -0.227,
+     "hold_dev": -0.226,
      "hold": 0.656,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.79,
-   "roh": 0.701,
+   "roh": 0.702,
    "ass": 0.624,
-   "hold_skala": 0.779,
+   "hold_skala": 0.78,
    "seiten": 90,
    "quelle": "eigen",
    "alias": []
@@ -5239,16 +5239,16 @@
     "2026": {
      "seiten": 82,
      "ass_index": 0.613,
-     "hold_dev": -0.283,
+     "hold_dev": -0.282,
      "hold": 0.658,
      "tb_satz": null
     }
    },
    "ch": true,
    "speed": 0.78,
-   "roh": 0.668,
+   "roh": 0.669,
    "ass": 0.613,
-   "hold_skala": 0.724,
+   "hold_skala": 0.725,
    "seiten": 82,
    "quelle": "eigen",
    "alias": []
@@ -5288,7 +5288,7 @@
    },
    "ch": true,
    "speed": 0.76,
-   "roh": 0.626,
+   "roh": 0.625,
    "ass": 0.617,
    "hold_skala": 0.634,
    "seiten": 72,
@@ -5301,7 +5301,7 @@
    "jahre": {
     "2026": {
      "seiten": 72,
-     "ass_index": 0.443,
+     "ass_index": 0.444,
      "hold_dev": -0.24,
      "hold": 0.726,
      "tb_satz": null
@@ -5310,7 +5310,7 @@
    "ch": true,
    "speed": 0.75,
    "roh": 0.605,
-   "ass": 0.443,
+   "ass": 0.444,
    "hold_skala": 0.766,
    "seiten": 72,
    "quelle": "eigen",
@@ -5355,7 +5355,7 @@
    "speed": 1.05,
    "roh": 1.085,
    "ass": 0.83,
-   "hold_skala": 1.34,
+   "hold_skala": 1.341,
    "seiten": 48,
    "quelle": "eigen",
    "alias": []
@@ -5376,7 +5376,7 @@
    "speed": 1.0,
    "roh": 1.0,
    "ass": 0.926,
-   "hold_skala": 1.074,
+   "hold_skala": 1.075,
    "seiten": 54,
    "quelle": "eigen",
    "alias": []
@@ -5544,7 +5544,7 @@
    "speed": 0.85,
    "roh": 0.693,
    "ass": 0.575,
-   "hold_skala": 0.811,
+   "hold_skala": 0.81,
    "seiten": 38,
    "quelle": "eigen",
    "alias": []
@@ -5577,16 +5577,16 @@
     "2026": {
      "seiten": 52,
      "ass_index": 0.562,
-     "hold_dev": -0.156,
+     "hold_dev": -0.155,
      "hold": 0.789,
      "tb_satz": null
     }
    },
    "ch": false,
    "speed": 0.83,
-   "roh": 0.705,
+   "roh": 0.706,
    "ass": 0.562,
-   "hold_skala": 0.849,
+   "hold_skala": 0.85,
    "seiten": 52,
    "quelle": "eigen",
    "alias": []
@@ -5670,7 +5670,7 @@
    "speed": 0.74,
    "roh": 0.547,
    "ass": 0.414,
-   "hold_skala": 0.68,
+   "hold_skala": 0.679,
    "seiten": 52,
    "quelle": "eigen",
    "alias": []
@@ -5691,7 +5691,7 @@
    "speed": 0.72,
    "roh": 0.649,
    "ass": 0.559,
-   "hold_skala": 0.74,
+   "hold_skala": 0.739,
    "seiten": 170,
    "quelle": "eigen",
    "alias": []
@@ -5703,7 +5703,7 @@
     "2026": {
      "seiten": 78,
      "ass_index": 0.421,
-     "hold_dev": -0.79,
+     "hold_dev": -0.789,
      "hold": 0.699,
      "tb_satz": null
     }
@@ -5712,7 +5712,7 @@
    "speed": 0.55,
    "roh": 0.323,
    "ass": 0.421,
-   "hold_skala": 0.224,
+   "hold_skala": 0.225,
    "seiten": 78,
    "quelle": "eigen",
    "alias": []
@@ -5807,7 +5807,7 @@
    "jahre": {
     "2026": {
      "seiten": 36,
-     "ass_index": 0.867,
+     "ass_index": 0.868,
      "hold_dev": -0.055,
      "hold": 0.805,
      "tb_satz": null
@@ -5816,7 +5816,7 @@
    "ch": false,
    "speed": 0.96,
    "roh": 0.908,
-   "ass": 0.867,
+   "ass": 0.868,
    "hold_skala": 0.948,
    "seiten": 36,
    "quelle": "eigen",
@@ -5870,17 +5870,17 @@
    "jahre": {
     "2026": {
      "seiten": 40,
-     "ass_index": 1.306,
-     "hold_dev": 0.403,
+     "ass_index": 1.305,
+     "hold_dev": 0.402,
      "hold": 0.865,
      "tb_satz": null
     }
    },
    "ch": false,
    "speed": 1.18,
-   "roh": 1.353,
-   "ass": 1.306,
-   "hold_skala": 1.4,
+   "roh": 1.352,
+   "ass": 1.305,
+   "hold_skala": 1.399,
    "seiten": 40,
    "quelle": "eigen",
    "alias": []
@@ -6102,16 +6102,16 @@
     "2026": {
      "seiten": 164,
      "ass_index": 0.93,
-     "hold_dev": 0.085,
+     "hold_dev": 0.086,
      "hold": 0.824,
      "tb_satz": null
     }
    },
    "ch": false,
    "speed": 1.01,
-   "roh": 1.008,
+   "roh": 1.009,
    "ass": 0.93,
-   "hold_skala": 1.086,
+   "hold_skala": 1.087,
    "seiten": 164,
    "quelle": "eigen",
    "alias": []
@@ -6235,7 +6235,7 @@
    },
    "ch": false,
    "speed": 0.97,
-   "roh": 0.96,
+   "roh": 0.959,
    "ass": 0.946,
    "hold_skala": 0.973,
    "seiten": 156,
@@ -6277,7 +6277,7 @@
    },
    "ch": false,
    "speed": 0.95,
-   "roh": 0.932,
+   "roh": 0.931,
    "ass": 0.956,
    "hold_skala": 0.907,
    "seiten": 84,
@@ -6311,7 +6311,7 @@
    "jahre": {
     "2026": {
      "seiten": 48,
-     "ass_index": 0.983,
+     "ass_index": 0.984,
      "hold_dev": -0.214,
      "hold": 0.789,
      "tb_satz": null
@@ -6319,8 +6319,8 @@
    },
    "ch": false,
    "speed": 0.94,
-   "roh": 0.887,
-   "ass": 0.983,
+   "roh": 0.888,
+   "ass": 0.984,
    "hold_skala": 0.792,
    "seiten": 48,
    "quelle": "eigen",
@@ -6363,7 +6363,7 @@
    "speed": 0.91,
    "roh": 0.785,
    "ass": 0.767,
-   "hold_skala": 0.804,
+   "hold_skala": 0.803,
    "seiten": 30,
    "quelle": "eigen",
    "alias": []
@@ -6396,16 +6396,16 @@
     "2026": {
      "seiten": 68,
      "ass_index": 0.721,
-     "hold_dev": -0.113,
+     "hold_dev": -0.112,
      "hold": 0.823,
      "tb_satz": null
     }
    },
    "ch": false,
    "speed": 0.88,
-   "roh": 0.806,
+   "roh": 0.807,
    "ass": 0.721,
-   "hold_skala": 0.891,
+   "hold_skala": 0.892,
    "seiten": 68,
    "quelle": "eigen",
    "alias": []
@@ -6424,7 +6424,7 @@
    },
    "ch": false,
    "speed": 0.87,
-   "roh": 0.861,
+   "roh": 0.86,
    "ass": 0.88,
    "hold_skala": 0.841,
    "seiten": 350,
@@ -6458,7 +6458,7 @@
    "jahre": {
     "2026": {
      "seiten": 156,
-     "ass_index": 0.808,
+     "ass_index": 0.809,
      "hold_dev": -0.167,
      "hold": 0.798,
      "tb_satz": null
@@ -6467,7 +6467,7 @@
    "ch": false,
    "speed": 0.86,
    "roh": 0.823,
-   "ass": 0.808,
+   "ass": 0.809,
    "hold_skala": 0.838,
    "seiten": 156,
    "quelle": "eigen",
@@ -6480,16 +6480,16 @@
     "2026": {
      "seiten": 86,
      "ass_index": 0.732,
-     "hold_dev": -0.175,
+     "hold_dev": -0.174,
      "hold": 0.798,
      "tb_satz": null
     }
    },
    "ch": false,
    "speed": 0.85,
-   "roh": 0.781,
+   "roh": 0.782,
    "ass": 0.732,
-   "hold_skala": 0.83,
+   "hold_skala": 0.831,
    "seiten": 86,
    "quelle": "eigen",
    "alias": []
@@ -6522,16 +6522,16 @@
     "2026": {
      "seiten": 52,
      "ass_index": 0.759,
-     "hold_dev": -0.383,
+     "hold_dev": -0.382,
      "hold": 0.774,
      "tb_satz": null
     }
    },
    "ch": false,
    "speed": 0.83,
-   "roh": 0.692,
+   "roh": 0.693,
    "ass": 0.759,
-   "hold_skala": 0.625,
+   "hold_skala": 0.626,
    "seiten": 52,
    "quelle": "eigen",
    "alias": []
@@ -6585,7 +6585,7 @@
     "2026": {
      "seiten": 140,
      "ass_index": 0.638,
-     "hold_dev": -0.348,
+     "hold_dev": -0.347,
      "hold": 0.766,
      "tb_satz": null
     }
@@ -6594,7 +6594,7 @@
    "speed": 0.73,
    "roh": 0.649,
    "ass": 0.638,
-   "hold_skala": 0.66,
+   "hold_skala": 0.661,
    "seiten": 140,
    "quelle": "eigen",
    "alias": []
