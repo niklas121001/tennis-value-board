@@ -9726,7 +9726,7 @@
 },
 "17652500": {
 "id": 17652500,
-"start": "2026-12-05T13:00:00Z",
+"start": "2026-12-05T14:45:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
@@ -9740,16 +9740,21 @@
 "aL": "GB",
 "hR": 240,
 "aR": 1226,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Semifinals",
-"satz": []
+"satz": [
+[
+3,
+5
+]
+]
 },
 "17652505": {
 "id": 17652505,
 "start": "2026-12-05T13:30:00Z",
-"min": null,
+"min": 76,
 "kat": "Challenger",
 "turnier": "Hersonissos 5, Greece",
 "belag": "hard",
@@ -9762,15 +9767,24 @@
 "aL": "UZ",
 "hR": 299,
 "aR": 401,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Semifinals",
-"satz": []
+"satz": [
+[
+6,
+1
+],
+[
+6,
+3
+]
+]
 },
 "17631204": {
 "id": 17631204,
-"start": "2026-12-06T09:00:00Z",
+"start": "2026-12-06T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava, Slovakia",
@@ -10070,6 +10084,50 @@
 "aL": "AT",
 "hR": 370,
 "aR": 554,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Final",
+"satz": []
+},
+"17652511": {
+"id": 17652511,
+"start": "2026-12-06T10:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Hersonissos 5, Greece",
+"belag": "hard",
+"gt": "Hardcourt outdoor",
+"h": "WSF1",
+"a": "Mees Rottgering",
+"hId": 393304,
+"aId": 445470,
+"hL": null,
+"aL": "NL",
+"hR": null,
+"aR": 299,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Final",
+"satz": []
+},
+"17631190": {
+"id": 17631190,
+"start": "2026-12-06T11:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Chisinau Indoors, Moldova",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Luka Talan Lopatic",
+"a": "Thomas Faurel",
+"hId": 464859,
+"aId": 462179,
+"hL": "SI",
+"aL": "FR",
+"hR": 793,
+"aR": 273,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
