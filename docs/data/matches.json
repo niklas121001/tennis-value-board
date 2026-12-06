@@ -394,7 +394,7 @@
 "turnier": "Copenhagen Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Joshua Charlton",
 "b": "Conor Gannon",
 "aRoh": "Charlton, Joshua",
@@ -408,7 +408,43 @@
 "maerkte": null,
 "tid": 52830,
 "p1Id": 289021,
-"p2Id": 614172
+"p2Id": 614172,
+"sapId": 17705394,
+"landA": "AU",
+"landB": "IE",
+"quali": true,
+"runde": "Qualification Round 1",
+"gt": "Hardcourt indoor",
+"form": {
+"a": {
+"spiele7": 1,
+"saetze7": 3,
+"games7": 24,
+"min7": 130,
+"minN": 1,
+"letztesMin": 130,
+"letztesGames": 24,
+"dreisatz7": 1,
+"siege7": 0,
+"letztes": "2026-11-30T08:30:00Z",
+"quali": false
+},
+"b": {
+"spiele7": 0,
+"vorOrt": {
+"land": "MD",
+"tz": 2,
+"start": "2026-11-30T08:30:00Z",
+"turnier": "Chisinau Indoors, Moldova, Qualifying"
+}
+}
+},
+"ort": {
+"land": "DK",
+"tz": 1
+},
+"rangA": 872,
+"rangB": 756
 },
 {
 "id": "id1205398077531492",
@@ -1749,40 +1785,25 @@
 "gt": "Red clay",
 "form": {
 "a": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 15,
-"min7": 63,
-"minN": 1,
-"letztesMin": 63,
-"letztesGames": 15,
-"dreisatz7": 0,
-"siege7": 0,
-"letztes": "2026-12-01T19:55:00Z",
-"quali": false
+"spiele7": 0
 },
 "b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "CL",
-"tz": -3,
-"start": "2026-12-01T19:55:00Z",
-"turnier": "Temuco, Chile"
-}
+"spiele7": 0
 }
 },
 "ort": {
 "land": "BR",
 "tz": -3
 },
-"landA": null,
+"landA": "BR",
 "warnungen": [
 {
-"typ": "belag",
-"text": "Belagwechsel: erstes Sand-Spiel seit über 30 Tagen",
+"typ": "pause",
+"text": "Pause: letztes Spiel vor 33 Tagen",
 "seite": "A"
 }
-]
+],
+"rangA": 771
 },
 {
 "id": "id1205283077531664",
@@ -1890,7 +1911,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Gray Voelzke",
 "b": "Franco Arancibia",
 "aRoh": "Voelzke, Gray",
@@ -1937,7 +1958,9 @@
 "land": "BO",
 "tz": -4
 },
-"rangA": 1334
+"rangA": 1334,
+"landB": "BO",
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533660",
@@ -1945,7 +1968,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Oliver Andre Solis Encinas",
 "b": "Pedro Liborio",
 "aRoh": "Solis Encinas, Oliver Andre",
@@ -1983,7 +2006,8 @@
 "text": "Pause: letztes Spiel vor 49 Tagen",
 "seite": "B"
 }
-]
+],
+"gt": "Red clay"
 },
 {
 "id": "id1203809177167516",
@@ -2232,7 +2256,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Andres Urrea",
 "b": "Santiago Lora",
 "aRoh": "Urrea, Andres",
@@ -2279,7 +2303,8 @@
 "ort": {
 "land": "BO",
 "tz": -4
-}
+},
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533662",
@@ -2287,7 +2312,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Robin Eldin",
 "b": "Brandon Perez",
 "aRoh": "Eldin, Robin",
@@ -2334,7 +2359,8 @@
 "ort": {
 "land": "BO",
 "tz": -4
-}
+},
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533650",
@@ -2342,7 +2368,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Lucas Trigo",
 "b": "Manuel Mouilleron Salvo",
 "aRoh": "Trigo, Lucas",
@@ -2373,7 +2399,8 @@
 "ort": {
 "land": "BO",
 "tz": -4
-}
+},
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533658",
@@ -2381,7 +2408,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Anders Matta",
 "b": "Guillermo Tunas",
 "aRoh": "Matta, Anders",
@@ -2412,7 +2439,8 @@
 "ort": {
 "land": "BO",
 "tz": -4
-}
+},
+"gt": "Red clay"
 },
 {
 "id": "id1204841777168234",
@@ -2498,7 +2526,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Lorenzo Sverzut Corsini",
 "b": "Nicolas Hollender",
 "aRoh": "Sverzut Corsini, Lorenzo",
@@ -2545,7 +2573,8 @@
 "ort": {
 "land": "BO",
 "tz": -4
-}
+},
+"gt": "Red clay"
 },
 {
 "id": "id1203739577539828",
@@ -3398,16 +3427,16 @@
 "gt": "Hardcourt indoor",
 "form": {
 "a": {
-"spiele7": 4,
-"saetze7": 9,
-"games7": 80,
-"min7": 413,
-"minN": 4,
-"letztesMin": 83,
-"letztesGames": 18,
+"spiele7": 5,
+"saetze7": 11,
+"games7": 101,
+"min7": 529,
+"minN": 5,
+"letztesMin": 116,
+"letztesGames": 21,
 "dreisatz7": 1,
-"siege7": 4,
-"letztes": "2026-12-05T12:00:00Z",
+"siege7": 5,
+"letztes": "2026-12-06T11:00:00Z",
 "quali": false
 },
 "b": {
@@ -3415,7 +3444,7 @@
 "vorOrt": {
 "land": "MD",
 "tz": 2,
-"start": "2026-12-05T12:00:00Z",
+"start": "2026-12-06T11:00:00Z",
 "turnier": "Chisinau Indoors, Moldova"
 }
 }
@@ -3931,21 +3960,21 @@
 "vorOrt": {
 "land": "SK",
 "tz": 1,
-"start": "2026-12-05T12:30:00Z",
+"start": "2026-12-06T10:00:00Z",
 "turnier": "Trnava, Slovakia"
 }
 },
 "b": {
-"spiele7": 5,
-"saetze7": 10,
-"games7": 88,
-"min7": 382,
-"minN": 5,
-"letztesMin": 55,
-"letztesGames": 16,
+"spiele7": 6,
+"saetze7": 12,
+"games7": 110,
+"min7": 495,
+"minN": 6,
+"letztesMin": 113,
+"letztesGames": 22,
 "dreisatz7": 0,
 "siege7": 5,
-"letztes": "2026-12-05T12:30:00Z",
+"letztes": "2026-12-06T10:00:00Z",
 "quali": false
 }
 },
@@ -3984,16 +4013,16 @@
 "gt": "Hardcourt indoor",
 "form": {
 "a": {
-"spiele7": 4,
-"saetze7": 9,
-"games7": 77,
-"min7": 374,
-"minN": 4,
-"letztesMin": 132,
-"letztesGames": 31,
+"spiele7": 5,
+"saetze7": 11,
+"games7": 99,
+"min7": 487,
+"minN": 5,
+"letztesMin": 113,
+"letztesGames": 22,
 "dreisatz7": 1,
-"siege7": 4,
-"letztes": "2026-12-05T10:00:00Z",
+"siege7": 5,
+"letztes": "2026-12-06T10:00:00Z",
 "quali": false,
 "vorOrt": {
 "land": "SK",
@@ -4007,7 +4036,7 @@
 "vorOrt": {
 "land": "SK",
 "tz": 1,
-"start": "2026-12-05T10:00:00Z",
+"start": "2026-12-06T10:00:00Z",
 "turnier": "Trnava, Slovakia"
 }
 }
@@ -5673,7 +5702,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Alex Hernandez",
 "b": "Luciano Emanuel Ambrogi",
 "aRoh": "Hernandez, Alex",
@@ -5728,7 +5757,8 @@
 "text": "Aufgabe im letzten Spiel (09.11.)",
 "seite": "A"
 }
-]
+],
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533680",
@@ -5736,7 +5766,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Keshav Chopra",
 "b": "Boris Arias",
 "aRoh": "Chopra, Keshav",
@@ -5774,7 +5804,8 @@
 "tz": -4
 },
 "rangA": 641,
-"rangB": 1291
+"rangB": 1291,
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533682",
@@ -5782,7 +5813,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Nicolas Jarry",
 "b": "Lorenzo Claverie",
 "aRoh": "Jarry, Nicolas",
@@ -5846,7 +5877,8 @@
 "tz": -4
 },
 "rangA": 746,
-"rangB": 667
+"rangB": 667,
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533684",
@@ -5854,7 +5886,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Alan Magadan",
 "b": "Juan Sebastian Gomez",
 "aRoh": "Magadan, Alan",
@@ -5918,7 +5950,8 @@
 "tz": -4
 },
 "rangA": 431,
-"rangB": 976
+"rangB": 976,
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533686",
@@ -5926,7 +5959,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Matteo Covato",
 "b": "Andrey Chepelev",
 "aRoh": "Covato, Matteo",
@@ -5990,7 +6023,8 @@
 "tz": -4
 },
 "rangA": 873,
-"rangB": 367
+"rangB": 367,
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533690",
@@ -5998,7 +6032,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Ryan Dickerson",
 "b": "Franco Agamenone",
 "aRoh": "Dickerson, Ryan",
@@ -6069,7 +6103,8 @@
 "text": "Belagwechsel: erstes Sand-Spiel seit über 30 Tagen",
 "seite": "A"
 }
-]
+],
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533692",
@@ -6077,7 +6112,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Samuel Heredia",
 "b": "Juan Sebastian Osorio",
 "aRoh": "Heredia, Samuel",
@@ -6141,7 +6176,8 @@
 "tz": -4
 },
 "rangA": 673,
-"rangB": 642
+"rangB": 642,
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533694",
@@ -6149,7 +6185,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Luis Carlos Alvarez Valdes",
 "b": "Radu David Turcanu",
 "aRoh": "Alvarez Valdes, Luis Carlos",
@@ -6209,7 +6245,8 @@
 "text": "Belagwechsel: erstes Sand-Spiel seit über 30 Tagen",
 "seite": "A"
 }
-]
+],
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533698",
@@ -6217,7 +6254,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Valerio Aboian",
 "b": "Murkel Dellien",
 "aRoh": "Aboian, Valerio",
@@ -6281,7 +6318,8 @@
 "tz": -4
 },
 "rangA": 271,
-"rangB": 510
+"rangB": 510,
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533688",
@@ -6289,7 +6327,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Lucas Andrade Da Silva",
 "b": "Agustin Eduardo Cuellar Lorberg",
 "aRoh": "Andrade Da Silva, Lucas",
@@ -6344,7 +6382,8 @@
 "text": "Pause: letztes Spiel vor 56 Tagen",
 "seite": "B"
 }
-]
+],
+"gt": "Red clay"
 },
 {
 "id": "id1205291277533696",
@@ -6352,7 +6391,7 @@
 "turnier": "La Paz Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
-"belagQuelle": "kalender",
+"belagQuelle": "spieldaten",
 "a": "Federico Zeballos",
 "b": "Mateus Alves",
 "aRoh": "Zeballos, Federico",
@@ -6423,7 +6462,8 @@
 "text": "Aufgabe im letzten Spiel (01.12.)",
 "seite": "B"
 }
-]
+],
+"gt": "Red clay"
 }
 ]
 }
