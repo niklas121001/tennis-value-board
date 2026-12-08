@@ -1,350 +1,74 @@
 {
-"stand": "2026-12-08T06:29:08Z",
+"stand": "2026-12-08T10:45:45Z",
 "partien": [
 {
-"id": "id1203739577591334",
-"start": "2026-12-08T06:40:00.000Z",
-"turnier": "Nonthaburi 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Filip Peliwo",
-"b": "Pawit Sornlaksup",
-"aRoh": "Peliwo, Filip",
-"bRoh": "Sornlaksup, Pawit",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.66,
-2.05
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 37395,
-"p1Id": 49660,
-"p2Id": 383532,
-"sapId": 17712561,
-"landA": "PL",
-"landB": "TH",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 26,
-"min7": 39,
-"minN": 1,
-"letztesMin": 39,
-"letztesGames": 13,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T05:30:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "TH",
-"tz": 7,
-"start": "2026-12-07T05:30:00Z",
-"turnier": "Nonthaburi 3, Thailand, Qualifying"
-}
-}
-},
-"ort": {
-"land": "TH",
-"tz": 7
-},
-"rangA": 616,
-"rangB": 723
-},
-{
-"id": "id1203739577591344",
-"start": "2026-12-08T07:05:00.000Z",
-"turnier": "Nonthaburi 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Tai Sach",
-"b": "Casey Hoole",
-"aRoh": "Sach, Tai Leonard",
-"bRoh": "Hoole, Casey",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.55,
-1.43
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 37395,
-"p1Id": 418253,
-"p2Id": 507684,
-"sapId": 17712560,
-"landA": "AU",
-"landB": "AU",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 30,
-"min7": 145,
-"minN": 2,
-"letztesMin": 40,
-"letztesGames": 8,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T04:50:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "TH",
-"tz": 7,
-"start": "2026-12-07T04:50:00Z",
-"turnier": "Nonthaburi 3, Thailand, Qualifying"
-}
-}
-},
-"ort": {
-"land": "TH",
-"tz": 7
-},
-"rangA": 590,
-"rangB": 606
-},
-{
-"id": "id1203739577528836",
-"start": "2026-12-08T07:50:00.000Z",
-"turnier": "Nonthaburi 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Kasidit Samrej",
-"b": "Luca Castelnuovo",
-"aRoh": "Samrej, Kasidit",
-"bRoh": "Castelnuovo, Luca",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.58,
-2.15
-]
-},
-"pausiert": [
-"winamax"
-],
-"pinnacle": null,
-"maerkte": null,
-"tid": 37395,
-"p1Id": 280449,
-"p2Id": 92667,
-"sapId": 17704089,
-"landA": "TH",
-"landB": "CH",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 0
-},
-"b": {
-"spiele7": 0
-}
-},
-"ort": {
-"land": "TH",
-"tz": 7
-},
-"rangA": 345,
-"rangB": 443,
-"warnungen": [
-{
-"typ": "aufgabe",
-"text": "Aufgabe im letzten Spiel (25.11.)",
-"seite": "A"
-},
-{
-"typ": "pause",
-"text": "Pause: letztes Spiel vor 43 Tagen",
-"seite": "B"
-}
-]
-},
-{
-"id": "id1203739577591342",
-"start": "2026-12-08T07:50:00.000Z",
-"turnier": "Nonthaburi 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "S D Prajwal Dev",
-"b": "Jie Cui",
-"aRoh": "Dev, S D Prajwal",
-"bRoh": "Cui, Jie",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-5.8,
-1.09
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 37395,
-"p1Id": 193912,
-"p2Id": 215492,
-"sapId": 17712559,
-"landA": "IN",
-"landB": "CN",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 40,
-"min7": 183,
-"minN": 2,
-"letztesMin": 98,
-"letztesGames": 21,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T03:00:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "TH",
-"tz": 7,
-"start": "2026-12-07T03:00:00Z",
-"turnier": "Nonthaburi 3, Thailand, Qualifying"
-}
-}
-},
-"ort": {
-"land": "TH",
-"tz": 7
-},
-"rangA": 841,
-"rangB": 374
-},
-{
-"id": "id1203739577528834",
-"start": "2026-12-08T09:00:00.000Z",
-"turnier": "Nonthaburi 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Naoya Honda",
-"b": "Koki Matsuda",
-"aRoh": "Honda, Naoya",
-"bRoh": "Matsuda, Koki",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.7,
-2.0
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 37395,
-"p1Id": 978607,
-"p2Id": 948505,
-"sapId": 17704088,
-"landA": "JP",
-"landB": "JP",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 0
-},
-"b": {
-"spiele7": 0
-}
-},
-"ort": {
-"land": "TH",
-"tz": 7
-},
-"rangA": 492,
-"rangB": 473
-},
-{
-"id": "id1205283077616496",
-"start": "2026-12-08T09:00:00.000Z",
+"id": "id1205283077616506",
+"start": "2026-12-08T11:00:00.000Z",
 "turnier": "Copenhagen Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
 "belagQuelle": "spieldaten",
-"a": "Rares Teodor Pieleanu",
-"b": "Paul Inchauspe",
-"aRoh": "Pieleanu, Rares Teodor",
-"bRoh": "Inchauspe, Paul",
+"a": "Jacopo Vasami",
+"b": "Filip Pieczonka",
+"aRoh": "Vasami, Jacopo",
+"bRoh": "Pieczonka, Filip",
 "aInDb": true,
 "bInDb": true,
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-2.95,
-1.34
+3.1,
+1.31
 ]
 },
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
 "tid": 52830,
-"p1Id": 1016089,
-"p2Id": 801700,
-"sapId": 17714860,
-"landA": "RO",
-"landB": "FR",
+"p1Id": 1181751,
+"p2Id": 614090,
+"sapId": 17714865,
+"landA": "IT",
+"landB": "PL",
 "runde": "Round of 32",
 "gt": "Hardcourt indoor",
 "form": {
 "a": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 52,
-"min7": 258,
-"minN": 2,
-"letztesMin": 111,
-"letztesGames": 24,
-"dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-07T10:30:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
+"spiele7": 1,
+"saetze7": 2,
+"games7": 15,
+"min7": 57,
+"minN": 1,
+"letztesMin": 57,
+"letztesGames": 15,
+"dreisatz7": 0,
+"siege7": 0,
+"letztes": "2026-12-01T12:40:00Z",
+"quali": false,
 "vorOrt": {
 "land": "DK",
 "tz": 1,
-"start": "2026-12-07T10:30:00Z",
+"start": "2026-12-07T12:40:00Z",
 "turnier": "Copenhagen, Denmark, Qualifying"
+}
+},
+"b": {
+"spiele7": 2,
+"saetze7": 4,
+"games7": 33,
+"min7": 131,
+"minN": 2,
+"letztesMin": 66,
+"letztesGames": 17,
+"dreisatz7": 0,
+"siege7": 2,
+"letztes": "2026-12-07T12:40:00Z",
+"quali": true,
+"vorOrt": {
+"land": "GR",
+"tz": 2,
+"start": "2026-12-01T12:40:00Z",
+"turnier": "Hersonissos 5, Greece"
 }
 }
 },
@@ -352,143 +76,12 @@
 "land": "DK",
 "tz": 1
 },
-"rangA": 749,
-"rangB": 596
-},
-{
-"id": "id1205291877531598",
-"start": "2026-12-08T10:00:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Giles Hussey",
-"b": "Karim Bennani",
-"aRoh": "Hussey, Giles",
-"bRoh": "Bennani, Karim",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.56,
-2.25
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 450343,
-"p2Id": 915685,
-"sapId": 17705738,
-"landA": "GB",
-"landB": "MA",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 45,
-"min7": 221,
-"minN": 2,
-"letztesMin": 119,
-"letztesGames": 22,
-"dreisatz7": 0,
-"siege7": 1,
-"letztes": "2026-12-03T11:20:00Z",
-"quali": false,
-"vorOrt": {
-"land": "EG",
-"tz": 2,
-"start": "2026-12-02T10:50:00Z",
-"turnier": "Soma Bay 2, Egypt"
-}
-},
-"b": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 41,
-"min7": 192,
-"minN": 2,
-"letztesMin": 93,
-"letztesGames": 20,
-"dreisatz7": 0,
-"siege7": 1,
-"letztes": "2026-12-02T10:50:00Z",
-"quali": false,
-"vorOrt": {
-"land": "EG",
-"tz": 2,
-"start": "2026-12-03T11:20:00Z",
-"turnier": "Soma Bay 2, Egypt"
-}
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 322,
-"rangB": 479
-},
-{
-"id": "id1205291877531604",
-"start": "2026-12-08T10:00:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Sergi Perez Contri",
-"b": "John Echeverria",
-"aRoh": "Perez Contri, Sergi",
-"bRoh": "Echeverria, John",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.25,
-1.56
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 108563,
-"p2Id": 290936,
-"sapId": 17705741,
-"landA": "ES",
-"landB": "ES",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 0
-},
-"b": {
-"spiele7": 0
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 406,
-"rangB": 519,
-"warnungen": [
-{
-"typ": "pause",
-"text": "Pause: letztes Spiel vor 50 Tagen",
-"seite": "A"
-}
-]
+"rangA": 383,
+"rangB": 796
 },
 {
 "id": "id1205291877617342",
-"start": "2026-12-08T10:00:00.000Z",
+"start": "2026-12-08T11:00:00.000Z",
 "turnier": "Monastir 3 Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -554,552 +147,6 @@
 "seite": "A"
 }
 ]
-},
-{
-"id": "id1205398077531640",
-"start": "2026-12-08T10:00:00.000Z",
-"turnier": "Trnava 2 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Tomas Lanik",
-"b": "Peter Makk",
-"aRoh": "Lanik, Tomas",
-"bRoh": "Makk, Peter",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-3.7,
-1.23
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 53980,
-"p1Id": 759900,
-"p2Id": 252727,
-"sapId": 17705727,
-"landA": "SK",
-"landB": "HU",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 0,
-"vorOrt": {
-"land": "EG",
-"tz": 2,
-"start": "2026-12-05T10:25:00Z",
-"turnier": "Soma Bay 2, Egypt"
-}
-},
-"b": {
-"spiele7": 3,
-"saetze7": 6,
-"games7": 41,
-"min7": 150,
-"minN": 2,
-"letztesMin": 71,
-"letztesGames": 15,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-05T10:25:00Z",
-"quali": false
-}
-},
-"ort": {
-"land": "SK",
-"tz": 1
-},
-"rangA": 1287,
-"rangB": 470
-},
-{
-"id": "id1205398077616418",
-"start": "2026-12-08T10:00:00.000Z",
-"turnier": "Trnava 2 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Antoine Ghibaudo",
-"b": "Jelle Sels",
-"aRoh": "Ghibaudo, Antoine",
-"bRoh": "Sels, Jelle",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.48,
-2.45
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 53980,
-"p1Id": 675527,
-"p2Id": 56361,
-"sapId": 17714840,
-"landA": "FR",
-"landB": "NL",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 0,
-"vorOrt": {
-"land": "SK",
-"tz": 1,
-"start": "2026-12-07T12:55:00Z",
-"turnier": "Trnava 2, Slovakia, Qualifying"
-}
-},
-"b": {
-"spiele7": 3,
-"saetze7": 7,
-"games7": 61,
-"min7": 285,
-"minN": 3,
-"letztesMin": 77,
-"letztesGames": 16,
-"dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-07T12:55:00Z",
-"quali": true
-}
-},
-"ort": {
-"land": "SK",
-"tz": 1
-},
-"rangA": 511,
-"rangB": 733
-},
-{
-"id": "id1205398077616424",
-"start": "2026-12-08T10:00:00.000Z",
-"turnier": "Trnava 2 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Ivan Ivanov",
-"b": "Iiro Vasa",
-"aRoh": "Ivanov, Ivan",
-"bRoh": "Vasa, Iiro",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.2,
-4.0
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 53980,
-"p1Id": 978611,
-"p2Id": 622736,
-"sapId": 17714841,
-"landA": "BG",
-"landB": "FI",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 4,
-"saetze7": 8,
-"games7": 71,
-"min7": 302,
-"minN": 4,
-"letztesMin": 55,
-"letztesGames": 16,
-"dreisatz7": 1,
-"siege7": 3,
-"letztes": "2026-12-05T12:30:00Z",
-"quali": false,
-"vorOrt": {
-"land": "SK",
-"tz": 1,
-"start": "2026-12-07T10:00:00Z",
-"turnier": "Trnava 2, Slovakia, Qualifying"
-}
-},
-"b": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 44,
-"min7": 186,
-"minN": 2,
-"letztesMin": 86,
-"letztesGames": 21,
-"dreisatz7": 1,
-"siege7": 1,
-"letztes": "2026-12-07T10:00:00Z",
-"quali": true,
-"vorOrt": {
-"land": "SK",
-"tz": 1,
-"start": "2026-12-05T12:30:00Z",
-"turnier": "Trnava, Slovakia"
-}
-}
-},
-"ort": {
-"land": "SK",
-"tz": 1
-},
-"rangA": 427,
-"rangB": 934
-},
-{
-"id": "id1205283077531708",
-"start": "2026-12-08T10:10:00.000Z",
-"turnier": "Copenhagen Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Buvaysar Gadamauri",
-"b": "Geoffrey Blancaneaux",
-"aRoh": "Gadamauri, Buvaysar",
-"bRoh": "Blancaneaux, Geoffrey",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.7,
-2.0
-]
-},
-"pausiert": [
-"winamax"
-],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52830,
-"p1Id": 268441,
-"p2Id": 141882,
-"sapId": 17705408,
-"landA": "BE",
-"landB": "FR",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 0,
-"vorOrt": {
-"land": "MD",
-"tz": 2,
-"start": "2026-12-05T12:00:00Z",
-"turnier": "Chisinau Indoors, Moldova"
-}
-},
-"b": {
-"spiele7": 4,
-"saetze7": 9,
-"games7": 83,
-"min7": 440,
-"minN": 4,
-"letztesMin": 83,
-"letztesGames": 18,
-"dreisatz7": 1,
-"siege7": 3,
-"letztes": "2026-12-05T12:00:00Z",
-"quali": false
-}
-},
-"ort": {
-"land": "DK",
-"tz": 1
-},
-"rangA": 295,
-"rangB": 431
-},
-{
-"id": "id1205283077616506",
-"start": "2026-12-08T10:10:00.000Z",
-"turnier": "Copenhagen Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Jacopo Vasami",
-"b": "Filip Pieczonka",
-"aRoh": "Vasami, Jacopo",
-"bRoh": "Pieczonka, Filip",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-3.05,
-1.32
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52830,
-"p1Id": 1181751,
-"p2Id": 614090,
-"sapId": 17714865,
-"landA": "IT",
-"landB": "PL",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 15,
-"min7": 57,
-"minN": 1,
-"letztesMin": 57,
-"letztesGames": 15,
-"dreisatz7": 0,
-"siege7": 0,
-"letztes": "2026-12-01T12:40:00Z",
-"quali": false,
-"vorOrt": {
-"land": "DK",
-"tz": 1,
-"start": "2026-12-07T12:40:00Z",
-"turnier": "Copenhagen, Denmark, Qualifying"
-}
-},
-"b": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 33,
-"min7": 131,
-"minN": 2,
-"letztesMin": 66,
-"letztesGames": 17,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T12:40:00Z",
-"quali": true,
-"vorOrt": {
-"land": "GR",
-"tz": 2,
-"start": "2026-12-01T12:40:00Z",
-"turnier": "Hersonissos 5, Greece"
-}
-}
-},
-"ort": {
-"land": "DK",
-"tz": 1
-},
-"rangA": 383,
-"rangB": 796
-},
-{
-"id": "id1205291877617336",
-"start": "2026-12-08T11:10:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Lorenzo Carboni",
-"b": "Filip Misolic",
-"aRoh": "Carboni, Lorenzo",
-"bRoh": "Misolic, Filip",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.85,
-1.36
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 983047,
-"p2Id": 248779,
-"sapId": 17714924,
-"landA": "IT",
-"landB": "AT",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 32,
-"min7": 165,
-"minN": 2,
-"letztesMin": 98,
-"letztesGames": 17,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T10:45:00Z",
-"quali": true,
-"vorOrt": {
-"land": "EG",
-"tz": 2,
-"start": "2026-12-06T10:00:00Z",
-"turnier": "Soma Bay 2, Egypt"
-}
-},
-"b": {
-"spiele7": 4,
-"saetze7": 8,
-"games7": 75,
-"min7": 352,
-"minN": 4,
-"letztesMin": 108,
-"letztesGames": 22,
-"dreisatz7": 0,
-"siege7": 3,
-"letztes": "2026-12-06T10:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "TN",
-"tz": 1,
-"start": "2026-12-07T10:45:00Z",
-"turnier": "Monastir 3, Tunisia, Qualifying"
-}
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 547,
-"rangB": 469
-},
-{
-"id": "id1205291877617338",
-"start": "2026-12-08T11:10:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Giorgio Tabacco",
-"b": "Robin Bertrand",
-"aRoh": "Tabacco, Giorgio",
-"bRoh": "Bertrand, Robin",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.64,
-2.1
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 755041,
-"p2Id": 679699,
-"sapId": 17714925,
-"landA": "IT",
-"landB": "FR",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 29,
-"min7": 163,
-"minN": 2,
-"letztesMin": 65,
-"letztesGames": 13,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T10:45:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "TN",
-"tz": 1,
-"start": "2026-12-07T10:45:00Z",
-"turnier": "Monastir 3, Tunisia, Qualifying"
-}
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 429,
-"rangB": 402
-},
-{
-"id": "id1205291877617340",
-"start": "2026-12-08T11:10:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Oleksandr Ovcharenko",
-"b": "Fausto Tabacco",
-"aRoh": "Ovcharenko, Oleksandr",
-"bRoh": "Tabacco, Fausto",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.47,
-2.45
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 301896,
-"p2Id": 447687,
-"sapId": 17714926,
-"landA": "UA",
-"landB": "IT",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 39,
-"min7": 162,
-"minN": 2,
-"letztesMin": 67,
-"letztesGames": 16,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T10:45:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "TN",
-"tz": 1,
-"start": "2026-12-07T10:45:00Z",
-"turnier": "Monastir 3, Tunisia, Qualifying"
-}
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 447,
-"rangB": 468
 },
 {
 "id": "id1205398077616416",
@@ -1336,8 +383,201 @@
 "rangB": 545
 },
 {
+"id": "id1205291877531598",
+"start": "2026-12-08T11:15:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Giles Hussey",
+"b": "Karim Bennani",
+"aRoh": "Hussey, Giles",
+"bRoh": "Bennani, Karim",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.56,
+2.25
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 450343,
+"p2Id": 915685,
+"sapId": 17705738,
+"landA": "GB",
+"landB": "MA",
+"runde": "Round of 32",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 22,
+"min7": 119,
+"minN": 1,
+"letztesMin": 119,
+"letztesGames": 22,
+"dreisatz7": 0,
+"siege7": 0,
+"letztes": "2026-12-03T11:20:00Z",
+"quali": false,
+"vorOrt": {
+"land": "EG",
+"tz": 2,
+"start": "2026-12-02T10:50:00Z",
+"turnier": "Soma Bay 2, Egypt"
+}
+},
+"b": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 20,
+"min7": 93,
+"minN": 1,
+"letztesMin": 93,
+"letztesGames": 20,
+"dreisatz7": 0,
+"siege7": 0,
+"letztes": "2026-12-02T10:50:00Z",
+"quali": false,
+"vorOrt": {
+"land": "EG",
+"tz": 2,
+"start": "2026-12-03T11:20:00Z",
+"turnier": "Soma Bay 2, Egypt"
+}
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 322,
+"rangB": 479
+},
+{
+"id": "id1205291877531604",
+"start": "2026-12-08T11:15:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Sergi Perez Contri",
+"b": "John Echeverria",
+"aRoh": "Perez Contri, Sergi",
+"bRoh": "Echeverria, John",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+2.25,
+1.56
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 108563,
+"p2Id": 290936,
+"sapId": 17705741,
+"landA": "ES",
+"landB": "ES",
+"runde": "Round of 32",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 0
+},
+"b": {
+"spiele7": 0
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 406,
+"rangB": 519,
+"warnungen": [
+{
+"typ": "pause",
+"text": "Pause: letztes Spiel vor 50 Tagen",
+"seite": "A"
+}
+]
+},
+{
+"id": "id1205283077616504",
+"start": "2026-12-08T11:30:00.000Z",
+"turnier": "Copenhagen Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Arthur Cazaux",
+"b": "Mert Alkaya",
+"aRoh": "Cazaux, Arthur",
+"bRoh": "Alkaya, Mert",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.16,
+4.4
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52830,
+"p1Id": 445419,
+"p2Id": 211992,
+"sapId": 17714864,
+"landA": "FR",
+"landB": "TR",
+"runde": "Round of 32",
+"gt": "Hardcourt indoor",
+"form": {
+"a": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 16,
+"min7": 71,
+"minN": 1,
+"letztesMin": 71,
+"letztesGames": 16,
+"dreisatz7": 0,
+"siege7": 1,
+"letztes": "2026-12-07T09:00:00Z",
+"quali": true
+},
+"b": {
+"spiele7": 0,
+"vorOrt": {
+"land": "DK",
+"tz": 1,
+"start": "2026-12-07T09:00:00Z",
+"turnier": "Copenhagen, Denmark, Qualifying"
+}
+}
+},
+"ort": {
+"land": "DK",
+"tz": 1
+},
+"rangA": 672,
+"rangB": 363
+},
+{
 "id": "id1205283077531710",
-"start": "2026-12-08T11:20:00.000Z",
+"start": "2026-12-08T12:10:00.000Z",
 "turnier": "Copenhagen Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -1398,197 +638,48 @@
 "rangB": 288
 },
 {
-"id": "id1205283077616504",
-"start": "2026-12-08T11:20:00.000Z",
-"turnier": "Copenhagen Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Arthur Cazaux",
-"b": "Mert Alkaya",
-"aRoh": "Cazaux, Arthur",
-"bRoh": "Alkaya, Mert",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.18,
-4.1
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52830,
-"p1Id": 445419,
-"p2Id": 211992,
-"sapId": 17714864,
-"landA": "FR",
-"landB": "TR",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 16,
-"min7": 71,
-"minN": 1,
-"letztesMin": 71,
-"letztesGames": 16,
-"dreisatz7": 0,
-"siege7": 1,
-"letztes": "2026-12-07T09:00:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "DK",
-"tz": 1,
-"start": "2026-12-07T09:00:00Z",
-"turnier": "Copenhagen, Denmark, Qualifying"
-}
-}
-},
-"ort": {
-"land": "DK",
-"tz": 1
-},
-"rangA": 672,
-"rangB": 363
-},
-{
-"id": "id1205291877531590",
-"start": "2026-12-08T12:20:00.000Z",
+"id": "id1205291877617338",
+"start": "2026-12-08T12:10:00.000Z",
 "turnier": "Monastir 3 Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
 "belagQuelle": "spieldaten",
-"a": "Yannik Kelm",
-"b": "Roberto Carballes Baena",
-"aRoh": "Kelm, Yannik",
-"bRoh": "Carballes Baena, Roberto",
+"a": "Giorgio Tabacco",
+"b": "Robin Bertrand",
+"aRoh": "Tabacco, Giorgio",
+"bRoh": "Bertrand, Robin",
 "aInDb": true,
 "bInDb": true,
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-2.05,
-1.68
+1.64,
+2.1
 ]
 },
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
 "tid": 52918,
-"p1Id": 831458,
-"p2Id": 51141,
-"sapId": 17705734,
-"landA": "DE",
-"landB": "ES",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 0
-},
-"b": {
-"spiele7": 0
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 436,
-"rangB": 272
-},
-{
-"id": "id1205291877531596",
-"start": "2026-12-08T12:20:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Eliakim Coulibaly",
-"b": "Duje Ajdukovic",
-"aRoh": "Coulibaly, Eliakim",
-"bRoh": "Ajdukovic, Duje",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.84,
-1.84
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 603820,
-"p2Id": 226132,
-"sapId": 17705737,
-"landA": "CI",
-"landB": "HR",
-"runde": "Round of 32",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 0
-},
-"b": {
-"spiele7": 0
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 359,
-"rangB": 361
-},
-{
-"id": "id1205291877617334",
-"start": "2026-12-08T12:20:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Alberto Barroso Campos",
-"b": "Gilles Arnaud Bailly",
-"aRoh": "Barroso Campos, Alberto",
-"bRoh": "Bailly, Gilles Arnaud",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 111609,
-"p2Id": 870877,
-"sapId": 17714927,
-"landA": "ES",
-"landB": "BE",
+"p1Id": 755041,
+"p2Id": 679699,
+"sapId": 17714925,
+"landA": "IT",
+"landB": "FR",
 "runde": "Round of 32",
 "gt": "Hardcourt outdoor",
 "form": {
 "a": {
 "spiele7": 2,
-"saetze7": 5,
-"games7": 44,
-"min7": 172,
-"minN": 1,
-"letztesMin": 172,
-"letztesGames": 31,
-"dreisatz7": 1,
+"saetze7": 4,
+"games7": 29,
+"min7": 163,
+"minN": 2,
+"letztesMin": 65,
+"letztesGames": 13,
+"dreisatz7": 0,
 "siege7": 2,
-"letztes": "2026-12-07T12:05:00Z",
+"letztes": "2026-12-07T10:45:00Z",
 "quali": true
 },
 "b": {
@@ -1596,7 +687,7 @@
 "vorOrt": {
 "land": "TN",
 "tz": 1,
-"start": "2026-12-07T12:05:00Z",
+"start": "2026-12-07T10:45:00Z",
 "turnier": "Monastir 3, Tunisia, Qualifying"
 }
 }
@@ -1605,8 +696,8 @@
 "land": "TN",
 "tz": 1
 },
-"rangA": 823,
-"rangB": 400
+"rangA": 429,
+"rangB": 402
 },
 {
 "id": "id1205398077531624",
@@ -1624,8 +715,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.84,
-1.86
+1.72,
+1.98
 ]
 },
 "pausiert": [],
@@ -1733,8 +824,148 @@
 "rangB": 516
 },
 {
+"id": "id1205291877617336",
+"start": "2026-12-08T12:25:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Lorenzo Carboni",
+"b": "Filip Misolic",
+"aRoh": "Carboni, Lorenzo",
+"bRoh": "Misolic, Filip",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+2.85,
+1.36
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 983047,
+"p2Id": 248779,
+"sapId": 17714924,
+"landA": "IT",
+"landB": "AT",
+"runde": "Round of 32",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 2,
+"saetze7": 4,
+"games7": 32,
+"min7": 165,
+"minN": 2,
+"letztesMin": 98,
+"letztesGames": 17,
+"dreisatz7": 0,
+"siege7": 2,
+"letztes": "2026-12-07T10:45:00Z",
+"quali": true,
+"vorOrt": {
+"land": "EG",
+"tz": 2,
+"start": "2026-12-06T10:00:00Z",
+"turnier": "Soma Bay 2, Egypt"
+}
+},
+"b": {
+"spiele7": 4,
+"saetze7": 8,
+"games7": 75,
+"min7": 352,
+"minN": 4,
+"letztesMin": 108,
+"letztesGames": 22,
+"dreisatz7": 0,
+"siege7": 3,
+"letztes": "2026-12-06T10:00:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TN",
+"tz": 1,
+"start": "2026-12-07T10:45:00Z",
+"turnier": "Monastir 3, Tunisia, Qualifying"
+}
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 547,
+"rangB": 469
+},
+{
+"id": "id1205291877617340",
+"start": "2026-12-08T12:25:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Oleksandr Ovcharenko",
+"b": "Fausto Tabacco",
+"aRoh": "Ovcharenko, Oleksandr",
+"bRoh": "Tabacco, Fausto",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.47,
+2.45
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 301896,
+"p2Id": 447687,
+"sapId": 17714926,
+"landA": "UA",
+"landB": "IT",
+"runde": "Round of 32",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 2,
+"saetze7": 4,
+"games7": 39,
+"min7": 162,
+"minN": 2,
+"letztesMin": 67,
+"letztesGames": 16,
+"dreisatz7": 0,
+"siege7": 2,
+"letztes": "2026-12-07T10:45:00Z",
+"quali": true
+},
+"b": {
+"spiele7": 0,
+"vorOrt": {
+"land": "TN",
+"tz": 1,
+"start": "2026-12-07T10:45:00Z",
+"turnier": "Monastir 3, Tunisia, Qualifying"
+}
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 447,
+"rangB": 468
+},
+{
 "id": "id1205283077531694",
-"start": "2026-12-08T12:30:00.000Z",
+"start": "2026-12-08T12:40:00.000Z",
 "turnier": "Copenhagen Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -1765,15 +996,15 @@
 "gt": "Hardcourt indoor",
 "form": {
 "a": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 38,
-"min7": 159,
-"minN": 2,
+"spiele7": 1,
+"saetze7": 3,
+"games7": 23,
+"min7": 102,
+"minN": 1,
 "letztesMin": 102,
 "letztesGames": 23,
 "dreisatz7": 1,
-"siege7": 1,
+"siege7": 0,
 "letztes": "2026-12-04T12:00:00Z",
 "quali": false,
 "vorOrt": {
@@ -1809,84 +1040,6 @@
 },
 "rangA": 463,
 "rangB": 460
-},
-{
-"id": "id1205283077616502",
-"start": "2026-12-08T12:30:00.000Z",
-"turnier": "Copenhagen Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "William Rejchtman Vinciguerra",
-"b": "Karl Friberg",
-"aRoh": "Rejchtman Vinciguerra, William",
-"bRoh": "Friberg, Karl",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.85,
-1.36
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52830,
-"p1Id": 930403,
-"p2Id": 152726,
-"sapId": 17714863,
-"landA": "SE",
-"landB": "SE",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 50,
-"min7": 208,
-"minN": 2,
-"letztesMin": 70,
-"letztesGames": 18,
-"dreisatz7": 1,
-"siege7": 1,
-"letztes": "2026-12-07T13:40:00Z",
-"quali": true,
-"vorOrt": {
-"land": "DK",
-"tz": 1,
-"start": "2026-12-07T13:40:00Z",
-"turnier": "Copenhagen, Denmark, Qualifying"
-}
-},
-"b": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 38,
-"min7": 164,
-"minN": 2,
-"letztesMin": 70,
-"letztesGames": 18,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T13:40:00Z",
-"quali": true,
-"vorOrt": {
-"land": "DK",
-"tz": 1,
-"start": "2026-12-07T13:40:00Z",
-"turnier": "Copenhagen, Denmark, Qualifying"
-}
-}
-},
-"ort": {
-"land": "DK",
-"tz": 1
-},
-"rangA": 559,
-"rangB": 767
 },
 {
 "id": "id1200897577533804",
@@ -2082,8 +1235,506 @@
 ]
 },
 {
-"id": "id1205291877531592",
+"id": "id1205283077616502",
+"start": "2026-12-08T13:20:00.000Z",
+"turnier": "Copenhagen Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "William Rejchtman Vinciguerra",
+"b": "Karl Friberg",
+"aRoh": "Rejchtman Vinciguerra, William",
+"bRoh": "Friberg, Karl",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+3.0,
+1.33
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52830,
+"p1Id": 930403,
+"p2Id": 152726,
+"sapId": 17714863,
+"landA": "SE",
+"landB": "SE",
+"runde": "Round of 32",
+"gt": "Hardcourt indoor",
+"form": {
+"a": {
+"spiele7": 2,
+"saetze7": 5,
+"games7": 50,
+"min7": 208,
+"minN": 2,
+"letztesMin": 70,
+"letztesGames": 18,
+"dreisatz7": 1,
+"siege7": 1,
+"letztes": "2026-12-07T13:40:00Z",
+"quali": true,
+"vorOrt": {
+"land": "DK",
+"tz": 1,
+"start": "2026-12-07T13:40:00Z",
+"turnier": "Copenhagen, Denmark, Qualifying"
+}
+},
+"b": {
+"spiele7": 2,
+"saetze7": 4,
+"games7": 38,
+"min7": 164,
+"minN": 2,
+"letztesMin": 70,
+"letztesGames": 18,
+"dreisatz7": 0,
+"siege7": 2,
+"letztes": "2026-12-07T13:40:00Z",
+"quali": true,
+"vorOrt": {
+"land": "DK",
+"tz": 1,
+"start": "2026-12-07T13:40:00Z",
+"turnier": "Copenhagen, Denmark, Qualifying"
+}
+}
+},
+"ort": {
+"land": "DK",
+"tz": 1
+},
+"rangA": 559,
+"rangB": 767
+},
+{
+"id": "id1205291877531590",
+"start": "2026-12-08T13:20:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Yannik Kelm",
+"b": "Roberto Carballes Baena",
+"aRoh": "Kelm, Yannik",
+"bRoh": "Carballes Baena, Roberto",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+2.05,
+1.68
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 831458,
+"p2Id": 51141,
+"sapId": 17705734,
+"landA": "DE",
+"landB": "ES",
+"runde": "Round of 32",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 0
+},
+"b": {
+"spiele7": 0
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 436,
+"rangB": 272
+},
+{
+"id": "id1205398077616412",
 "start": "2026-12-08T13:30:00.000Z",
+"turnier": "Trnava 2 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Andrej Martin",
+"b": "Aidan McHugh",
+"aRoh": "Martin, Andrej",
+"bRoh": "McHugh, Aidan",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+2.55,
+1.44
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 53980,
+"p1Id": 24415,
+"p2Id": 242556,
+"sapId": 17714837,
+"landA": "SK",
+"landB": "GB",
+"runde": "Round of 32",
+"gt": "Hardcourt indoor",
+"form": {
+"a": {
+"spiele7": 0,
+"vorOrt": {
+"land": "SK",
+"tz": 1,
+"start": "2026-12-07T11:45:00Z",
+"turnier": "Trnava 2, Slovakia, Qualifying"
+}
+},
+"b": {
+"spiele7": 3,
+"saetze7": 7,
+"games7": 66,
+"min7": 364,
+"minN": 3,
+"letztesMin": 181,
+"letztesGames": 32,
+"dreisatz7": 1,
+"siege7": 1,
+"letztes": "2026-12-07T11:45:00Z",
+"quali": true
+}
+},
+"ort": {
+"land": "SK",
+"tz": 1
+},
+"rangA": 480,
+"rangB": 687
+},
+{
+"id": "id1205291877531596",
+"start": "2026-12-08T13:35:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Eliakim Coulibaly",
+"b": "Duje Ajdukovic",
+"aRoh": "Coulibaly, Eliakim",
+"bRoh": "Ajdukovic, Duje",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.84,
+1.84
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 603820,
+"p2Id": 226132,
+"sapId": 17705737,
+"landA": "CI",
+"landB": "HR",
+"runde": "Round of 32",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 0
+},
+"b": {
+"spiele7": 0
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 359,
+"rangB": 361
+},
+{
+"id": "id1205291877617334",
+"start": "2026-12-08T13:35:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Alberto Barroso Campos",
+"b": "Gilles Arnaud Bailly",
+"aRoh": "Barroso Campos, Alberto",
+"bRoh": "Bailly, Gilles Arnaud",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": false,
+"quoten": {},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 111609,
+"p2Id": 870877,
+"sapId": 17714927,
+"landA": "ES",
+"landB": "BE",
+"runde": "Round of 32",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 2,
+"saetze7": 5,
+"games7": 44,
+"min7": 172,
+"minN": 1,
+"letztesMin": 172,
+"letztesGames": 31,
+"dreisatz7": 1,
+"siege7": 2,
+"letztes": "2026-12-07T12:05:00Z",
+"quali": true
+},
+"b": {
+"spiele7": 0,
+"vorOrt": {
+"land": "TN",
+"tz": 1,
+"start": "2026-12-07T12:05:00Z",
+"turnier": "Monastir 3, Tunisia, Qualifying"
+}
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 823,
+"rangB": 400
+},
+{
+"id": "id1200897577621414",
+"start": "2026-12-08T14:10:00.000Z",
+"turnier": "Rio de Janeiro Challenger",
+"kategorie": "Challenger",
+"belag": "clay",
+"belagQuelle": "spieldaten",
+"a": "Joao Victor Couto Loureiro",
+"b": "Eduardo Ribeiro",
+"aRoh": "Couto Loureiro, Joao Victor",
+"bRoh": "Ribeiro, Eduardo",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+4.8,
+1.14
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 8975,
+"p1Id": 433906,
+"p2Id": 210592,
+"sapId": 17717004,
+"landA": "BR",
+"landB": "BR",
+"runde": "Round of 32",
+"gt": "Red clay",
+"form": {
+"a": {
+"spiele7": 3,
+"saetze7": 7,
+"games7": 64,
+"min7": 314,
+"minN": 3,
+"letztesMin": 69,
+"letztesGames": 15,
+"dreisatz7": 1,
+"siege7": 2,
+"letztes": "2026-12-07T16:00:00Z",
+"quali": true
+},
+"b": {
+"spiele7": 0,
+"vorOrt": {
+"land": "BR",
+"tz": -3,
+"start": "2026-12-07T16:00:00Z",
+"turnier": "Rio de Janeiro, Brazil, Qualifying"
+}
+}
+},
+"ort": {
+"land": "BR",
+"tz": -3
+},
+"rangA": 832,
+"rangB": 379
+},
+{
+"id": "id1200897577621410",
+"start": "2026-12-08T14:30:00.000Z",
+"turnier": "Rio de Janeiro Challenger",
+"kategorie": "Challenger",
+"belag": "clay",
+"belagQuelle": "spieldaten",
+"a": "Julian Cundom",
+"b": "Santiago Fa Rodriguez Taverna",
+"aRoh": "Cundom, Julian",
+"bRoh": "Rodriguez Taverna, Santiago",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+5.1,
+1.12
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 8975,
+"p1Id": 439696,
+"p2Id": 185434,
+"sapId": 17717001,
+"landA": "AR",
+"landB": "AR",
+"runde": "Round of 32",
+"gt": "Red clay",
+"form": {
+"a": {
+"spiele7": 2,
+"saetze7": 6,
+"games7": 54,
+"min7": 300,
+"minN": 2,
+"letztesMin": 181,
+"letztesGames": 31,
+"dreisatz7": 2,
+"siege7": 2,
+"letztes": "2026-12-07T22:00:00Z",
+"quali": true
+},
+"b": {
+"spiele7": 0,
+"vorOrt": {
+"land": "BR",
+"tz": -3,
+"start": "2026-12-07T22:00:00Z",
+"turnier": "Rio de Janeiro, Brazil, Qualifying"
+}
+}
+},
+"ort": {
+"land": "BR",
+"tz": -3
+},
+"rangA": 1007,
+"rangB": 462,
+"warnungen": [
+{
+"typ": "pause",
+"text": "Pause: letztes Spiel vor 34 Tagen",
+"seite": "B"
+}
+]
+},
+{
+"id": "id1200897577621412",
+"start": "2026-12-08T14:30:00.000Z",
+"turnier": "Rio de Janeiro Challenger",
+"kategorie": "Challenger",
+"belag": "clay",
+"belagQuelle": "spieldaten",
+"a": "Federico Aguilar Cardozo",
+"b": "Pedro Sakamoto",
+"aRoh": "Aguilar Cardozo, Federico",
+"bRoh": "Sakamoto, Pedro",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+2.5,
+1.46
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 8975,
+"p1Id": 225092,
+"p2Id": 65576,
+"sapId": 17717006,
+"landA": "UY",
+"landB": "BR",
+"runde": "Round of 32",
+"gt": "Red clay",
+"form": {
+"a": {
+"spiele7": 3,
+"saetze7": 6,
+"games7": 47,
+"min7": 229,
+"minN": 3,
+"letztesMin": 105,
+"letztesGames": 21,
+"dreisatz7": 0,
+"siege7": 2,
+"letztes": "2026-12-07T16:45:00Z",
+"quali": true,
+"vorOrt": {
+"land": "CO",
+"tz": -5,
+"start": "2026-12-01T23:00:00Z",
+"turnier": "Bogota (Los Lagartos), Colombia"
+}
+},
+"b": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 17,
+"min7": 79,
+"minN": 1,
+"letztesMin": 79,
+"letztesGames": 17,
+"dreisatz7": 0,
+"siege7": 0,
+"letztes": "2026-12-01T23:00:00Z",
+"quali": false,
+"vorOrt": {
+"land": "BR",
+"tz": -3,
+"start": "2026-12-07T16:45:00Z",
+"turnier": "Rio de Janeiro, Brazil, Qualifying"
+}
+}
+},
+"ort": {
+"land": "BR",
+"tz": -3
+},
+"rangA": 958,
+"rangB": 455
+},
+{
+"id": "id1205291877531592",
+"start": "2026-12-08T14:30:00.000Z",
 "turnier": "Monastir 3 Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -2153,7 +1804,7 @@
 },
 {
 "id": "id1205291877531594",
-"start": "2026-12-08T13:30:00.000Z",
+"start": "2026-12-08T14:45:00.000Z",
 "turnier": "Monastir 3 Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -2199,7 +1850,7 @@
 },
 {
 "id": "id1205291877617332",
-"start": "2026-12-08T13:30:00.000Z",
+"start": "2026-12-08T14:45:00.000Z",
 "turnier": "Monastir 3 Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -2213,8 +1864,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.45,
-2.5
+1.44,
+2.55
 ]
 },
 "pausiert": [],
@@ -2258,272 +1909,6 @@
 },
 "rangA": 549,
 "rangB": 353
-},
-{
-"id": "id1205398077616412",
-"start": "2026-12-08T13:30:00.000Z",
-"turnier": "Trnava 2 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Andrej Martin",
-"b": "Aidan McHugh",
-"aRoh": "Martin, Andrej",
-"bRoh": "McHugh, Aidan",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.55,
-1.44
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 53980,
-"p1Id": 24415,
-"p2Id": 242556,
-"sapId": 17714837,
-"landA": "SK",
-"landB": "GB",
-"runde": "Round of 32",
-"gt": "Hardcourt indoor",
-"form": {
-"a": {
-"spiele7": 0,
-"vorOrt": {
-"land": "SK",
-"tz": 1,
-"start": "2026-12-07T11:45:00Z",
-"turnier": "Trnava 2, Slovakia, Qualifying"
-}
-},
-"b": {
-"spiele7": 3,
-"saetze7": 7,
-"games7": 66,
-"min7": 364,
-"minN": 3,
-"letztesMin": 181,
-"letztesGames": 32,
-"dreisatz7": 1,
-"siege7": 1,
-"letztes": "2026-12-07T11:45:00Z",
-"quali": true
-}
-},
-"ort": {
-"land": "SK",
-"tz": 1
-},
-"rangA": 480,
-"rangB": 687
-},
-{
-"id": "id1200897577621414",
-"start": "2026-12-08T14:10:00.000Z",
-"turnier": "Rio de Janeiro Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Joao Victor Couto Loureiro",
-"b": "Eduardo Ribeiro",
-"aRoh": "Couto Loureiro, Joao Victor",
-"bRoh": "Ribeiro, Eduardo",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-4.1,
-1.19
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 8975,
-"p1Id": 433906,
-"p2Id": 210592,
-"sapId": 17717004,
-"landA": "BR",
-"landB": "BR",
-"runde": "Round of 32",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 3,
-"saetze7": 7,
-"games7": 64,
-"min7": 314,
-"minN": 3,
-"letztesMin": 69,
-"letztesGames": 15,
-"dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-07T16:00:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-07T16:00:00Z",
-"turnier": "Rio de Janeiro, Brazil, Qualifying"
-}
-}
-},
-"ort": {
-"land": "BR",
-"tz": -3
-},
-"rangA": 832,
-"rangB": 379
-},
-{
-"id": "id1200897577621410",
-"start": "2026-12-08T14:30:00.000Z",
-"turnier": "Rio de Janeiro Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Julian Cundom",
-"b": "Santiago Fa Rodriguez Taverna",
-"aRoh": "Cundom, Julian",
-"bRoh": "Rodriguez Taverna, Santiago",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 8975,
-"p1Id": 439696,
-"p2Id": 185434,
-"sapId": 17717001,
-"landA": "AR",
-"landB": "AR",
-"runde": "Round of 32",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 6,
-"games7": 54,
-"min7": 300,
-"minN": 2,
-"letztesMin": 181,
-"letztesGames": 31,
-"dreisatz7": 2,
-"siege7": 2,
-"letztes": "2026-12-07T22:00:00Z",
-"quali": true
-},
-"b": {
-"spiele7": 0,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-07T22:00:00Z",
-"turnier": "Rio de Janeiro, Brazil, Qualifying"
-}
-}
-},
-"ort": {
-"land": "BR",
-"tz": -3
-},
-"rangA": 1007,
-"rangB": 462,
-"warnungen": [
-{
-"typ": "pause",
-"text": "Pause: letztes Spiel vor 34 Tagen",
-"seite": "B"
-}
-]
-},
-{
-"id": "id1200897577621412",
-"start": "2026-12-08T14:30:00.000Z",
-"turnier": "Rio de Janeiro Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Federico Aguilar Cardozo",
-"b": "Pedro Sakamoto",
-"aRoh": "Aguilar Cardozo, Federico",
-"bRoh": "Sakamoto, Pedro",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.25,
-1.56
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 8975,
-"p1Id": 225092,
-"p2Id": 65576,
-"sapId": 17717006,
-"landA": "UY",
-"landB": "BR",
-"runde": "Round of 32",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 3,
-"saetze7": 6,
-"games7": 47,
-"min7": 229,
-"minN": 3,
-"letztesMin": 105,
-"letztesGames": 21,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-07T16:45:00Z",
-"quali": true,
-"vorOrt": {
-"land": "CO",
-"tz": -5,
-"start": "2026-12-01T23:00:00Z",
-"turnier": "Bogota (Los Lagartos), Colombia"
-}
-},
-"b": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 17,
-"min7": 79,
-"minN": 1,
-"letztesMin": 79,
-"letztesGames": 17,
-"dreisatz7": 0,
-"siege7": 0,
-"letztes": "2026-12-01T23:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-07T16:45:00Z",
-"turnier": "Rio de Janeiro, Brazil, Qualifying"
-}
-}
-},
-"ort": {
-"land": "BR",
-"tz": -3
-},
-"rangA": 958,
-"rangB": 455
 },
 {
 "id": "id1205291277533688",
@@ -2611,7 +1996,7 @@
 "quoten": {
 "winamax": [
 1.06,
-7.25
+7.0
 ]
 },
 "pausiert": [],
@@ -2672,8 +2057,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-2.2,
-1.58
+2.15,
+1.62
 ]
 },
 "pausiert": [],
@@ -2750,8 +2135,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-6.75,
-1.06
+7.5,
+1.05
 ]
 },
 "pausiert": [],
@@ -2874,7 +2259,7 @@
 "quoten": {
 "winamax": [
 1.12,
-5.2
+5.1
 ]
 },
 "pausiert": [],
@@ -2919,8 +2304,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-2.4,
-1.49
+2.35,
+1.52
 ]
 },
 "pausiert": [],
@@ -3466,8 +2851,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.16,
-4.5
+1.35,
+2.9
 ]
 },
 "pausiert": [],
@@ -3683,8 +3068,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.7,
-2.0
+1.68,
+2.05
 ]
 },
 "pausiert": [],
@@ -3875,7 +3260,7 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-5.0,
+4.9,
 1.13
 ]
 },
@@ -4115,79 +3500,6 @@
 "rangB": 625
 },
 {
-"id": "id1203739577402466",
-"start": "2026-12-09T03:00:00.000Z",
-"turnier": "Nonthaburi 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Matthew Dellavedova",
-"b": "Pierre Delage",
-"aRoh": "Dellavedova, Matthew",
-"bRoh": "Delage, Pierre",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 37395,
-"p1Id": 196440,
-"p2Id": 240926,
-"sapId": 17676292,
-"landA": "AU",
-"landB": "FR",
-"runde": "Round of 16",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 20,
-"min7": 106,
-"minN": 1,
-"letztesMin": 106,
-"letztesGames": 20,
-"dreisatz7": 0,
-"siege7": 1,
-"letztes": "2026-12-08T03:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "TH",
-"tz": 7,
-"start": "2026-12-07T08:50:00Z",
-"turnier": "Nonthaburi 3, Thailand"
-}
-},
-"b": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 17,
-"min7": 58,
-"minN": 1,
-"letztesMin": 58,
-"letztesGames": 17,
-"dreisatz7": 0,
-"siege7": 1,
-"letztes": "2026-12-07T08:50:00Z",
-"quali": false,
-"vorOrt": {
-"land": "TH",
-"tz": 7,
-"start": "2026-12-08T03:00:00Z",
-"turnier": "Nonthaburi 3, Thailand"
-}
-}
-},
-"ort": {
-"land": "TH",
-"tz": 7
-},
-"rangA": 218,
-"rangB": 578
-},
-{
 "id": "id1203739577402468",
 "start": "2026-12-09T03:00:00.000Z",
 "turnier": "Nonthaburi 3 Challenger",
@@ -4203,8 +3515,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-3.0,
-1.33
+3.05,
+1.32
 ]
 },
 "pausiert": [],
@@ -4266,8 +3578,203 @@
 "rangB": 413
 },
 {
-"id": "id1203739577402488",
+"id": "id1203739577402490",
 "start": "2026-12-09T03:00:00.000Z",
+"turnier": "Nonthaburi 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Yasutaka Uchiyama",
+"b": "Florent Bax",
+"aRoh": "Uchiyama, Yasutaka",
+"bRoh": "Bax, Florent",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": false,
+"quoten": {},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 37395,
+"p1Id": 46390,
+"p2Id": 269523,
+"sapId": 17676294,
+"landA": "JP",
+"landB": "FR",
+"runde": "Round of 16",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 1,
+"saetze7": 3,
+"games7": 20,
+"min7": 118,
+"minN": 1,
+"letztesMin": 118,
+"letztesGames": 20,
+"dreisatz7": 1,
+"siege7": 1,
+"letztes": "2026-12-07T06:40:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TH",
+"tz": 7,
+"start": "2026-12-08T03:00:00Z",
+"turnier": "Nonthaburi 3, Thailand"
+}
+},
+"b": {
+"spiele7": 1,
+"saetze7": 3,
+"games7": 34,
+"min7": 149,
+"minN": 1,
+"letztesMin": 149,
+"letztesGames": 34,
+"dreisatz7": 1,
+"siege7": 1,
+"letztes": "2026-12-08T03:00:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TH",
+"tz": 7,
+"start": "2026-12-07T06:40:00Z",
+"turnier": "Nonthaburi 3, Thailand"
+}
+}
+},
+"ort": {
+"land": "TH",
+"tz": 7
+},
+"rangA": 607,
+"rangB": 333
+},
+{
+"id": "id1203739577402492",
+"start": "2026-12-09T03:00:00.000Z",
+"turnier": "Nonthaburi 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "kalender",
+"a": "Yaroslav Demin",
+"b": "Max Purcell",
+"aRoh": "Demin, Yaroslav",
+"bRoh": "Purcell, Max",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": false,
+"quoten": {},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 37395,
+"p1Id": 762700,
+"p2Id": 124658
+},
+{
+"id": "id1203739577402494",
+"start": "2026-12-09T03:00:00.000Z",
+"turnier": "Nonthaburi 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "kalender",
+"a": "Filip Peliwo",
+"b": "Marat Sharipov",
+"aRoh": "Peliwo, Filip",
+"bRoh": "Sharipov, Marat",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": false,
+"quoten": {},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 37395,
+"p1Id": 49660,
+"p2Id": 620338
+},
+{
+"id": "id1203739577402466",
+"start": "2026-12-09T03:30:00.000Z",
+"turnier": "Nonthaburi 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Matthew Dellavedova",
+"b": "Pierre Delage",
+"aRoh": "Dellavedova, Matthew",
+"bRoh": "Delage, Pierre",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.15,
+4.6
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 37395,
+"p1Id": 196440,
+"p2Id": 240926,
+"sapId": 17676292,
+"landA": "AU",
+"landB": "FR",
+"runde": "Round of 16",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 20,
+"min7": 106,
+"minN": 1,
+"letztesMin": 106,
+"letztesGames": 20,
+"dreisatz7": 0,
+"siege7": 1,
+"letztes": "2026-12-08T03:00:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TH",
+"tz": 7,
+"start": "2026-12-07T08:50:00Z",
+"turnier": "Nonthaburi 3, Thailand"
+}
+},
+"b": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 17,
+"min7": 58,
+"minN": 1,
+"letztesMin": 58,
+"letztesGames": 17,
+"dreisatz7": 0,
+"siege7": 1,
+"letztes": "2026-12-07T08:50:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TH",
+"tz": 7,
+"start": "2026-12-08T03:00:00Z",
+"turnier": "Nonthaburi 3, Thailand"
+}
+}
+},
+"ort": {
+"land": "TH",
+"tz": 7
+},
+"rangA": 218,
+"rangB": 578
+},
+{
+"id": "id1203739577402488",
+"start": "2026-12-09T03:30:00.000Z",
 "turnier": "Nonthaburi 3 Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -4278,8 +3785,13 @@
 "bRoh": "Jones, Maximus",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.43,
+2.6
+]
+},
 "pausiert": [],
 "pinnacle": null,
 "maerkte": null,
@@ -4427,8 +3939,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.41,
-2.65
+1.39,
+2.7
 ]
 },
 "pausiert": [],
@@ -4618,79 +4130,6 @@
 "rangB": 922
 },
 {
-"id": "id1205291877402340",
-"start": "2026-12-09T10:00:00.000Z",
-"turnier": "Monastir 3 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Jacopo Berrettini",
-"b": "Pavel Lagutin",
-"aRoh": "Berrettini, Jacopo",
-"bRoh": "Lagutin, Pavel",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": false,
-"quoten": {},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 52918,
-"p1Id": 221538,
-"p2Id": 1218077,
-"sapId": 17676162,
-"landA": "IT",
-"landB": "RU",
-"runde": "Round of 16",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 1,
-"saetze7": 3,
-"games7": 32,
-"min7": 162,
-"minN": 1,
-"letztesMin": 162,
-"letztesGames": 32,
-"dreisatz7": 1,
-"siege7": 1,
-"letztes": "2026-12-07T13:50:00Z",
-"quali": false,
-"vorOrt": {
-"land": "TN",
-"tz": 1,
-"start": "2026-12-07T15:15:00Z",
-"turnier": "Monastir 3, Tunisia"
-}
-},
-"b": {
-"spiele7": 1,
-"saetze7": 2,
-"games7": 15,
-"min7": 65,
-"minN": 1,
-"letztesMin": 65,
-"letztesGames": 15,
-"dreisatz7": 0,
-"siege7": 1,
-"letztes": "2026-12-07T15:15:00Z",
-"quali": false,
-"vorOrt": {
-"land": "TN",
-"tz": 1,
-"start": "2026-12-07T13:50:00Z",
-"turnier": "Monastir 3, Tunisia"
-}
-}
-},
-"ort": {
-"land": "TN",
-"tz": 1
-},
-"rangA": 1315,
-"rangB": 337
-},
-{
 "id": "id1205398077531626",
 "start": "2026-12-09T10:00:00.000Z",
 "turnier": "Trnava 2 Challenger",
@@ -4706,7 +4145,7 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-5.3,
+5.4,
 1.11
 ]
 },
@@ -4769,7 +4208,7 @@
 "quoten": {
 "winamax": [
 1.01,
-10.0
+10.5
 ]
 },
 "pausiert": [],
@@ -4960,6 +4399,79 @@
 },
 "rangA": 650,
 "rangB": 269
+},
+{
+"id": "id1205291877402340",
+"start": "2026-12-09T11:00:00.000Z",
+"turnier": "Monastir 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Jacopo Berrettini",
+"b": "Pavel Lagutin",
+"aRoh": "Berrettini, Jacopo",
+"bRoh": "Lagutin, Pavel",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": false,
+"quoten": {},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 52918,
+"p1Id": 221538,
+"p2Id": 1218077,
+"sapId": 17676162,
+"landA": "IT",
+"landB": "RU",
+"runde": "Round of 16",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 1,
+"saetze7": 3,
+"games7": 32,
+"min7": 162,
+"minN": 1,
+"letztesMin": 162,
+"letztesGames": 32,
+"dreisatz7": 1,
+"siege7": 1,
+"letztes": "2026-12-07T13:50:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TN",
+"tz": 1,
+"start": "2026-12-07T15:15:00Z",
+"turnier": "Monastir 3, Tunisia"
+}
+},
+"b": {
+"spiele7": 1,
+"saetze7": 2,
+"games7": 15,
+"min7": 65,
+"minN": 1,
+"letztesMin": 65,
+"letztesGames": 15,
+"dreisatz7": 0,
+"siege7": 1,
+"letztes": "2026-12-07T15:15:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TN",
+"tz": 1,
+"start": "2026-12-07T13:50:00Z",
+"turnier": "Monastir 3, Tunisia"
+}
+}
+},
+"ort": {
+"land": "TN",
+"tz": 1
+},
+"rangA": 1315,
+"rangB": 337
 },
 {
 "id": "id1201475477611222",
