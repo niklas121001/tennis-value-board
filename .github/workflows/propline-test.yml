@@ -1,0 +1,13 @@
+name: PropLine-Test
+on: { workflow_dispatch: {} }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - working-directory: scripts
+        env:
+          PROPLINE_KEY: ${{ secrets.PROPLINE_KEY }}
+        run: python test_propline.py
