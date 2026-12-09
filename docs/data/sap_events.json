@@ -6420,7 +6420,7 @@
 "17705723": {
 "id": 17705723,
 "start": "2026-12-09T13:10:00Z",
-"min": null,
+"min": 52,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
@@ -6433,9 +6433,9 @@
 "aL": "SK",
 "hR": 305,
 "aR": null,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
 "satz": [
 [
@@ -6443,8 +6443,8 @@
 1
 ],
 [
-1,
-1
+6,
+2
 ]
 ]
 },
@@ -8705,7 +8705,7 @@
 "17676343": {
 "id": 17676343,
 "start": "2026-12-09T12:40:00Z",
-"min": null,
+"min": 101,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
@@ -8718,9 +8718,9 @@
 "aL": "FR",
 "hR": 619,
 "aR": 511,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -8728,8 +8728,8 @@
 4
 ],
 [
-1,
-0
+7,
+5
 ]
 ]
 },
@@ -9940,7 +9940,7 @@
 },
 "17676225": {
 "id": 17676225,
-"start": "2026-12-09T14:10:00Z",
+"start": "2026-12-09T15:40:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
@@ -9963,7 +9963,7 @@
 "17714144": {
 "id": 17714144,
 "start": "2026-12-09T13:00:00Z",
-"min": null,
+"min": 136,
 "kat": "ATP",
 "turnier": "Next Gen Finals Reggio Calabria, Italy, Blue Group",
 "belag": "hard",
@@ -9976,9 +9976,9 @@
 "aL": "IT",
 "hR": 135,
 "aR": 453,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": null,
 "satz": [
 [
@@ -9987,13 +9987,25 @@
 ],
 [
 2,
+4
+],
+[
+4,
 1
+],
+[
+4,
+3
+],
+[
+4,
+3
 ]
 ]
 },
 "17714057": {
 "id": 17714057,
-"start": "2026-12-09T14:10:00Z",
+"start": "2026-12-09T15:35:00Z",
 "min": null,
 "kat": "ATP",
 "turnier": "Next Gen Finals Reggio Calabria, Italy, Blue Group",
@@ -10016,7 +10028,7 @@
 "17676052": {
 "id": 17676052,
 "start": "2026-12-09T13:05:00Z",
-"min": null,
+"min": 64,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
 "belag": "hard",
@@ -10029,9 +10041,9 @@
 "aL": "DK",
 "hR": 539,
 "aR": 349,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10039,8 +10051,8 @@
 2
 ],
 [
-0,
-0
+6,
+3
 ]
 ]
 },
@@ -10408,7 +10420,7 @@
 "17676167": {
 "id": 17676167,
 "start": "2026-12-09T13:05:00Z",
-"min": null,
+"min": 49,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
 "belag": "hard",
@@ -10421,9 +10433,9 @@
 "aL": "IT",
 "hR": 174,
 "aR": 468,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10431,7 +10443,7 @@
 0
 ],
 [
-2,
+6,
 0
 ]
 ]
@@ -10460,8 +10472,8 @@
 },
 "17676333": {
 "id": 17676333,
-"start": "2026-12-09T13:20:00Z",
-"min": null,
+"start": "2026-12-09T14:15:00Z",
+"min": 64,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
@@ -10474,15 +10486,24 @@
 "aL": "HU",
 "hR": 427,
 "aR": 470,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+1
+],
+[
+6,
+4
+]
+]
 },
 "17676334": {
 "id": 17676334,
-"start": "2026-12-09T13:20:00Z",
+"start": "2026-12-09T14:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
@@ -10496,11 +10517,16 @@
 "aL": "SK",
 "hR": 545,
 "aR": 820,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+6
+]
+]
 },
 "17676060": {
 "id": 17676060,
@@ -10594,13 +10620,21 @@
 "hR": 958,
 "aR": 462,
 "st": "inprogress",
-"desc": "1st set",
+"desc": "3rd set",
 "w": null,
 "runde": "Round of 16",
 "satz": [
 [
-3,
+4,
+6
+],
+[
+6,
 4
+],
+[
+2,
+5
 ]
 ]
 },
@@ -10643,7 +10677,7 @@
 "hR": 722,
 "aR": 310,
 "st": "inprogress",
-"desc": "2nd set",
+"desc": "3rd set",
 "w": null,
 "runde": "Round of 16",
 "satz": [
@@ -10652,8 +10686,12 @@
 6
 ],
 [
-0,
-0
+7,
+6
+],
+[
+2,
+4
 ]
 ]
 },
@@ -10703,7 +10741,7 @@
 },
 "17676327": {
 "id": 17676327,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-10T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
@@ -11205,19 +11243,19 @@
 },
 "17676332": {
 "id": 17676332,
-"start": "2026-12-10T09:00:00Z",
+"start": "2026-12-10T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "R16P13",
+"h": "Lui Maxted",
 "a": "Martin Borisiouk",
-"hId": 393288,
+"hId": 322489,
 "aId": 208620,
-"hL": null,
+"hL": "GB",
 "aL": "BY",
-"hR": null,
+"hR": 305,
 "aR": 717,
 "st": "notstarted",
 "desc": "Not started",
@@ -11249,19 +11287,19 @@
 },
 "17676341": {
 "id": 17676341,
-"start": "2026-12-11T09:00:00Z",
+"start": "2026-12-10T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "Qf3",
+"h": "Miloš Karol",
 "a": "Oskari Paldanius",
-"hId": 393294,
+"hId": 341853,
 "aId": 497592,
-"hL": null,
+"hL": "SK",
 "aL": "FI",
-"hR": null,
+"hR": 619,
 "aR": 600,
 "st": "notstarted",
 "desc": "Not started",
@@ -11271,20 +11309,20 @@
 },
 "17676044": {
 "id": 17676044,
-"start": "2026-12-11T12:00:00Z",
+"start": "2026-12-10T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
 "belag": "hard",
 "gt": "Hardcourt indoor",
 "h": "Buvaysar Gadamauri",
-"a": "Qf4",
+"a": "Daniel De Jonge",
 "hId": 225214,
-"aId": 393295,
+"aId": 200185,
 "hL": "BE",
-"aL": null,
+"aL": "NL",
 "hR": 295,
-"aR": null,
+"aR": 539,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -11315,20 +11353,42 @@
 },
 "17676173": {
 "id": 17676173,
-"start": "2026-12-11T12:00:00Z",
+"start": "2026-12-10T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
 "belag": "hard",
 "gt": "Hardcourt outdoor",
-"h": "Qf1",
+"h": "Felix Balshaw",
 "a": "Tiago Pereira",
-"hId": 393292,
+"hId": 494195,
 "aId": 409264,
-"hL": null,
+"hL": "FR",
 "aL": "PT",
-"hR": null,
+"hR": 174,
 "aR": 340,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17676340": {
+"id": 17676340,
+"start": "2026-12-11T09:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Trnava 2, Slovakia",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Ivan Ivanov",
+"a": "Qf2",
+"hId": 460276,
+"aId": 393293,
+"hL": "BG",
+"aL": null,
+"hR": 427,
+"aR": null,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
