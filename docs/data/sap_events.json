@@ -6076,7 +6076,7 @@
 "17705410": {
 "id": 17705410,
 "start": "2026-12-09T16:00:00Z",
-"min": null,
+"min": 68,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
 "belag": "hard",
@@ -6089,11 +6089,20 @@
 "aL": "SE",
 "hR": 187,
 "aR": 432,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+6,
+4
+]
+]
 },
 "17705401": {
 "id": 17705401,
@@ -6903,7 +6912,7 @@
 },
 "17706480": {
 "id": 17706480,
-"start": "2026-12-09T17:10:00Z",
+"start": "2026-12-09T20:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "La Paz, Bolivia",
@@ -6917,8 +6926,8 @@
 "aL": "CO",
 "hR": 422,
 "aR": 984,
-"st": "interrupted",
-"desc": "Interrupted",
+"st": "notstarted",
+"desc": "Not started",
 "w": null,
 "runde": "Round of 32",
 "satz": [
@@ -9764,7 +9773,7 @@
 "a": "Stefan Horia Haita",
 "hId": 303492,
 "aId": 486375,
-"hL": "FR",
+"hL": "BR",
 "aL": "RO",
 "hR": 1202,
 "aR": 613,
@@ -9940,8 +9949,8 @@
 },
 "17676225": {
 "id": 17676225,
-"start": "2026-12-09T15:40:00Z",
-"min": null,
+"start": "2026-12-09T16:10:00Z",
+"min": 77,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
 "belag": "clay",
@@ -9954,11 +9963,20 @@
 "aL": "BR",
 "hR": 491,
 "aR": 379,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+4
+],
+[
+6,
+2
+]
+]
 },
 "17714144": {
 "id": 17714144,
@@ -10006,7 +10024,7 @@
 "17714057": {
 "id": 17714057,
 "start": "2026-12-09T15:35:00Z",
-"min": null,
+"min": 49,
 "kat": "ATP",
 "turnier": "Next Gen Finals Reggio Calabria, Italy, Blue Group",
 "belag": "hard",
@@ -10019,11 +10037,24 @@
 "aL": "CZ",
 "hR": 139,
 "aR": 163,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": null,
-"satz": []
+"satz": [
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+]
+]
 },
 "17676052": {
 "id": 17676052,
@@ -10072,11 +10103,16 @@
 "aL": "US",
 "hR": 142,
 "aR": 150,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": null,
-"satz": []
+"satz": [
+[
+0,
+0
+]
+]
 },
 "17714307": {
 "id": 17714307,
@@ -10366,7 +10402,7 @@
 },
 "17676043": {
 "id": 17676043,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-10T12:20:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
@@ -10504,7 +10540,7 @@
 "17676334": {
 "id": 17676334,
 "start": "2026-12-09T14:30:00Z",
-"min": null,
+"min": 137,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
@@ -10517,14 +10553,22 @@
 "aL": "SK",
 "hR": 545,
 "aR": 820,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
-6,
+7,
 6
+],
+[
+2,
+6
+],
+[
+6,
+3
 ]
 ]
 },
@@ -10561,19 +10605,19 @@
 },
 "17676047": {
 "id": 17676047,
-"start": "2026-12-09T16:00:00Z",
+"start": "2026-12-10T16:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "R16P1",
+"h": "Elmer Moller",
 "a": "Filip Pieczonka",
-"hId": 393276,
+"hId": 499834,
 "aId": 324576,
-"hL": null,
+"hL": "DK",
 "aL": "PL",
-"hR": null,
+"hR": 187,
 "aR": 796,
 "st": "notstarted",
 "desc": "Not started",
@@ -10606,7 +10650,7 @@
 "17676224": {
 "id": 17676224,
 "start": "2026-12-09T13:00:00Z",
-"min": null,
+"min": 159,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
 "belag": "clay",
@@ -10619,9 +10663,9 @@
 "aL": "AR",
 "hR": 958,
 "aR": 462,
-"st": "inprogress",
-"desc": "3rd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10634,13 +10678,13 @@
 ],
 [
 2,
-5
+6
 ]
 ]
 },
 "17676220": {
 "id": 17676220,
-"start": "2026-12-09T18:00:00Z",
+"start": "2026-12-09T18:05:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
@@ -10654,16 +10698,21 @@
 "aL": "BR",
 "hR": 1262,
 "aR": 629,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+4,
+3
+]
+]
 },
 "17676228": {
 "id": 17676228,
 "start": "2026-12-09T13:10:00Z",
-"min": null,
+"min": 169,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
 "belag": "clay",
@@ -10676,9 +10725,9 @@
 "aL": "AR",
 "hR": 722,
 "aR": 310,
-"st": "inprogress",
-"desc": "3rd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10690,14 +10739,14 @@
 6
 ],
 [
-2,
-4
+3,
+6
 ]
 ]
 },
 "17676045": {
 "id": 17676045,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-10T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
@@ -10719,7 +10768,7 @@
 },
 "17676321": {
 "id": 17676321,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-10T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
@@ -10808,7 +10857,7 @@
 "17676083": {
 "id": 17676083,
 "start": "2026-12-09T16:00:00Z",
-"min": null,
+"min": 60,
 "kat": "Challenger",
 "turnier": "La Paz, Bolivia",
 "belag": "clay",
@@ -10818,19 +10867,28 @@
 "hId": 113979,
 "aId": 303492,
 "hL": "AR",
-"aL": "FR",
+"aL": "BR",
 "hR": 389,
 "aR": 1202,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+2
+],
+[
+6,
+0
+]
+]
 },
 "17676098": {
 "id": 17676098,
 "start": "2026-12-09T16:00:00Z",
-"min": null,
+"min": 114,
 "kat": "Challenger",
 "turnier": "La Paz, Bolivia",
 "belag": "clay",
@@ -10843,16 +10901,25 @@
 "aL": "IT",
 "hR": 651,
 "aR": 357,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+4,
+6
+],
+[
+5,
+7
+]
+]
 },
 "17676099": {
 "id": 17676099,
 "start": "2026-12-09T16:00:00Z",
-"min": null,
+"min": 137,
 "kat": "Challenger",
 "turnier": "La Paz, Bolivia",
 "belag": "clay",
@@ -10865,16 +10932,25 @@
 "aL": "IT",
 "hR": 534,
 "aR": 886,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+7,
+6
+],
+[
+7,
+6
+]
+]
 },
 "17676093": {
 "id": 17676093,
-"start": "2026-12-09T17:10:00Z",
-"min": null,
+"start": "2026-12-09T17:20:00Z",
+"min": 72,
 "kat": "Challenger",
 "turnier": "La Paz, Bolivia",
 "belag": "clay",
@@ -10887,11 +10963,20 @@
 "aL": "US",
 "hR": null,
 "aR": 878,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+6,
+1
+]
+]
 },
 "17676102": {
 "id": 17676102,
@@ -11010,7 +11095,7 @@
 },
 "17676171": {
 "id": 17676171,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-10T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
@@ -11221,7 +11306,7 @@
 },
 "17676046": {
 "id": 17676046,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-10T11:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
@@ -11265,7 +11350,7 @@
 },
 "17676172": {
 "id": 17676172,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-11T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
@@ -11287,7 +11372,7 @@
 },
 "17676341": {
 "id": 17676341,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-11T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
@@ -11353,7 +11438,7 @@
 },
 "17676173": {
 "id": 17676173,
-"start": "2026-12-10T10:00:00Z",
+"start": "2026-12-11T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
@@ -11375,20 +11460,86 @@
 },
 "17676340": {
 "id": 17676340,
-"start": "2026-12-11T09:00:00Z",
+"start": "2026-12-11T10:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
 "h": "Ivan Ivanov",
-"a": "Qf2",
+"a": "Petr Brunclik",
 "hId": 460276,
-"aId": 393293,
+"aId": 414847,
 "hL": "BG",
-"aL": null,
+"aL": "CZ",
 "hR": 427,
-"aR": null,
+"aR": 545,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17676230": {
+"id": 17676230,
+"start": "2026-12-10T13:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Rio de Janeiro, Brazil",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Santiago Rodriguez Taverna",
+"a": "Gonzalo Villanueva",
+"hId": 185434,
+"aId": 85877,
+"hL": "AR",
+"aL": "AR",
+"hR": 462,
+"aR": 310,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17676104": {
+"id": 17676104,
+"start": "2026-12-10T16:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "La Paz, Bolivia",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Juan Pablo Ficovich",
+"a": "Lucas Andrade Da Silva",
+"hId": 113979,
+"aId": 487313,
+"hL": "AR",
+"aL": "BR",
+"hR": 389,
+"aR": 534,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17676219": {
+"id": 17676219,
+"start": "2026-12-11T13:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Rio de Janeiro, Brazil",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Qf3",
+"a": "Lorenzo Joaquin Rodriguez",
+"hId": 393294,
+"aId": 231579,
+"hL": null,
+"aL": "AR",
+"hR": null,
+"aR": 491,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
