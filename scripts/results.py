@@ -478,11 +478,19 @@ def main():
             prog[fid]["pinVersucht"] = True
             if sq.get(scharf):
                 prog[fid]["pinSchluss"] = list(sq[scharf])
+        # Rückfall (seit 09.12.2026, Pinnacle über PropLine): letzte Pinnacle-Quote vor Spielbeginn (prognosen "pin",
+        # von log_tips.js bis zum Start nachgeführt) gilt als Schlussquote, wenn historical-odds nichts liefert.
+        n_rf = 0
+        for fid in offen_pin:
+            pr = prog[fid]
+            if pr.get("pinSchluss") is None and pr.get("pin") and ts(pr.get("start")) < jetzt - datetime.timedelta(hours=1):
+                pr["pinSchluss"], pr["pinSchlussQuelle"] = list(pr["pin"]), "letzte vor Start"
+                n_rf += 1
         st_ = load("meta.json", {})
         st_["pin_schluss"] = {"stand": jetzt.strftime("%Y-%m-%dT%H:%MZ"), "abgerufen": n_pin, "offen": len(offen_pin),
                               "fehler": len(pin_fehler), "fehler_beispiele": sorted(set(pin_fehler))[:3]}
         save("meta.json", st_)
-        if n_pin or pin_fehler:
+        if n_pin or pin_fehler or n_rf:
             (DATA / "prognosen.json").write_text(json.dumps(prog, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             print(f"Pinnacle-Schlussquoten: {sum(1 for f in offen_pin[:n_pin] if prog[f].get('pinSchluss'))} von {n_pin} Partien")
         # Signale: CLV gegen die Pinnacle-Schlussquote

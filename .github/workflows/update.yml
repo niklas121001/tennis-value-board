@@ -145,6 +145,13 @@ jobs:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
         run: python fetch_odds.py
 
+      - name: Pinnacle-Quoten über PropLine (seit 09.12.2026)
+        continue-on-error: true
+        working-directory: scripts
+        env:
+          PROPLINE_KEY: ${{ secrets.PROPLINE_KEY }}
+        run: python propline.py
+
       - name: Quotenverlauf speichern
         continue-on-error: true
         working-directory: scripts
