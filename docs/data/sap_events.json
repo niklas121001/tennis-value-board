@@ -9169,7 +9169,7 @@
 "aR": 453,
 "st": "finished",
 "desc": "Ended",
-"w": 2,
+"w": 1,
 "runde": null,
 "satz": [
 [
@@ -9380,7 +9380,7 @@
 },
 "17714867": {
 "id": 17714867,
-"start": "2026-12-10T14:10:00Z",
+"start": "2026-12-10T14:35:00Z",
 "min": null,
 "kat": "ATP",
 "turnier": "Next Gen Finals Reggio Calabria, Italy, Blue Group",
@@ -9394,16 +9394,29 @@
 "aL": "CZ",
 "hR": 135,
 "aR": 163,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "3rd set",
 "w": null,
 "runde": null,
-"satz": []
+"satz": [
+[
+0,
+4
+],
+[
+1,
+4
+],
+[
+2,
+3
+]
+]
 },
 "17714154": {
 "id": 17714154,
 "start": "2026-12-10T13:00:00Z",
-"min": null,
+"min": 64,
 "kat": "ATP",
 "turnier": "Next Gen Finals Reggio Calabria, Italy, Blue Group",
 "belag": "hard",
@@ -9416,9 +9429,9 @@
 "aL": "IT",
 "hR": 139,
 "aR": 453,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": null,
 "satz": [
 [
@@ -9426,7 +9439,11 @@
 3
 ],
 [
-2,
+4,
+2
+],
+[
+4,
 1
 ]
 ]
@@ -9657,7 +9674,7 @@
 },
 "17676043": {
 "id": 17676043,
-"start": "2026-12-10T13:20:00Z",
+"start": "2026-12-10T15:35:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
@@ -9869,7 +9886,7 @@
 },
 "17676047": {
 "id": 17676047,
-"start": "2026-12-10T16:00:00Z",
+"start": "2026-12-10T16:45:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
@@ -10024,7 +10041,7 @@
 "17676045": {
 "id": 17676045,
 "start": "2026-12-10T12:25:00Z",
-"min": null,
+"min": 167,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
 "belag": "hard",
@@ -10037,9 +10054,9 @@
 "aL": "DK",
 "hR": 460,
 "aR": 198,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10047,15 +10064,19 @@
 6
 ],
 [
-1,
-1
+6,
+7
+],
+[
+7,
+6
 ]
 ]
 },
 "17676321": {
 "id": 17676321,
 "start": "2026-12-10T12:40:00Z",
-"min": null,
+"min": 98,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
@@ -10068,9 +10089,9 @@
 "aL": "CZ",
 "hR": 507,
 "aR": 914,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10078,7 +10099,11 @@
 6
 ],
 [
-4,
+6,
+4
+],
+[
+6,
 2
 ]
 ]
@@ -10086,7 +10111,7 @@
 "17676327": {
 "id": 17676327,
 "start": "2026-12-10T12:20:00Z",
-"min": null,
+"min": 102,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
@@ -10099,9 +10124,9 @@
 "aL": "DE",
 "hR": 375,
 "aR": 624,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10109,8 +10134,8 @@
 3
 ],
 [
-3,
-4
+7,
+5
 ]
 ]
 },
@@ -10408,7 +10433,7 @@
 },
 "17676231": {
 "id": 17676231,
-"start": "2026-12-10T14:10:00Z",
+"start": "2026-12-10T14:50:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
@@ -10422,16 +10447,25 @@
 "aL": "IT",
 "hR": 258,
 "aR": 698,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+0,
+0
+]
+]
 },
 "17676171": {
 "id": 17676171,
 "start": "2026-12-10T12:25:00Z",
-"min": null,
+"min": 97,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
 "belag": "hard",
@@ -10444,9 +10478,9 @@
 "aL": "DE",
 "hR": 400,
 "aR": 353,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
 "satz": [
 [
@@ -10454,14 +10488,14 @@
 4
 ],
 [
-1,
-2
+6,
+3
 ]
 ]
 },
 "17676229": {
 "id": 17676229,
-"start": "2026-12-10T15:20:00Z",
+"start": "2026-12-10T15:50:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
@@ -10484,7 +10518,7 @@
 "17676227": {
 "id": 17676227,
 "start": "2026-12-10T13:00:00Z",
-"min": null,
+"min": 94,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
 "belag": "clay",
@@ -10497,14 +10531,18 @@
 "aL": "ES",
 "hR": 513,
 "aR": 536,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
 "satz": [
 [
-3,
-4
+4,
+6
+],
+[
+2,
+6
 ]
 ]
 },
@@ -10721,7 +10759,7 @@
 },
 "17676172": {
 "id": 17676172,
-"start": "2026-12-11T10:00:00Z",
+"start": "2026-12-11T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
@@ -10985,20 +11023,20 @@
 },
 "17676324": {
 "id": 17676324,
-"start": "2026-12-11T09:00:00Z",
+"start": "2026-12-11T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
 "h": "Lui Maxted",
-"a": "Qf8",
+"a": "Lukas Pokorny",
 "hId": 322489,
-"aId": 393299,
+"aId": 349488,
 "hL": "GB",
-"aL": null,
+"aL": "SK",
 "hR": 305,
-"aR": null,
+"aR": 507,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -11007,19 +11045,19 @@
 },
 "17676331": {
 "id": 17676331,
-"start": "2026-12-11T09:00:00Z",
+"start": "2026-12-11T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Trnava 2, Slovakia",
 "belag": "hard",
 "gt": "Hardcourt indoor",
-"h": "Qf5",
+"h": "Max Wiskandt",
 "a": "Aidan McHugh",
-"hId": 393296,
+"hId": 300296,
 "aId": 220541,
-"hL": null,
+"hL": "DE",
 "aL": "GB",
-"hR": null,
+"hR": 375,
 "aR": 687,
 "st": "notstarted",
 "desc": "Not started",
@@ -11073,20 +11111,42 @@
 },
 "17676163": {
 "id": 17676163,
-"start": "2026-12-11T12:00:00Z",
+"start": "2026-12-11T11:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Monastir 3, Tunisia",
 "belag": "hard",
 "gt": "Hardcourt outdoor",
 "h": "Karim Bennani",
-"a": "Qf6",
+"a": "Gilles Arnaud Bailly",
 "hId": 420998,
-"aId": 393297,
+"aId": 406654,
 "hL": "MA",
-"aL": null,
+"aL": "BE",
 "hR": 479,
-"aR": null,
+"aR": 400,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17676222": {
+"id": 17676222,
+"start": "2026-12-11T13:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Rio de Janeiro, Brazil",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Qf7",
+"a": "Javier Barranco Cosano",
+"hId": 393298,
+"aId": 177686,
+"hL": null,
+"aL": "ES",
+"hR": null,
+"aR": 536,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
