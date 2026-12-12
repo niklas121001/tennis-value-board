@@ -10142,7 +10142,7 @@
 "17676055": {
 "id": 17676055,
 "start": "2026-12-12T11:30:00Z",
-"min": null,
+"min": 159,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
 "belag": "hard",
@@ -10155,9 +10155,9 @@
 "aL": "GB",
 "hR": 227,
 "aR": 460,
-"st": "inprogress",
-"desc": "3rd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Semifinals",
 "satz": [
 [
@@ -10169,15 +10169,15 @@
 6
 ],
 [
-4,
-4
+6,
+7
 ]
 ]
 },
 "17676223": {
 "id": 17676223,
 "start": "2026-12-12T14:00:00Z",
-"min": null,
+"min": 58,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
 "belag": "clay",
@@ -10190,15 +10190,24 @@
 "aL": "AR",
 "hR": 310,
 "aR": 258,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Retired",
+"w": 1,
 "runde": "Semifinals",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+2,
+0
+]
+]
 },
 "17676059": {
 "id": 17676059,
-"start": "2026-12-12T13:30:00Z",
+"start": "2026-12-12T14:35:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Copenhagen, Denmark",
@@ -10212,15 +10221,24 @@
 "aL": "BE",
 "hR": 672,
 "aR": 295,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Semifinals",
-"satz": []
+"satz": [
+[
+6,
+2
+],
+[
+5,
+4
+]
+]
 },
 "17676243": {
 "id": 17676243,
-"start": "2026-12-12T15:10:00Z",
+"start": "2026-12-12T15:15:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Rio de Janeiro, Brazil",
@@ -10234,11 +10252,16 @@
 "aL": "BR",
 "hR": 276,
 "aR": 1262,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Semifinals",
-"satz": []
+"satz": [
+[
+0,
+0
+]
+]
 },
 "17676094": {
 "id": 17676094,
@@ -10876,6 +10899,28 @@
 "desc": "Not started",
 "w": null,
 "runde": "Round of 32",
+"satz": []
+},
+"17676242": {
+"id": 17676242,
+"start": "2026-12-13T13:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Rio de Janeiro, Brazil",
+"belag": "clay",
+"gt": "Red clay",
+"h": "WSF1",
+"a": "Gonzalo Villanueva",
+"hId": 393304,
+"aId": 85877,
+"hL": null,
+"aL": "AR",
+"hR": null,
+"aR": 310,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Final",
 "satz": []
 }
 }
