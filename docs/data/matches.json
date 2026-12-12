@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-12T06:31:43Z",
+"stand": "2026-12-12T09:54:19Z",
 "partien": [
 {
 "id": "id1205291877402344",
@@ -100,7 +100,7 @@
 "quoten": {
 "winamax": [
 2.15,
-1.6
+1.62
 ]
 },
 "pausiert": [],
@@ -181,7 +181,7 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.48,
+1.47,
 2.45
 ]
 },
@@ -263,8 +263,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-3.0,
-1.33
+3.2,
+1.29
 ]
 },
 "pausiert": [],
@@ -428,7 +428,7 @@
 "quoten": {
 "winamax": [
 1.12,
-5.1
+5.2
 ]
 },
 "pausiert": [],
@@ -673,8 +673,8 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-2.9,
-1.35
+2.85,
+1.36
 ]
 },
 "pausiert": [],
@@ -929,6 +929,84 @@
 },
 "rangA": 163,
 "rangB": 150
+},
+{
+"id": "id1203739577402478",
+"start": "2026-12-13T04:00:00.000Z",
+"turnier": "Nonthaburi 3 Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Matthew Dellavedova",
+"b": "Max Purcell",
+"aRoh": "Dellavedova, Matthew",
+"bRoh": "Purcell, Max",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+3.25,
+1.29
+]
+},
+"pausiert": [],
+"pinnacle": null,
+"maerkte": null,
+"tid": 37395,
+"p1Id": 196440,
+"p2Id": 124658,
+"sapId": 17676288,
+"landA": "AU",
+"landB": "AU",
+"runde": "Final",
+"gt": "Hardcourt outdoor",
+"form": {
+"a": {
+"spiele7": 4,
+"saetze7": 9,
+"games7": 86,
+"min7": 428,
+"minN": 4,
+"letztesMin": 154,
+"letztesGames": 31,
+"dreisatz7": 1,
+"siege7": 4,
+"letztes": "2026-12-12T04:00:00Z",
+"quali": false,
+"vorOrt": {
+"land": "TH",
+"tz": 7,
+"start": "2026-12-12T04:00:00Z",
+"turnier": "Nonthaburi 3, Thailand"
+}
+},
+"b": {
+"spiele7": 6,
+"saetze7": 13,
+"games7": 113,
+"min7": 501,
+"minN": 6,
+"letztesMin": 74,
+"letztesGames": 16,
+"dreisatz7": 1,
+"siege7": 6,
+"letztes": "2026-12-12T04:00:00Z",
+"quali": true,
+"vorOrt": {
+"land": "TH",
+"tz": 7,
+"start": "2026-12-12T04:00:00Z",
+"turnier": "Nonthaburi 3, Thailand"
+}
+}
+},
+"ort": {
+"land": "TH",
+"tz": 7
+},
+"rangA": 218,
+"rangB": 626
 }
 ]
 }
