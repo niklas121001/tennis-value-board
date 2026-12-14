@@ -1,36 +1,37 @@
 {
  "hinweis": "Demo: Partien und Quoten aus dem aktuellen DASHBOARD der Excel. Live-Daten nach Einrichtung des OddsPapi-Keys.",
- "elo_update": "2026-12-13T18:45Z",
- "quoten_update": "2026-12-13T13:45:45Z",
- "quoten_hinweis": "Quoten in diesem Lauf nicht abgerufen (Kontingent 101/250, Takt) – es gelten die zuletzt geholten Quoten",
+ "elo_update": "2026-12-14T06:36Z",
+ "quoten_update": "2026-12-14T06:36:10Z",
+ "quoten_hinweis": null,
  "kontingent": {
-  "verbraucht": 101,
+  "verbraucht": 103,
   "limit": 250
  },
  "unbekannte_namen": [],
  "buchmacher_fehlen": [],
  "abdeckung": {
   "winamax": {
-   "partien": 64,
-   "mit_quote": 14,
-   "pausiert": 0,
+   "partien": 57,
+   "mit_quote": 38,
+   "pausiert": 2,
    "ohne_siegermarkt": 0
   }
  },
  "historisch": {
-  "partien": 67,
-  "mit_quote": 14,
+  "partien": 57,
+  "mit_quote": 38,
   "mit_pinnacle": 0,
   "fehler": 0,
   "fehler_beispiele": []
  },
  "pin_schluss": {
-  "stand": "2026-12-13T18:45Z",
-  "abgerufen": 10,
-  "offen": 18,
+  "stand": "2026-12-14T06:45Z",
+  "abgerufen": 4,
+  "offen": 25,
   "fehler": 6,
   "fehler_beispiele": [
-   "OddsPapi historical-odds: HTTP 403 – {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are only "
+   "OddsPapi historical-odds: HTTP 403 – {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are only ",
+   "OddsPapi historical-odds: HTTP 404 – {\"error\":{\"message\":\"No historical odds found.\",\"code\":\"NOT_FOUND\",\"details\":\"Please check the provided filters and try aga"
   ]
  }
 }
