@@ -14900,7 +14900,7 @@
   }
  },
  "Robert Strombachs": {
-  "elo": 1257.6,
+  "elo": 1263.4,
   "hard_1in": null,
   "hard_1won": null,
   "hard_2won": null,
@@ -14914,7 +14914,7 @@
   "ret_clay": null,
   "ret_grass": null,
   "tb": 0.5,
-  "elo_hard": 1260.7,
+  "elo_hard": 1268.3,
   "elo_clay": 1218.0,
   "elo_grass": 1331.1,
   "ta": {
@@ -14924,8 +14924,13 @@
    "elo_grass": 1331.1
   },
   "rang": 404,
+  "elo_eigen": {
+   "seit": "2026-12-14",
+   "spiele": 1,
+   "delta": 5.8
+  },
   "elo_trend": {
-   "d": -1,
+   "d": 4,
    "tage": 30
   }
  },
@@ -15443,7 +15448,7 @@
   }
  },
  "Naoya Honda": {
-  "elo": 1387.4,
+  "elo": 1390.4,
   "hard_1in": null,
   "hard_1won": null,
   "hard_2won": null,
@@ -15457,7 +15462,7 @@
   "ret_clay": null,
   "ret_grass": null,
   "tb": 0.5,
-  "elo_hard": 1318.5,
+  "elo_hard": 1322.2,
   "elo_clay": 1261.2,
   "elo_grass": 1377.9,
   "rang": 488,
@@ -15470,10 +15475,10 @@
   "elo_eigen": {
    "seit": "2026-12-14",
    "spiele": 1,
-   "delta": -19.3
+   "delta": -16.3
   },
   "elo_trend": {
-   "d": -36,
+   "d": -33,
    "tage": 30
   }
  },
@@ -16133,7 +16138,7 @@
   }
  },
  "Karan Singh": {
-  "elo": 1023.9,
+  "elo": 1018.1,
   "hard_1in": null,
   "hard_1won": null,
   "hard_2won": null,
@@ -16147,7 +16152,7 @@
   "ret_clay": null,
   "ret_grass": null,
   "tb": 0.5,
-  "elo_hard": 1057.5,
+  "elo_hard": 1049.9,
   "elo_clay": 1210.3,
   "elo_grass": 1249.5,
   "ta": {
@@ -16157,8 +16162,13 @@
    "elo_grass": 1249.5
   },
   "rang": 359,
+  "elo_eigen": {
+   "seit": "2026-12-14",
+   "spiele": 1,
+   "delta": -5.8
+  },
   "elo_trend": {
-   "d": -171,
+   "d": -177,
    "tage": 30
   }
  },
@@ -18066,9 +18076,9 @@
   }
  },
  "Federico Iannaccone": {
-  "elo": 1303.4,
+  "elo": 1318.8,
   "neu": true,
-  "elo_hard": 1254.5,
+  "elo_hard": 1274.3,
   "elo_clay": 1273.9,
   "elo_grass": 1342.3,
   "ta": {
@@ -18078,8 +18088,13 @@
    "elo_grass": 1342.3
   },
   "rang": 579,
+  "elo_eigen": {
+   "seit": "2026-12-14",
+   "spiele": 1,
+   "delta": 15.4
+  },
   "elo_trend": {
-   "d": -49,
+   "d": -33,
    "tage": 30
   }
  },
@@ -19717,23 +19732,25 @@
  },
  "Jesse Delaney": {
   "geschaetzt": true,
-  "n_markt": 1,
+  "n_markt": 2,
   "n_erg": 10,
   "quelle": "ohne_quote",
   "anker": "direkt",
   "erstellt": "2026-11-07",
   "elo_start": 1281.2,
-  "elo": 1018.2,
-  "elo_hard": 1018.2,
-  "elo_clay": 1018.2,
-  "elo_grass": 1018.2,
-  "elo_markt": 898.2,
+  "elo": 1117.2,
+  "elo_hard": 1117.2,
+  "elo_clay": 1117.2,
+  "elo_grass": 1117.2,
+  "elo_markt": 997.2,
   "erg_delta": 120,
   "markt_ids": [
-   "id1202322177073790"
+   "id1202322177073790",
+   "id1204321177832924"
   ],
   "markt_werte": [
-   898.2
+   898.2,
+   1096.3
   ]
  },
  "Benjamin O'Connell": {
@@ -19910,25 +19927,27 @@
  },
  "S D Prajwal Dev": {
   "geschaetzt": true,
-  "n_markt": 2,
+  "n_markt": 3,
   "n_erg": 11,
   "quelle": "ohne_quote",
   "anker": "direkt",
   "erstellt": "2026-11-07",
   "elo_start": 1281.2,
-  "elo": 1278.3,
-  "elo_hard": 1278.3,
-  "elo_clay": 1278.3,
-  "elo_grass": 1278.3,
-  "elo_markt": 1209.5,
+  "elo": 1231.2,
+  "elo_hard": 1231.2,
+  "elo_clay": 1231.2,
+  "elo_grass": 1231.2,
+  "elo_markt": 1162.4,
   "erg_delta": 68.8,
   "markt_ids": [
    "id1200917977077372",
-   "id1203739577591342"
+   "id1203739577591342",
+   "id1204321177832922"
   ],
   "markt_werte": [
    1263.8,
-   1155.3
+   1155.3,
+   1068.2
   ]
  },
  "Yuki Mochizuki": {
@@ -20677,23 +20696,25 @@
  },
  "Pierre Delage": {
   "geschaetzt": true,
-  "n_markt": 1,
+  "n_markt": 2,
   "n_erg": 6,
   "quelle": "ohne_quote",
   "anker": "direkt",
   "erstellt": "2026-11-07",
   "elo_start": 1281.2,
-  "elo": 1062.0,
-  "elo_hard": 1062.0,
-  "elo_clay": 1062.0,
-  "elo_grass": 1062.0,
-  "elo_markt": 1022.3,
+  "elo": 1101.8,
+  "elo_hard": 1101.8,
+  "elo_clay": 1101.8,
+  "elo_grass": 1101.8,
+  "elo_markt": 1062.1,
   "erg_delta": 39.7,
   "markt_ids": [
-   "id1203739577402466"
+   "id1203739577402466",
+   "id1204321177832920"
   ],
   "markt_werte": [
-   1022.3
+   1022.3,
+   1101.9
   ]
  },
  "Shunsuke Nakagawa": {
@@ -24978,23 +24999,25 @@
  },
  "Josip Simundza": {
   "geschaetzt": true,
-  "n_markt": 1,
+  "n_markt": 2,
   "n_erg": 6,
   "quelle": "ohne_quote",
   "anker": "direkt",
   "erstellt": "2026-11-28",
   "elo_start": 1260.0,
-  "elo": 1267.1,
-  "elo_hard": 1267.1,
-  "elo_clay": 1267.1,
-  "elo_grass": 1267.1,
-  "elo_markt": 1221.2,
+  "elo": 1348.6,
+  "elo_hard": 1348.6,
+  "elo_clay": 1348.6,
+  "elo_grass": 1348.6,
+  "elo_markt": 1302.7,
   "erg_delta": 45.9,
   "markt_ids": [
-   "id1203739577591338"
+   "id1203739577591338",
+   "id1204321177832926"
   ],
   "markt_werte": [
-   1221.2
+   1221.2,
+   1384.1
   ]
  },
  "Gregor Hausberger": {
@@ -27810,9 +27833,9 @@
   }
  },
  "Robin Catry": {
-  "elo": 1429.1,
+  "elo": 1412.3,
   "neu": true,
-  "elo_hard": 1336.4,
+  "elo_hard": 1321.5,
   "elo_clay": 1228.5,
   "elo_grass": 1349.5,
   "rang": 564,
@@ -27821,6 +27844,11 @@
    "elo_hard": 1336.4,
    "elo_clay": 1228.5,
    "elo_grass": 1349.5
+  },
+  "elo_eigen": {
+   "seit": "2026-12-14",
+   "spiele": 1,
+   "delta": -16.8
   }
  },
  "Peter Makk": {
@@ -27866,9 +27894,9 @@
   }
  },
  "Kai Wehnelt": {
-  "elo": 1366.6,
+  "elo": 1376.8,
   "neu": true,
-  "elo_hard": 1276.3,
+  "elo_hard": 1292.0,
   "elo_clay": 1217.1,
   "elo_grass": 1335.7,
   "rang": 627,
@@ -27877,6 +27905,11 @@
    "elo_hard": 1276.3,
    "elo_clay": 1217.1,
    "elo_grass": 1335.7
+  },
+  "elo_eigen": {
+   "seit": "2026-12-14",
+   "spiele": 1,
+   "delta": 10.2
   }
  },
  "Leo Raquillet": {
