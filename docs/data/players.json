@@ -14900,7 +14900,7 @@
   }
  },
  "Robert Strombachs": {
-  "elo": 1263.4,
+  "elo": 1263.2,
   "hard_1in": null,
   "hard_1won": null,
   "hard_2won": null,
@@ -14927,7 +14927,7 @@
   "elo_eigen": {
    "seit": "2026-12-14",
    "spiele": 1,
-   "delta": 5.8
+   "delta": 5.6
   },
   "elo_trend": {
    "d": 4,
@@ -16138,7 +16138,7 @@
   }
  },
  "Karan Singh": {
-  "elo": 1018.1,
+  "elo": 1012.5,
   "hard_1in": null,
   "hard_1won": null,
   "hard_2won": null,
@@ -16156,7 +16156,7 @@
   "elo_clay": 1210.3,
   "elo_grass": 1249.5,
   "ta": {
-   "elo": 1023.9,
+   "elo": 1018.1,
    "elo_hard": 1057.5,
    "elo_clay": 1210.3,
    "elo_grass": 1249.5
@@ -16165,10 +16165,10 @@
   "elo_eigen": {
    "seit": "2026-12-14",
    "spiele": 1,
-   "delta": -5.8
+   "delta": -5.6
   },
   "elo_trend": {
-   "d": -177,
+   "d": -182,
    "tage": 30
   }
  },
@@ -28283,16 +28283,23 @@
  },
  "Diego Eduardo Munoz Navia": {
   "geschaetzt": true,
-  "n_markt": 0,
+  "n_markt": 1,
   "n_erg": 0,
   "quelle": "ohne_quote",
-  "anker": "keine",
+  "anker": "direkt",
   "erstellt": "2026-12-13",
   "elo_start": 1236.4,
-  "elo": 1236.4,
-  "elo_hard": 1236.4,
-  "elo_clay": 1236.4,
-  "elo_grass": 1236.4
+  "elo": 904.1,
+  "elo_hard": 904.1,
+  "elo_clay": 904.1,
+  "elo_grass": 904.1,
+  "markt_ids": [
+   "id1205352877762822"
+  ],
+  "markt_werte": [
+   904.1
+  ],
+  "elo_markt": 904.1
  },
  "Thijs Boogaard": {
   "elo": 1465.6,

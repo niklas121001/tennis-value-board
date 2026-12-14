@@ -9659,7 +9659,7 @@
 "aId": 1122567,
 "hL": "AR",
 "aL": "FR",
-"hR": 1169,
+"hR": 1016,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -9690,7 +9690,7 @@
 "aId": 273227,
 "hL": "BR",
 "aL": "CO",
-"hR": 1202,
+"hR": 1036,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -9722,7 +9722,7 @@
 "hL": "BR",
 "aL": "VE",
 "hR": null,
-"aR": 1456,
+"aR": 1325,
 "st": "finished",
 "desc": "Ended",
 "w": 2,
@@ -9753,7 +9753,7 @@
 "hL": "BO",
 "aL": "PT",
 "hR": null,
-"aR": null,
+"aR": 1457,
 "st": "finished",
 "desc": "Ended",
 "w": 1,
@@ -9787,7 +9787,7 @@
 "aId": 1099419,
 "hL": "BO",
 "aL": "BO",
-"hR": 1189,
+"hR": 1199,
 "aR": null,
 "st": "finished",
 "desc": "Ended",
@@ -9819,7 +9819,7 @@
 "hL": "BO",
 "aL": "AR",
 "hR": null,
-"aR": 1471,
+"aR": 1176,
 "st": "finished",
 "desc": "Ended",
 "w": 2,
@@ -9854,7 +9854,7 @@
 "hL": "BO",
 "aL": "US",
 "hR": null,
-"aR": 1243,
+"aR": 1165,
 "st": "finished",
 "desc": "Ended",
 "w": 1,
@@ -9911,7 +9911,7 @@
 },
 "17761756": {
 "id": 17761756,
-"start": "2026-12-14T14:40:00Z",
+"start": "2026-12-14T16:20:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
@@ -10021,7 +10021,7 @@
 },
 "17761754": {
 "id": 17761754,
-"start": "2026-12-14T15:50:00Z",
+"start": "2026-12-14T17:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
@@ -10043,7 +10043,7 @@
 },
 "17761750": {
 "id": 17761750,
-"start": "2026-12-14T13:20:00Z",
+"start": "2026-12-14T14:20:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
@@ -10057,11 +10057,20 @@
 "aL": "GB",
 "hR": 584,
 "aR": 527,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+3,
+6
+],
+[
+3,
+4
+]
+]
 },
 "17761752": {
 "id": 17761752,
@@ -10165,8 +10174,8 @@
 "aId": 267614,
 "hL": "RU",
 "aL": "BO",
-"hR": 376,
-"aR": 939,
+"hR": 377,
+"aR": 897,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10187,8 +10196,8 @@
 "aId": 270414,
 "hL": "BR",
 "aL": "AR",
-"hR": 667,
-"aR": 1002,
+"hR": 657,
+"aR": 1017,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10210,7 +10219,7 @@
 "hL": "BO",
 "aL": "BR",
 "hR": null,
-"aR": 412,
+"aR": 381,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10231,8 +10240,8 @@
 "aId": 258977,
 "hL": "IT",
 "aL": "MX",
-"hR": 357,
-"aR": 496,
+"hR": 343,
+"aR": 499,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10253,8 +10262,8 @@
 "aId": 25726,
 "hL": "AR",
 "aL": "CO",
-"hR": 389,
-"aR": 984,
+"hR": 374,
+"aR": 929,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10275,8 +10284,8 @@
 "aId": 223528,
 "hL": "CO",
 "aL": "BO",
-"hR": 651,
-"aR": 1220,
+"hR": 636,
+"aR": 1230,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10297,7 +10306,7 @@
 "aId": 406660,
 "hL": "US",
 "aL": "MX",
-"hR": 664,
+"hR": 649,
 "aR": null,
 "st": "notstarted",
 "desc": "Not started",
@@ -10319,8 +10328,8 @@
 "aId": 333081,
 "hL": "BO",
 "aL": "AR",
-"hR": 471,
-"aR": 341,
+"hR": 476,
+"aR": 329,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10341,8 +10350,8 @@
 "aId": 272535,
 "hL": "RO",
 "aL": "MX",
-"hR": 580,
-"aR": 422,
+"hR": 592,
+"aR": 426,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10363,8 +10372,8 @@
 "aId": 243452,
 "hL": "CO",
 "aL": "US",
-"hR": 648,
-"aR": 1026,
+"hR": 656,
+"aR": 982,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10385,8 +10394,8 @@
 "aId": 332537,
 "hL": "AR",
 "aL": "US",
-"hR": 200,
-"aR": 792,
+"hR": 199,
+"aR": 803,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -10652,7 +10661,7 @@
 "17764641": {
 "id": 17764641,
 "start": "2026-12-14T12:15:00Z",
-"min": null,
+"min": 178,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy, Qualifying",
 "belag": "hard",
@@ -10665,9 +10674,9 @@
 "aL": "FR",
 "hR": 535,
 "aR": 805,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Qualification Final",
 "satz": [
 [
@@ -10675,8 +10684,12 @@
 4
 ],
 [
-3,
-3
+6,
+7
+],
+[
+4,
+6
 ]
 ]
 },
@@ -10760,13 +10773,18 @@
 "aId": 1322582,
 "hL": "CO",
 "aL": "BR",
-"hR": 1050,
+"hR": 1065,
 "aR": null,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Qualification Final",
-"satz": []
+"satz": [
+[
+3,
+2
+]
+]
 },
 "17764712": {
 "id": 17764712,
@@ -10815,7 +10833,7 @@
 "17765089": {
 "id": 17765089,
 "start": "2026-12-14T12:25:00Z",
-"min": null,
+"min": 93,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy, Qualifying",
 "belag": "hard",
@@ -10828,9 +10846,9 @@
 "aL": "IT",
 "hR": 539,
 "aR": 772,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Qualification Final",
 "satz": [
 [
@@ -10838,14 +10856,14 @@
 7
 ],
 [
-4,
-3
+6,
+7
 ]
 ]
 },
 "17765166": {
 "id": 17765166,
-"start": "2026-12-14T13:30:00Z",
+"start": "2026-12-14T15:30:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy, Qualifying",
@@ -10879,13 +10897,18 @@
 "aId": 265873,
 "hL": "AR",
 "aL": "VE",
-"hR": 881,
-"aR": 1456,
-"st": "notstarted",
-"desc": "Not started",
+"hR": 784,
+"aR": 1325,
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Qualification Final",
-"satz": []
+"satz": [
+[
+3,
+2
+]
+]
 },
 "17765218": {
 "id": 17765218,
@@ -10901,13 +10924,18 @@
 "aId": 342290,
 "hL": "AR",
 "aL": "AR",
-"hR": 1169,
-"aR": 1471,
-"st": "notstarted",
-"desc": "Not started",
+"hR": 1016,
+"aR": 1176,
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Qualification Final",
-"satz": []
+"satz": [
+[
+3,
+1
+]
+]
 },
 "17765165": {
 "id": 17765165,
@@ -10945,7 +10973,7 @@
 "aId": 1322584,
 "hL": "BO",
 "aL": "BO",
-"hR": 1189,
+"hR": 1199,
 "aR": null,
 "st": "notstarted",
 "desc": "Not started",
@@ -10967,7 +10995,7 @@
 "aId": 322053,
 "hL": "BR",
 "aL": "AR",
-"hR": 1202,
+"hR": 1036,
 "aR": null,
 "st": "notstarted",
 "desc": "Not started",
@@ -10989,7 +11017,7 @@
 "aId": 400551,
 "hL": "GB",
 "aL": "BO",
-"hR": 1142,
+"hR": 1158,
 "aR": null,
 "st": "notstarted",
 "desc": "Not started",
