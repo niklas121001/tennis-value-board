@@ -5334,7 +5334,7 @@
 },
 "17761887": {
 "id": 17761887,
-"start": "2026-12-16T16:20:00Z",
+"start": "2026-12-16T18:05:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Blumenau, Brazil",
@@ -5348,11 +5348,16 @@
 "aL": "BR",
 "hR": 232,
 "aR": 820,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+4,
+2
+]
+]
 },
 "17761881": {
 "id": 17761881,
@@ -7919,7 +7924,7 @@
 "17774829": {
 "id": 17774829,
 "start": "2026-12-16T15:30:00Z",
-"min": null,
+"min": 100,
 "kat": "Challenger",
 "turnier": "Blumenau, Brazil",
 "belag": "clay",
@@ -7932,21 +7937,25 @@
 "aL": "AR",
 "hR": 869,
 "aR": 672,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
 "satz": [
 [
-1,
-1
+4,
+6
+],
+[
+2,
+6
 ]
 ]
 },
 "17774792": {
 "id": 17774792,
-"start": "2026-12-16T15:10:00Z",
-"min": null,
+"start": "2026-12-16T16:55:00Z",
+"min": 58,
 "kat": "Challenger",
 "turnier": "Blumenau, Brazil",
 "belag": "clay",
@@ -7959,16 +7968,25 @@
 "aL": "BR",
 "hR": null,
 "aR": null,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+1,
+6
+],
+[
+1,
+6
+]
+]
 },
 "17774773": {
 "id": 17774773,
 "start": "2026-12-16T14:05:00Z",
-"min": null,
+"min": 154,
 "kat": "Challenger",
 "turnier": "Blumenau, Brazil",
 "belag": "clay",
@@ -7981,9 +7999,9 @@
 "aL": "BR",
 "hR": 1425,
 "aR": null,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Retired",
+"w": 2,
 "runde": "Round of 32",
 "satz": [
 [
@@ -7991,15 +8009,19 @@
 7
 ],
 [
-4,
-5
+7,
+6
+],
+[
+0,
+4
 ]
 ]
 },
 "17774774": {
 "id": 17774774,
 "start": "2026-12-16T14:05:00Z",
-"min": null,
+"min": 152,
 "kat": "Challenger",
 "turnier": "Blumenau, Brazil",
 "belag": "clay",
@@ -8012,9 +8034,9 @@
 "aL": "HK",
 "hR": 565,
 "aR": null,
-"st": "inprogress",
-"desc": "3rd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 32",
 "satz": [
 [
@@ -8026,15 +8048,15 @@
 7
 ],
 [
-0,
-0
+6,
+2
 ]
 ]
 },
 "17774767": {
 "id": 17774767,
-"start": "2026-12-16T15:10:00Z",
-"min": null,
+"start": "2026-12-16T16:50:00Z",
+"min": 91,
 "kat": "Challenger",
 "turnier": "Blumenau, Brazil",
 "belag": "clay",
@@ -8047,11 +8069,20 @@
 "aL": "AR",
 "hR": 759,
 "aR": 706,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 32",
-"satz": []
+"satz": [
+[
+4,
+6
+],
+[
+2,
+6
+]
+]
 },
 "17773609": {
 "id": 17773609,
@@ -8206,7 +8237,7 @@
 "17727725": {
 "id": 17727725,
 "start": "2026-12-16T14:40:00Z",
-"min": null,
+"min": 133,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
 "belag": "hard",
@@ -8219,14 +8250,22 @@
 "aL": "IT",
 "hR": 805,
 "aR": 431,
-"st": "inprogress",
-"desc": "1st set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
 "satz": [
 [
-5,
+6,
 4
+],
+[
+4,
+6
+],
+[
+2,
+6
 ]
 ]
 },
@@ -8268,7 +8307,7 @@
 "17727805": {
 "id": 17727805,
 "start": "2026-12-16T16:00:00Z",
-"min": null,
+"min": 81,
 "kat": "Challenger",
 "turnier": "La Paz 2, Bolivia",
 "belag": "clay",
@@ -8281,15 +8320,24 @@
 "aL": "IT",
 "hR": 374,
 "aR": 631,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+6,
+3
+]
+]
 },
 "17727803": {
 "id": 17727803,
-"start": "2026-12-16T17:10:00Z",
+"start": "2026-12-16T18:25:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "La Paz 2, Bolivia",
@@ -8303,16 +8351,21 @@
 "aL": "MX",
 "hR": 982,
 "aR": null,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+2,
+1
+]
+]
 },
 "17727808": {
 "id": 17727808,
 "start": "2026-12-16T16:00:00Z",
-"min": null,
+"min": 86,
 "kat": "Challenger",
 "turnier": "La Paz 2, Bolivia",
 "belag": "clay",
@@ -8325,11 +8378,20 @@
 "aL": "BR",
 "hR": 377,
 "aR": 657,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+3,
+6
+],
+[
+4,
+6
+]
+]
 },
 "17729222": {
 "id": 17729222,
@@ -8629,7 +8691,7 @@
 "17727814": {
 "id": 17727814,
 "start": "2026-12-16T16:00:00Z",
-"min": null,
+"min": 122,
 "kat": "Challenger",
 "turnier": "La Paz 2, Bolivia",
 "belag": "clay",
@@ -8642,11 +8704,24 @@
 "aL": "AR",
 "hR": 455,
 "aR": 329,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+3,
+6
+],
+[
+6,
+3
+],
+[
+3,
+6
+]
+]
 },
 "17729220": {
 "id": 17729220,
@@ -8811,13 +8886,13 @@
 "belag": "clay",
 "gt": "Red clay",
 "h": "Gonzalo Villanueva",
-"a": "R16P14",
+"a": "Santiago De la Fuente",
 "hId": 85877,
-"aId": 393289,
+"aId": 286518,
 "hL": "AR",
-"aL": null,
+"aL": "AR",
 "hR": 287,
-"aR": null,
+"aR": 672,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -8840,6 +8915,94 @@
 "aL": "BE",
 "hR": 297,
 "aR": 281,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17727785": {
+"id": 17727785,
+"start": "2026-12-17T14:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Blumenau, Brazil",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Francisco Fontes D Amorim",
+"a": "Thiago Cigarran",
+"hId": 1273001,
+"aId": 303908,
+"hL": "BR",
+"aL": "AR",
+"hR": null,
+"aR": 565,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17727777": {
+"id": 17727777,
+"start": "2026-12-17T14:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Blumenau, Brazil",
+"belag": "clay",
+"gt": "Red clay",
+"h": "Franco Ribero",
+"a": "R16P4",
+"hId": 170976,
+"aId": 393279,
+"hL": "AR",
+"aL": null,
+"hR": 706,
+"aR": null,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17727783": {
+"id": 17727783,
+"start": "2026-12-17T14:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Blumenau, Brazil",
+"belag": "clay",
+"gt": "Red clay",
+"h": "R16P1",
+"a": "Pedro Henrique Chabalgoity",
+"hId": 393276,
+"aId": 1096042,
+"hL": null,
+"aL": "BR",
+"hR": null,
+"aR": null,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Round of 16",
+"satz": []
+},
+"17727727": {
+"id": 17727727,
+"start": "2026-12-18T10:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Guanzate, Italy",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Giorgio Tabacco",
+"a": "Qf6",
+"hId": 369288,
+"aId": 393297,
+"hL": "IT",
+"aL": null,
+"hR": 431,
+"aR": null,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
