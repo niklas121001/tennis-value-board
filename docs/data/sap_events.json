@@ -7391,7 +7391,7 @@
 "17727732": {
 "id": 17727732,
 "start": "2026-12-17T09:00:00Z",
-"min": null,
+"min": 99,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
 "belag": "hard",
@@ -7404,9 +7404,9 @@
 "aL": "ES",
 "hR": 579,
 "aR": 307,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
 "satz": [
 [
@@ -7415,7 +7415,7 @@
 ],
 [
 4,
-4
+6
 ]
 ]
 },
@@ -7562,7 +7562,7 @@
 },
 "17727737": {
 "id": 17727737,
-"start": "2026-12-17T11:50:00Z",
+"start": "2026-12-17T12:55:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
@@ -7576,11 +7576,20 @@
 "aL": "GB",
 "hR": 186,
 "aR": 539,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "2nd set",
 "w": null,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+1
+],
+[
+0,
+0
+]
+]
 },
 "17727814": {
 "id": 17727814,
@@ -7663,8 +7672,8 @@
 },
 "17727733": {
 "id": 17727733,
-"start": "2026-12-17T10:40:00Z",
-"min": null,
+"start": "2026-12-17T11:00:00Z",
+"min": 100,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
 "belag": "hard",
@@ -7677,11 +7686,20 @@
 "aL": "NL",
 "hR": 386,
 "aR": 561,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Round of 16",
-"satz": []
+"satz": [
+[
+6,
+7
+],
+[
+4,
+6
+]
+]
 },
 "17727781": {
 "id": 17727781,
@@ -7751,20 +7769,20 @@
 },
 "17727731": {
 "id": 17727731,
-"start": "2026-12-18T10:00:00Z",
+"start": "2026-12-18T09:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
 "belag": "hard",
 "gt": "Hardcourt indoor",
 "h": "Gabriel Debru",
-"a": "Qf8",
+"a": "Alec Deckers",
 "hId": 375536,
-"aId": 393299,
+"aId": 273778,
 "hL": "FR",
-"aL": null,
+"aL": "NL",
 "hR": 472,
-"aR": null,
+"aR": 561,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
@@ -7883,7 +7901,7 @@
 },
 "17727727": {
 "id": 17727727,
-"start": "2026-12-18T10:00:00Z",
+"start": "2026-12-18T09:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
@@ -7985,6 +8003,28 @@
 "aL": "CN",
 "hR": 399,
 "aR": 365,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Quarterfinals",
+"satz": []
+},
+"17727736": {
+"id": 17727736,
+"start": "2026-12-18T10:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Guanzate, Italy",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Qf1",
+"a": "Alejo Sanchez Quilez",
+"hId": 393292,
+"aId": 451920,
+"hL": null,
+"aL": "ES",
+"hR": null,
+"aR": 307,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
