@@ -157,6 +157,19 @@ td.aktionen{white-space:nowrap}
 .profbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
 dialog#profil{border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100vh - 32px)}
 dialog#profil::backdrop{background:rgba(10,15,20,.55)}
+dialog#qnach{border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);padding:0;width:min(820px,calc(100vw - 24px));max-height:calc(100vh - 32px)}
+dialog#qnach::backdrop{background:rgba(10,15,20,.55)}
+#qn-inhalt{padding:14px 16px}
+#qn-inhalt .qn-kopf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+#qn-inhalt .qn-tag{margin:12px 0 4px;font-weight:600;font-size:13px}
+#qn-inhalt .qn-row{display:grid;grid-template-columns:44px 1fr 74px 74px 1fr;gap:6px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line)}
+#qn-inhalt .qn-row .b{text-align:left}
+#qn-inhalt .qn-row .a{text-align:right}
+#qn-inhalt .qn-row input{width:100%;box-sizing:border-box;text-align:center;font-size:15px;padding:6px 4px}
+#qn-inhalt .qn-row input.fehl{border-color:var(--neg,#c0392b);background:rgba(192,57,43,.08)}
+#qn-inhalt .qn-meta{grid-column:1/-1;font-size:11px;color:var(--muted,#5b6472);margin-top:-2px}
+#qn-inhalt .qn-fuss{position:sticky;bottom:0;background:var(--bg);padding:10px 0 2px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media (max-width:560px){#qn-inhalt .qn-row{grid-template-columns:1fr 64px 64px;}#qn-inhalt .qn-row .zeit{display:none}#qn-inhalt .qn-row .a,#qn-inhalt .qn-row .b{grid-column:1;text-align:left;font-size:13px}#qn-inhalt .qn-row .b{grid-row:2}#qn-inhalt .qn-row .ia{grid-column:2;grid-row:1/3}#qn-inhalt .qn-row .ib{grid-column:3;grid-row:1/3}}
 #pr-inhalt{padding:16px 18px 20px}
 .prkopf{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:2px solid var(--fg);padding-bottom:8px;margin-bottom:12px}
 .prkopf h2{font:700 1.7rem/1.05 var(--f-display);text-transform:uppercase;margin:0}
@@ -335,6 +348,7 @@ select.erg{font:inherit;font-size:12px;padding:3px 6px;border:1px solid var(--li
       <label class="check" for="f-value"><input type="checkbox" id="f-value"> nur Value-Wetten</label>
       <label class="check" for="f-ass"><input type="checkbox" id="f-ass"> nur Außenseiter-Signale</label>
       <label class="check" for="f-quali" title="Qualifikationspartien ohne Winamax-Quote"><input type="checkbox" id="f-quali"> Quali ohne Quote zeigen</label>
+      <button type="button" class="btn mini" id="q-nach-btn" hidden title="Fehlende Quoten von Hand eintragen">✎ Quoten nachtragen <span id="q-nach-n"></span></button>
     </div>
     <div class="kpis">
       <div class="kpi"><b id="k-partien">–</b><span>Partien</span></div>
@@ -460,6 +474,7 @@ select.erg{font:inherit;font-size:12px;padding:3px 6px;border:1px solid var(--li
   <section id="v-info" class="info" hidden></section>
 
   <dialog id="profil" aria-labelledby="pr-titel"><div id="pr-inhalt"></div></dialog>
+  <dialog id="qnach" aria-labelledby="qn-titel"><div id="qn-inhalt"></div></dialog>
   <footer>Modell: Nachbau des Excel-Blatts MODELL (Analysetool_Belag.xlsx). Elo: Tennis Abstract. Quoten: OddsPapi. Ergebnisse, Belag, H2H: SportsAPIPro. Turnierkalender: Wikipedia (CC BY-SA). Keine Garantie, Wetten mit Verantwortung. · <a href="ergebnisse.html">Ergebnis-Archiv</a></footer>
 </div>
 
@@ -544,6 +559,7 @@ async function init(){
   if(!P || !players){ $("#list").innerHTML = '<div class="empty">Die Daten konnten nicht geladen werden. Liegt der Ordner <b>data</b> neben dieser Seite?</div>'; return; }
   D = {params:P.params, csi:P.csi, tempo: ((await j("tempo.json", {})) || {}).turniere || [], ...(await (async () => { const te = (await j("tempo_eigen.json", {})) || {}; return {tempoEigen: te.turniere || [], tempoEigenATP: te.atp_test || []}; })()), turnierStats: (TSTATS = (await j("turnier_stats.json", {})) || {}).turniere || {}, haende: (HAENDE_ROH = (await j("haende.json", {})) || {}).spieler || {}, hbTA: (H2HTA && H2HTA.hb) || {}, handTA: (H2HTA && H2HTA.haende) || {}, tempoTA: (H2HTA && H2HTA.tempo) || {}, holdStats: await j("hold_stats.json", null), taStats: ((await j("ta_stats.json", {})) || {}).spieler || {}, arcStats: ((await j("spieler_markt.json", {})) || {}).spieler || {}, players, h2h, h2hWeb:(h2hw||{}).paare||{}, h2hApi:(h2ha||{}).paare||{}, playerStatsWeb:(psw||{}).spieler||{}, serveLive:(svl||{}).spieler||{}, playerStats:ps, blacklist:bl, statsAvg:avg};
   M = matches; META = meta||{}; LOG = log||{};
+  MANQ = (await j("manuelle_quoten.json", {})) || {}; manQAnwenden();
   ERG = erg || {}; QV = qv || {};
   // Manuelle Spielerwerte sofort berücksichtigen (das nächste Update schreibt sie fest in players.json)
   j("manuelle_werte.json", {}).then(man => { let n = 0;
@@ -972,6 +988,95 @@ function warnListe(p, r){
 const WARN_KURZ = {aufgabe:"Aufgabe zuletzt", pause:"lange Pause", belag:"Belagwechsel", quote:"Quote steigt", favschwach:"Favorit schwach", langesmatch:"langes Match am Vortag"};
 const warnIcon = (ws, seite, name) => { const x = ws.filter(w => w.seite === seite); return x.length ? ` <span class="wwarn" title="${esc(name+": "+x.map(w=>w.text).join(" · "))}">⚠</span>` : ""; };
 
+// ---- Von Hand nachgetragene Quoten (manuelle_quoten.json, manuell: true): füllen Partien ohne automatische Quote
+// dieses Buchmachers – wie log_tips.js im Update. Kommt später eine automatische Quote, gilt diese.
+let MANQ = {};
+function manQAnwenden(){
+  for(const p of (M && M.partien) || []){
+    const q = MANQ[p.id];
+    if(p.quoteManuell && (!q || !q.manuell)){ if(p.quoten) delete p.quoten[p.quoteManuell.bm]; delete p.quoteManuell; continue; }
+    if(!q || !q.manuell || !(q.qa > 1 && q.qb > 1) || !q.bm) continue;
+    if(p.start && String(q.zeit || "") >= String(p.start)) continue;
+    p.quoten = p.quoten || {};
+    if(p.quoten[q.bm] && !p.quoteManuell) continue;
+    p.quoten[q.bm] = [q.qa, q.qb]; p.quoteManuell = {bm: q.bm, zeit: q.zeit};
+  }
+}
+const QN_BM = "winamax";
+function qnPartien(mitQuali){
+  const jetzt = new Date();
+  return ((M && M.partien) || []).filter(p => p.start && new Date(p.start) > jetzt && (!(p.quoten||{})[QN_BM] || (p.quoteManuell && p.quoteManuell.bm === QN_BM))
+    && (mitQuali || !p.quali) && !/\b(tbd|tba|winner|sieger|qualifier)\b/i.test(p.a + " " + p.b))
+    .sort((x, y) => String(x.start).localeCompare(String(y.start)) || String(x.turnier).localeCompare(String(y.turnier)));
+}
+function qnZaehlen(){
+  const b = $("#q-nach-btn"); if(!b) return;
+  const n = qnPartien(false).filter(p => !p.quoteManuell).length;
+  b.hidden = !n && !qnPartien(false).length; $("#q-nach-n").textContent = n ? `(${n})` : "";
+}
+function qnOeffnen(){
+  const mitQ = store.get("qn.quali", false), ps = qnPartien(mitQ), dlg = $("#qnach");
+  const tag = (d) => new Date(d).toLocaleDateString("de-DE", {weekday:"long", day:"2-digit", month:"2-digit", timeZone: TZ});
+  const zeit = (d) => new Date(d).toLocaleTimeString("de-DE", {hour:"2-digit", minute:"2-digit", timeZone: TZ});
+  let html = "", letzt = "";
+  for(const p of ps){
+    const t = tag(p.start); if(t !== letzt){ html += `<div class="qn-tag">${esc(t)}</div>`; letzt = t; }
+    const q = p.quoteManuell ? p.quoten[QN_BM] : null, pin = p.pinnacle;
+    html += `<div class="qn-row" data-id="${esc(p.id)}">
+      <span class="time zeit">${zeit(p.start)}</span>
+      <span class="a">${esc(p.a)}</span>
+      <input class="ia" name="a" inputmode="decimal" autocomplete="off" placeholder="${pin ? fx(pin[0]) : "–"}" value="${q ? fx(q[0]) : ""}" aria-label="Quote ${esc(p.a)}">
+      <input class="ib" name="b" inputmode="decimal" autocomplete="off" placeholder="${pin ? fx(pin[1]) : "–"}" value="${q ? fx(q[1]) : ""}" aria-label="Quote ${esc(p.b)}">
+      <span class="b">${esc(p.b)}</span>
+      <span class="qn-meta">${esc(p.turnier)}${p.quali ? " · Quali" : ""}${pin ? ` · Pinnacle ${fx(pin[0])} / ${fx(pin[1])} (grau vorgeschlagen, nicht übernommen)` : ""}${q ? " · ✎ von dir nachgetragen" : ""}</span>
+    </div>`;
+  }
+  $("#qn-inhalt").innerHTML = `<div class="qn-kopf"><h3 id="qn-titel" style="margin:0">✎ Winamax-Quoten nachtragen</h3><button type="button" class="btn mini" id="qn-zu">Schließen</button></div>
+    <p class="time" style="margin:0 0 6px">Alle kommenden Partien ohne Winamax-Quote. Nur ausfüllen, was du willst – leere Zeilen bleiben, wie sie sind. Komma oder Punkt, z. B. 1,85. Kommt später eine automatische Quote, gilt diese.</p>
+    <label class="check"><input type="checkbox" id="qn-quali"${mitQ ? " checked" : ""}> Quali-Partien zeigen</label>
+    ${ps.length ? html : '<p class="empty">Keine kommenden Partien ohne Quote. 👍</p>'}
+    <div class="qn-fuss"><button type="button" class="btn" id="qn-speichern"${ps.length ? "" : " disabled"}>Alle speichern</button><span class="time" id="qn-status">${store.get("gh.repo.token", null) ? "" : "Zum Speichern im Reiter Modell einen GitHub-Schlüssel hinterlegen."}</span></div>`;
+  if(!dlg.open) dlg.showModal();
+  const erste = dlg.querySelector(".qn-row input"); if(erste && !matchMedia("(pointer:coarse)").matches) erste.focus();
+}
+async function qnSpeichern(){
+  const st = (t) => { $("#qn-status").textContent = t; };
+  const aend = {}; let fehler = 0;
+  for(const row of document.querySelectorAll("#qn-inhalt .qn-row")){
+    const id = row.dataset.id, ia = row.querySelector(".ia"), ib = row.querySelector(".ib");
+    const va = ia.value.trim(), vb = ib.value.trim(), qa = num2(va), qb = num2(vb), war = MANQ[id] && MANQ[id].manuell;
+    ia.classList.remove("fehl"); ib.classList.remove("fehl");
+    if(!va && !vb){ if(war) aend[id] = null; continue; }
+    const ok = (x) => x != null && x >= 1.01 && x <= 100;
+    if(!ok(qa) || !ok(qb)){ if(!ok(qa)) ia.classList.add("fehl"); if(!ok(qb)) ib.classList.add("fehl"); fehler++; continue; }
+    if(war && MANQ[id].qa === qa && MANQ[id].qb === qb) continue;
+    const marge = 1/qa + 1/qb; if(marge < 0.98 || marge > 1.25){ ia.classList.add("fehl"); ib.classList.add("fehl"); fehler++; continue; }
+    aend[id] = {qa, qb, bm: QN_BM, zeit: nowIso(), manuell: true};
+  }
+  if(fehler){ st(`${fehler} Zeile(n) unplausibel (rot markiert): beide Quoten zwischen 1,01 und 100, zusammen eine übliche Marge. Bitte prüfen.`); return; }
+  const n = Object.keys(aend).length; if(!n){ st("Nichts geändert."); return; }
+  if(!store.get("gh.repo.token", null)){ st("Kein GitHub-Schlüssel hinterlegt (Reiter Modell) – nicht gespeichert."); return; }
+  st(`Speichere ${n} Quote(n) …`); $("#qn-speichern").disabled = true;
+  try{
+    await ghJsonAendern("docs/data/manuelle_quoten.json", `Quoten nachgetragen: ${n} Partien`, (d) => {
+      for(const [id, e] of Object.entries(aend)){ if(e) d[id] = e; else if(d[id] && d[id].manuell) delete d[id]; } });
+    for(const [id, e] of Object.entries(aend)){ if(e) MANQ[id] = e; else delete MANQ[id]; }
+    manQAnwenden(); render(); qnOeffnen();
+    $("#qn-status").textContent = `✓ ${n} gespeichert. Das Board rechnet sofort damit; das nächste Update übernimmt sie in Tipps und Bilanz.`;
+  }catch(e){ st("Nicht gespeichert: " + e.message); $("#qn-speichern").disabled = false; }
+}
+document.addEventListener("click", (e) => {
+  if(e.target.closest("#q-nach-btn")) qnOeffnen();
+  else if(e.target.id === "qn-zu" || e.target.id === "qnach") $("#qnach").close();
+  else if(e.target.id === "qn-speichern") qnSpeichern();
+});
+document.addEventListener("change", (e) => { if(e.target.id === "qn-quali"){ store.set("qn.quali", e.target.checked); qnOeffnen(); } });
+document.addEventListener("keydown", (e) => {   // Enter springt ins nächste Feld, im letzten speichert es
+  if(e.key !== "Enter" || !e.target.closest || !e.target.closest("#qn-inhalt .qn-row input")) return;
+  e.preventDefault(); const alle = [...document.querySelectorAll("#qn-inhalt .qn-row input")], i = alle.indexOf(e.target);
+  if(i >= 0 && i < alle.length - 1) alle[i + 1].focus(); else qnSpeichern();
+});
+
 // ---- Manuell angepasste Quote je Partie (nur in diesem Browser); verfällt mit dem nächsten automatischen Update
 function quoteOvr(p){
   const o = store.get("quote."+p.id, null); if(!o) return null;
@@ -1178,6 +1283,7 @@ function heuteHtml(){
     </div></details>`;
 }
 function render(){
+  try{ qnZaehlen(); }catch(e){ console.error(e); }
   const now = new Date(), kHeute = dayKey(now), kMorgen = dayKey(new Date(now.getTime() + 864e5));
   try{ $("#heute").innerHTML = heuteHtml(); }catch(e){ console.error(e); }
   const tag = $("#f-tag").value;
@@ -1274,7 +1380,7 @@ function rowHtml(p, r){
     <td class="l time hide-s">${time}</td>
     <td class="l"><div class="pl"><span class="time show-s">${time}</span><span class="${r.wette==="A"?"bet":""}">${favA?'<span class="favm show-s" title="Prognose">▸</span>':""}${flagge(landVon(p,"A"))}${gs(r.eloGeschaetztA, r.a)}${rangHtml(p, "A")}${linksBadge(r.a)}${sym("A")}${warnIcon(r.warn, "A", r.a)}</span><span class="${r.wette==="B"?"bet":""}">${favA?"":'<span class="favm show-s" title="Prognose">▸</span>'}${flagge(landVon(p,"B"))}${gs(r.eloGeschaetztB, r.b)}${rangHtml(p, "B")}${linksBadge(r.b)}${sym("B")}${warnIcon(r.warn, "B", r.b)}${warn}${tbBadge(p, r)}</span>${p.quali?'<span class="time">Qualifikation</span>':""}<span class="show-s">${balken}</span></div></td>
     <td class="l hide-s"><div class="prog"><b>${esc(favA ? r.a : r.b)}</b><span class="time">${pc(favA ? r.pFinal : 1 - r.pFinal, 0)}</span>${balken}</div></td>
-    <td class="num"><div class="pl"${r.manuellQ?` title="Quote von dir angepasst (${esc(new Date(r.manuellQ.zeit).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit",timeZone:TZ}))} Uhr) – gilt bis zum nächsten Update"`:""}><span>${r.manuellQ?'<span class="qman">✎</span>':qvPfeil(p,r,"A")}${fx(r.qa)}</span><span>${r.manuellQ?'<span class="qman">✎</span>':qvPfeil(p,r,"B")}${fx(r.qb)}</span>${(p.pausiert||[]).includes(r.bm)?'<span class="paus" title="Buchmacher hat den Markt gerade pausiert – letzte bekannte Quote">pausiert</span>':""}</div></td>
+    <td class="num"><div class="pl"${r.manuellQ?` title="Quote von dir angepasst (${esc(new Date(r.manuellQ.zeit).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit",timeZone:TZ}))} Uhr) – gilt bis zum nächsten Update"`:""}><span>${r.manuellQ||(p.quoteManuell&&p.quoteManuell.bm===r.bm)?'<span class="qman" title="von dir nachgetragen">✎</span>':qvPfeil(p,r,"A")}${fx(r.qa)}</span><span>${r.manuellQ||(p.quoteManuell&&p.quoteManuell.bm===r.bm)?'<span class="qman" title="von dir nachgetragen">✎</span>':qvPfeil(p,r,"B")}${fx(r.qb)}</span>${(p.pausiert||[]).includes(r.bm)?'<span class="paus" title="Buchmacher hat den Markt gerade pausiert – letzte bekannte Quote">pausiert</span>':""}</div></td>
     <td class="num hide-s"><div class="pl"><span>${fx(r.fairA)}</span><span>${fx(r.fairB)}</span></div></td>
     <td class="num"><div class="pl"><span class="${r.edgeA>0?"pos":"neg"}">${sg(r.edgeA)}</span><span class="${r.edgeB>0?"pos":"neg"}">${sg(r.edgeB)}</span></div></td>
     <td>${pill}${r.aussenseiter?`<span class="pill ass" title="${esc(assText(r.aussenseiter))}">⚡ Außenseiter</span>`:""}${hValHtml(r)}${r.kelly&&!stop&&!regelAus?`<span class="num show-s kel">${stakeHtml(r.kelly)}</span>`:""}</td>

@@ -32,6 +32,22 @@ const PROG0 = rd("prognosen.json", {});   // erste Pinnacle-Quote je Partie (Var
 const mj = rd("matches.json", { partien: [] });
 if (mj.demo) { console.log("Demo-Daten – nichts protokolliert"); process.exit(0); }
 const matches = mj.partien;
+// Von Hand nachgetragene Quoten (Website „✎ Quoten nachtragen“, manuelle_quoten.json mit manuell: true): füllen Partien,
+// für die der automatische Abruf keine Quote dieses Buchmachers hat – nur vor Spielbeginn eingetragen. Kommt später eine
+// automatische Quote, gilt diese. Tipps daraus tragen quoteManuell: true.
+{
+  const manQ = rd("manuelle_quoten.json", {});
+  let n = 0;
+  for (const m of matches) {
+    const q = manQ[m.id];
+    if (!q || !q.manuell || !(q.qa > 1 && q.qb > 1) || !q.bm) continue;
+    if (m.start && String(q.zeit || "") >= String(m.start)) continue;
+    m.quoten = m.quoten || {};
+    if (m.quoten[q.bm]) continue;
+    m.quoten[q.bm] = [q.qa, q.qb]; m.quoteManuell = { bm: q.bm, zeit: q.zeit }; n++;
+  }
+  if (n) console.log(`Von Hand nachgetragene Quoten: ${n} Partien`);
+}
 const log = rd("tips_log.json", {});
 // Warnhinweise je Seite: aus dem Spielplan (Aufgabe, Pause, Belagwechsel) + schwacher Favorit (Spieler-Check)
 function warnTypen(m, r, seite, qa, qb) {
@@ -65,7 +81,7 @@ for (const m of matches) {
     const e = log[key] || { id: m.id, start: m.start, turnier: m.turnier, belag: m.belag, a: m.a, b: m.b,
       tid: m.tid, p1Id: m.p1Id, p2Id: m.p2Id, kategorie: m.kategorie,
       buchmacher: bm, wette: r.wette, erstQuote: q, erstP: r.pFinal, edge: r.wette === "A" ? r.edgeA : r.edgeB,
-      kelly: r.kelly, erstGesehen: now,
+      kelly: r.kelly, erstGesehen: now, ...(m.quoteManuell && m.quoteManuell.bm === bm ? { quoteManuell: true } : {}),
       warn: warnTypen(m, r, r.wette, qa, qb) };   // Warnhinweise beim Tipp (für die Auswertung)
     if (!log[key]) neu++;
     e.start = m.start;  // Ansetzung kann sich verschieben
