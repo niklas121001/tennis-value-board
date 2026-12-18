@@ -1,408 +1,73 @@
 {
-"stand": "2026-12-18T13:19:04Z",
+"stand": "2026-12-18T18:45:52Z",
 "partien": [
 {
-"id": "id1200343177651812",
-"start": "2026-12-18T14:00:00.000Z",
-"turnier": "Blumenau Challenger",
+"id": "id1205352877651982",
+"start": "2026-12-18T18:50:00.000Z",
+"turnier": "La Paz 2 Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
 "belagQuelle": "spieldaten",
-"a": "Santiago De La Fuente",
-"b": "Francisco Fontes D Amorim",
-"aRoh": "De la Fuente, Santiago",
-"bRoh": "Fontes D Amorim, Francisco",
+"a": "Sergio Luis Hernandez Ramirez",
+"b": "Mateus Alves",
+"aRoh": "Hernandez Ramirez, Sergio Luis",
+"bRoh": "Alves, Mateus",
 "aInDb": true,
 "bInDb": true,
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.19,
-4.1
+4.4,
+1.17
 ]
 },
-"pausiert": [
-"winamax"
-],
+"pausiert": [],
 "pinnacle": null,
 "maerkte": null,
-"tid": 3431,
-"p1Id": 441576,
-"p2Id": 1237987,
-"sapId": 17727779,
-"landA": "AR",
+"tid": 53528,
+"p1Id": 169882,
+"p2Id": 221556,
+"sapId": 17727806,
+"landA": "CO",
 "landB": "BR",
 "runde": "Quarterfinals",
 "gt": "Red clay",
 "form": {
 "a": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 50,
-"min7": 273,
-"minN": 2,
-"letztesMin": 173,
-"letztesGames": 32,
+"spiele7": 3,
+"saetze7": 7,
+"games7": 63,
+"min7": 308,
+"minN": 3,
+"letztesMin": 139,
+"letztesGames": 28,
 "dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-17T14:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-17T14:00:00Z",
-"turnier": "Blumenau, Brazil"
-}
-},
-"b": {
-"spiele7": 4,
-"saetze7": 10,
-"games7": 88,
-"min7": 457,
-"minN": 4,
-"letztesMin": 167,
-"letztesGames": 30,
-"dreisatz7": 2,
-"siege7": 4,
-"letztes": "2026-12-17T14:00:00Z",
+"siege7": 3,
+"letztes": "2026-12-17T16:00:00Z",
 "quali": true,
 "vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-17T14:00:00Z",
-"turnier": "Blumenau, Brazil"
-}
-}
-},
-"ort": {
-"land": "BR",
-"tz": -3
-},
-"rangA": 672
-},
-{
-"id": "id1200343177651826",
-"start": "2026-12-18T15:10:00.000Z",
-"turnier": "Blumenau Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Pedro Boscardin Dias",
-"b": "Nicolas Kicker",
-"aRoh": "Boscardin Dias, Pedro",
-"bRoh": "Kicker, Nicolas",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.1,
-1.64
-]
-},
-"pausiert": [],
-"pinnacle": [
-2.19,
-1.746
-],
-"maerkte": null,
-"tid": 3431,
-"p1Id": 434058,
-"p2Id": 66086,
-"pinQuelle": "propline",
-"sapId": 17727782,
-"landA": "BR",
-"landB": "AR",
-"runde": "Quarterfinals",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 41,
-"min7": 199,
-"minN": 2,
-"letztesMin": 81,
-"letztesGames": 18,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-17T21:35:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-17T17:10:00Z",
-"turnier": "Blumenau, Brazil"
-}
-},
-"b": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 51,
-"min7": 259,
-"minN": 2,
-"letztesMin": 184,
-"letztesGames": 34,
-"dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-17T17:10:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-17T21:35:00Z",
-"turnier": "Blumenau, Brazil"
-}
-}
-},
-"ort": {
-"land": "BR",
-"tz": -3
-},
-"rangA": 315,
-"rangB": 295
-},
-{
-"id": "id1200343177651824",
-"start": "2026-12-18T16:00:00.000Z",
-"turnier": "Blumenau Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Alvaro Guillen Meza",
-"b": "Santiago Fa Rodriguez Taverna",
-"aRoh": "Guillen Meza, Alvaro",
-"bRoh": "Rodriguez Taverna, Santiago",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-1.66,
-2.05
-]
-},
-"pausiert": [
-"winamax"
-],
-"pinnacle": [
-1.781,
-2.14
-],
-"maerkte": null,
-"tid": 3431,
-"p1Id": 389114,
-"p2Id": 185434,
-"pinQuelle": "propline",
-"sapId": 17727778,
-"landA": "EC",
-"landB": "AR",
-"runde": "Quarterfinals",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 3,
-"saetze7": 6,
-"games7": 40,
-"min7": 141,
-"minN": 2,
-"letztesMin": null,
-"letztesGames": 10,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-17T19:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-17T14:00:00Z",
-"turnier": "Blumenau, Brazil"
-}
-},
-"b": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 47,
-"min7": 232,
-"minN": 2,
-"letztesMin": 132,
-"letztesGames": 25,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-17T14:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BR",
-"tz": -3,
-"start": "2026-12-17T19:00:00Z",
-"turnier": "Blumenau, Brazil"
-}
-}
-},
-"ort": {
-"land": "BR",
-"tz": -3
-},
-"rangA": 523,
-"rangB": 454
-},
-{
-"id": "id1205352877651968",
-"start": "2026-12-18T16:00:00.000Z",
-"turnier": "La Paz 2 Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Alex Hernandez",
-"b": "Alan Magadan",
-"aRoh": "Hernandez, Alex",
-"bRoh": "Magadan, Alan",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.1,
-1.64
-]
-},
-"pausiert": [
-"winamax"
-],
-"pinnacle": [
-2.25,
-1.699
-],
-"maerkte": null,
-"tid": 53528,
-"p1Id": 353548,
-"p2Id": 395890,
-"pinQuelle": "propline",
-"sapId": 17727810,
-"landA": "MX",
-"landB": "MX",
-"runde": "Quarterfinals",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 4,
-"games7": 39,
-"min7": 195,
-"minN": 2,
-"letztesMin": 100,
-"letztesGames": 20,
-"dreisatz7": 0,
-"siege7": 2,
-"letztes": "2026-12-17T18:35:00Z",
-"quali": false,
-"vorOrt": {
 "land": "BO",
 "tz": -4,
-"start": "2026-12-17T17:45:00Z",
-"turnier": "La Paz 2, Bolivia"
-}
-},
-"b": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 45,
-"min7": 164,
-"minN": 2,
-"letztesMin": 77,
-"letztesGames": 19,
-"dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-17T17:45:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BO",
-"tz": -4,
-"start": "2026-12-17T18:35:00Z",
-"turnier": "La Paz 2, Bolivia"
-}
-}
-},
-"ort": {
-"land": "BO",
-"tz": -4
-},
-"rangA": 499,
-"rangB": 426
-},
-{
-"id": "id1205352877651972",
-"start": "2026-12-18T16:00:00.000Z",
-"turnier": "La Paz 2 Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Bruno Fernandez",
-"b": "Luciano Emanuel Ambrogi",
-"aRoh": "Fernandez, Bruno",
-"bRoh": "Ambrogi, Luciano Emanuel",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-3.55,
-1.25
-]
-},
-"pausiert": [
-"winamax"
-],
-"pinnacle": [
-3.86,
-1.291
-],
-"maerkte": null,
-"tid": 53528,
-"p1Id": 839036,
-"p2Id": 652290,
-"pinQuelle": "propline",
-"sapId": 17727813,
-"landA": "BR",
-"landB": "AR",
-"runde": "Quarterfinals",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 43,
-"min7": 164,
-"minN": 2,
-"letztesMin": 86,
-"letztesGames": 19,
-"dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-16T16:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BO",
-"tz": -4,
-"start": "2026-12-16T16:00:00Z",
+"start": "2026-12-17T16:00:00Z",
 "turnier": "La Paz 2, Bolivia"
 }
 },
 "b": {
 "spiele7": 3,
-"saetze7": 8,
-"games7": 75,
-"min7": 351,
+"saetze7": 7,
+"games7": 67,
+"min7": 338,
 "minN": 3,
-"letztesMin": 122,
-"letztesGames": 27,
-"dreisatz7": 2,
+"letztesMin": 87,
+"letztesGames": 20,
+"dreisatz7": 1,
 "siege7": 2,
-"letztes": "2026-12-16T16:00:00Z",
+"letztes": "2026-12-17T16:00:00Z",
 "quali": false,
 "vorOrt": {
 "land": "BO",
 "tz": -4,
-"start": "2026-12-16T16:00:00Z",
+"start": "2026-12-17T16:00:00Z",
 "turnier": "La Paz 2, Bolivia"
 }
 }
@@ -411,12 +76,12 @@
 "land": "BO",
 "tz": -4
 },
-"rangA": 657,
-"rangB": 329
+"rangA": 1065,
+"rangB": 381
 },
 {
 "id": "id1200343177651822",
-"start": "2026-12-18T17:00:00.000Z",
+"start": "2026-12-18T19:00:00.000Z",
 "turnier": "Blumenau Challenger",
 "kategorie": "Challenger",
 "belag": "clay",
@@ -435,15 +100,11 @@
 ]
 },
 "pausiert": [],
-"pinnacle": [
-1.549,
-2.61
-],
+"pinnacle": null,
 "maerkte": null,
 "tid": 3431,
 "p1Id": 51100,
 "p2Id": 210592,
-"pinQuelle": "propline",
 "sapId": 17727776,
 "landA": "ES",
 "landB": "BR",
@@ -451,15 +112,15 @@
 "gt": "Red clay",
 "form": {
 "a": {
-"spiele7": 5,
-"saetze7": 11,
-"games7": 98,
-"min7": 531,
-"minN": 5,
+"spiele7": 4,
+"saetze7": 9,
+"games7": 82,
+"min7": 449,
+"minN": 4,
 "letztesMin": 106,
 "letztesGames": 19,
 "dreisatz7": 1,
-"siege7": 5,
+"siege7": 4,
 "letztes": "2026-12-17T16:30:00Z",
 "quali": false,
 "vorOrt": {
@@ -495,165 +156,6 @@
 },
 "rangA": 232,
 "rangB": 375
-},
-{
-"id": "id1205352877651982",
-"start": "2026-12-18T17:10:00.000Z",
-"turnier": "La Paz 2 Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Sergio Luis Hernandez Ramirez",
-"b": "Mateus Alves",
-"aRoh": "Hernandez Ramirez, Sergio Luis",
-"bRoh": "Alves, Mateus",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-4.4,
-1.17
-]
-},
-"pausiert": [],
-"pinnacle": [
-4.98,
-1.202
-],
-"maerkte": null,
-"tid": 53528,
-"p1Id": 169882,
-"p2Id": 221556,
-"pinQuelle": "propline",
-"sapId": 17727806,
-"landA": "CO",
-"landB": "BR",
-"runde": "Quarterfinals",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 3,
-"saetze7": 7,
-"games7": 63,
-"min7": 308,
-"minN": 3,
-"letztesMin": 139,
-"letztesGames": 28,
-"dreisatz7": 1,
-"siege7": 3,
-"letztes": "2026-12-17T16:00:00Z",
-"quali": true,
-"vorOrt": {
-"land": "BO",
-"tz": -4,
-"start": "2026-12-17T16:00:00Z",
-"turnier": "La Paz 2, Bolivia"
-}
-},
-"b": {
-"spiele7": 4,
-"saetze7": 9,
-"games7": 90,
-"min7": 454,
-"minN": 4,
-"letztesMin": 87,
-"letztesGames": 20,
-"dreisatz7": 1,
-"siege7": 3,
-"letztes": "2026-12-17T16:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BO",
-"tz": -4,
-"start": "2026-12-17T16:00:00Z",
-"turnier": "La Paz 2, Bolivia"
-}
-}
-},
-"ort": {
-"land": "BO",
-"tz": -4
-},
-"rangA": 1065,
-"rangB": 381
-},
-{
-"id": "id1205352877651970",
-"start": "2026-12-18T18:00:00.000Z",
-"turnier": "La Paz 2 Challenger",
-"kategorie": "Challenger",
-"belag": "clay",
-"belagQuelle": "spieldaten",
-"a": "Juan Pablo Ficovich",
-"b": "Luis Carlos Alvarez Valdes",
-"aRoh": "Ficovich, Juan Pablo",
-"bRoh": "Alvarez Valdes, Luis Carlos",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-2.7,
-1.4
-]
-},
-"pausiert": [],
-"pinnacle": null,
-"maerkte": null,
-"tid": 53528,
-"p1Id": 113979,
-"p2Id": 870927,
-"sapId": 17727809,
-"landA": "AR",
-"landB": "MX",
-"runde": "Quarterfinals",
-"gt": "Red clay",
-"form": {
-"a": {
-"spiele7": 2,
-"saetze7": 5,
-"games7": 43,
-"min7": 220,
-"minN": 2,
-"letztesMin": 81,
-"letztesGames": 18,
-"dreisatz7": 1,
-"siege7": 2,
-"letztes": "2026-12-16T16:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BO",
-"tz": -4,
-"start": "2026-12-16T18:25:00Z",
-"turnier": "La Paz 2, Bolivia"
-}
-},
-"b": {
-"spiele7": 4,
-"saetze7": 9,
-"games7": 81,
-"min7": 404,
-"minN": 4,
-"letztesMin": 67,
-"letztesGames": 17,
-"dreisatz7": 1,
-"siege7": 4,
-"letztes": "2026-12-16T18:25:00Z",
-"quali": false,
-"vorOrt": {
-"land": "BO",
-"tz": -4,
-"start": "2026-12-16T16:00:00Z",
-"turnier": "La Paz 2, Bolivia"
-}
-}
-},
-"ort": {
-"land": "BO",
-"tz": -4
-},
-"rangA": 374
 },
 {
 "id": "id1204321177653324",
@@ -750,8 +252,13 @@
 "bRoh": "Trotter, James Kent",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.32,
+3.05
+]
+},
 "pausiert": [],
 "pinnacle": [
 1.362,
@@ -816,7 +323,7 @@
 },
 {
 "id": "id1205353477651776",
-"start": "2026-12-19T09:00:00.000Z",
+"start": "2026-12-19T11:10:00.000Z",
 "turnier": "Guanzate Challenger",
 "kategorie": "Challenger",
 "belag": "hard",
@@ -827,8 +334,13 @@
 "bRoh": "Debru, Gabriel",
 "aInDb": true,
 "bInDb": true,
-"hatQuoten": false,
-"quoten": {},
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+2.5,
+1.46
+]
+},
 "pausiert": [],
 "pinnacle": [
 2.52,
@@ -838,6 +350,7 @@
 "tid": 53534,
 "p1Id": 755041,
 "p2Id": 774476,
+"pinQuelle": "propline",
 "sapId": 17727728,
 "landA": "IT",
 "landB": "FR",
@@ -888,8 +401,89 @@
 "tz": 1
 },
 "rangA": 431,
-"rangB": 472,
-"pinQuelle": "propline"
+"rangB": 472
+},
+{
+"id": "id1205353477651774",
+"start": "2026-12-19T12:20:00.000Z",
+"turnier": "Guanzate Challenger",
+"kategorie": "Challenger",
+"belag": "hard",
+"belagQuelle": "spieldaten",
+"a": "Stefano Travaglia",
+"b": "Svyatoslav Gulin",
+"aRoh": "Travaglia, Stefano",
+"bRoh": "Gulin, Svyatoslav",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.46,
+2.5
+]
+},
+"pausiert": [],
+"pinnacle": [
+1.495,
+2.7
+],
+"maerkte": null,
+"tid": 53534,
+"p1Id": 36300,
+"p2Id": 863263,
+"pinQuelle": "propline",
+"sapId": 17727739,
+"landA": "IT",
+"landB": "RU",
+"runde": "Semifinals",
+"gt": "Hardcourt indoor",
+"form": {
+"a": {
+"spiele7": 3,
+"saetze7": 7,
+"games7": 69,
+"min7": 277,
+"minN": 3,
+"letztesMin": 91,
+"letztesGames": 22,
+"dreisatz7": 1,
+"siege7": 3,
+"letztes": "2026-12-18T12:35:00Z",
+"quali": false,
+"vorOrt": {
+"land": "IT",
+"tz": 1,
+"start": "2026-12-18T10:55:00Z",
+"turnier": "Guanzate, Italy"
+}
+},
+"b": {
+"spiele7": 3,
+"saetze7": 8,
+"games7": 86,
+"min7": 383,
+"minN": 3,
+"letztesMin": 86,
+"letztesGames": 21,
+"dreisatz7": 2,
+"siege7": 3,
+"letztes": "2026-12-18T10:55:00Z",
+"quali": false,
+"vorOrt": {
+"land": "IT",
+"tz": 1,
+"start": "2026-12-18T12:35:00Z",
+"turnier": "Guanzate, Italy"
+}
+}
+},
+"ort": {
+"land": "IT",
+"tz": 1
+},
+"rangA": 186,
+"rangB": 297
 }
 ]
 }
