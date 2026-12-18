@@ -6723,7 +6723,7 @@
 "17729220": {
 "id": 17729220,
 "start": "2026-12-18T07:35:00Z",
-"min": null,
+"min": 101,
 "kat": "Challenger",
 "turnier": "Nonthaburi 4, Thailand",
 "belag": "hard",
@@ -6736,9 +6736,9 @@
 "aL": "RU",
 "hR": 450,
 "aR": 226,
-"st": "interrupted",
-"desc": "Interrupted",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 2,
 "runde": "Quarterfinals",
 "satz": [
 [
@@ -6746,8 +6746,8 @@
 7
 ],
 [
-5,
-4
+6,
+7
 ]
 ]
 },
@@ -6913,7 +6913,7 @@
 "17727731": {
 "id": 17727731,
 "start": "2026-12-18T09:00:00Z",
-"min": null,
+"min": 93,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
 "belag": "hard",
@@ -6926,9 +6926,9 @@
 "aL": "NL",
 "hR": 472,
 "aR": 561,
-"st": "inprogress",
-"desc": "3rd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Quarterfinals",
 "satz": [
 [
@@ -6940,7 +6940,7 @@
 6
 ],
 [
-5,
+6,
 3
 ]
 ]
@@ -6982,8 +6982,8 @@
 },
 "17727726": {
 "id": 17727726,
-"start": "2026-12-18T10:10:00Z",
-"min": null,
+"start": "2026-12-18T10:55:00Z",
+"min": 86,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
 "belag": "hard",
@@ -6996,11 +6996,20 @@
 "aL": "BE",
 "hR": 297,
 "aR": 281,
-"st": "notstarted",
-"desc": "Not started",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Quarterfinals",
-"satz": []
+"satz": [
+[
+6,
+3
+],
+[
+7,
+5
+]
+]
 },
 "17727785": {
 "id": 17727785,
@@ -7102,7 +7111,7 @@
 "17727727": {
 "id": 17727727,
 "start": "2026-12-18T09:00:00Z",
-"min": null,
+"min": 94,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
 "belag": "hard",
@@ -7115,9 +7124,9 @@
 "aL": "ES",
 "hR": 431,
 "aR": 218,
-"st": "inprogress",
-"desc": "2nd set",
-"w": null,
+"st": "finished",
+"desc": "Ended",
+"w": 1,
 "runde": "Quarterfinals",
 "satz": [
 [
@@ -7125,8 +7134,8 @@
 6
 ],
 [
-4,
-1
+6,
+2
 ]
 ]
 },
@@ -7238,7 +7247,7 @@
 },
 "17727736": {
 "id": 17727736,
-"start": "2026-12-18T11:20:00Z",
+"start": "2026-12-18T12:35:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Guanzate, Italy",
@@ -7252,11 +7261,16 @@
 "aL": "ES",
 "hR": 186,
 "aR": 307,
-"st": "notstarted",
-"desc": "Not started",
+"st": "inprogress",
+"desc": "1st set",
 "w": null,
 "runde": "Quarterfinals",
-"satz": []
+"satz": [
+[
+4,
+2
+]
+]
 },
 "17727778": {
 "id": 17727778,
@@ -7392,7 +7406,7 @@
 },
 "17729228": {
 "id": 17729228,
-"start": "2026-12-19T04:00:00Z",
+"start": "2026-12-19T06:00:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Nonthaburi 4, Thailand",
@@ -7414,20 +7428,64 @@
 },
 "17729227": {
 "id": 17729227,
-"start": "2026-12-19T03:00:00Z",
+"start": "2026-12-19T06:10:00Z",
 "min": null,
 "kat": "Challenger",
 "turnier": "Nonthaburi 4, Thailand",
 "belag": "hard",
 "gt": "Hardcourt outdoor",
-"h": "WQF3",
+"h": "Marat Sharipov",
 "a": "James Trotter",
-"hId": 393302,
+"hId": 326246,
 "aId": 255993,
-"hL": null,
+"hL": "RU",
 "aL": "JP",
-"hR": null,
+"hR": 226,
 "aR": 474,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Semifinals",
+"satz": []
+},
+"17727728": {
+"id": 17727728,
+"start": "2026-12-19T09:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Guanzate, Italy",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "Giorgio Tabacco",
+"a": "Gabriel Debru",
+"hId": 369288,
+"aId": 375536,
+"hL": "IT",
+"aL": "FR",
+"hR": 431,
+"aR": 472,
+"st": "notstarted",
+"desc": "Not started",
+"w": null,
+"runde": "Semifinals",
+"satz": []
+},
+"17727739": {
+"id": 17727739,
+"start": "2026-12-19T10:00:00Z",
+"min": null,
+"kat": "Challenger",
+"turnier": "Guanzate, Italy",
+"belag": "hard",
+"gt": "Hardcourt indoor",
+"h": "WQF1",
+"a": "Svyatoslav Gulin",
+"hId": 393300,
+"aId": 403858,
+"hL": null,
+"aL": "RU",
+"hR": null,
+"aR": 297,
 "st": "notstarted",
 "desc": "Not started",
 "w": null,
