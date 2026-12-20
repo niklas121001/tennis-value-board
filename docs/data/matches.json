@@ -1,88 +1,6 @@
 {
-"stand": "2026-12-19T18:30:43Z",
+"stand": "2026-12-20T06:45:45Z",
 "partien": [
-{
-"id": "id1204321177653328",
-"start": "2026-12-20T04:00:00.000Z",
-"turnier": "Nonthaburi 4 Challenger",
-"kategorie": "Challenger",
-"belag": "hard",
-"belagQuelle": "spieldaten",
-"a": "Hiroki Moriya",
-"b": "Marat Sharipov",
-"aRoh": "Moriya, Hiroki",
-"bRoh": "Sharipov, Marat",
-"aInDb": true,
-"bInDb": true,
-"hatQuoten": true,
-"quoten": {
-"winamax": [
-4.1,
-1.19
-]
-},
-"pausiert": [],
-"pinnacle": [
-4.64,
-1.216
-],
-"maerkte": null,
-"tid": 43211,
-"p1Id": 32466,
-"p2Id": 620338,
-"pinQuelle": "propline",
-"sapId": 17729232,
-"landA": "JP",
-"landB": "RU",
-"runde": "Final",
-"gt": "Hardcourt outdoor",
-"form": {
-"a": {
-"spiele7": 4,
-"saetze7": 9,
-"games7": 86,
-"min7": 449,
-"minN": 4,
-"letztesMin": 86,
-"letztesGames": 20,
-"dreisatz7": 1,
-"siege7": 4,
-"letztes": "2026-12-19T06:00:00Z",
-"quali": false,
-"vorOrt": {
-"land": "TH",
-"tz": 7,
-"start": "2026-12-19T06:45:00Z",
-"turnier": "Nonthaburi 4, Thailand"
-}
-},
-"b": {
-"spiele7": 4,
-"saetze7": 8,
-"games7": 80,
-"min7": 329,
-"minN": 4,
-"letztesMin": 80,
-"letztesGames": 19,
-"dreisatz7": 0,
-"siege7": 4,
-"letztes": "2026-12-19T06:45:00Z",
-"quali": false,
-"vorOrt": {
-"land": "TH",
-"tz": 7,
-"start": "2026-12-19T06:00:00Z",
-"turnier": "Nonthaburi 4, Thailand"
-}
-}
-},
-"ort": {
-"land": "TH",
-"tz": 7
-},
-"rangA": 417,
-"rangB": 226
-},
 {
 "id": "id1205353477651784",
 "start": "2026-12-20T10:00:00.000Z",
@@ -99,14 +17,16 @@
 "hatQuoten": true,
 "quoten": {
 "winamax": [
-1.62,
-2.1
+1.82,
+1.86
 ]
 },
-"pausiert": [],
+"pausiert": [
+"winamax"
+],
 "pinnacle": [
-1.704,
-2.21
+1.901,
+1.971
 ],
 "maerkte": null,
 "tid": 53534,
@@ -164,6 +84,174 @@
 },
 "rangA": 297,
 "rangB": 431
+},
+{
+"id": "id1200343177651818",
+"start": "2026-12-20T14:00:00.000Z",
+"turnier": "Blumenau Challenger",
+"kategorie": "Challenger",
+"belag": "clay",
+"belagQuelle": "spieldaten",
+"a": "Oriol Roca Batalla",
+"b": "Nicolas Kicker",
+"aRoh": "Roca Batalla, Oriol",
+"bRoh": "Kicker, Nicolas",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.54,
+2.3
+]
+},
+"pausiert": [
+"winamax"
+],
+"pinnacle": [
+1.621,
+2.4
+],
+"maerkte": null,
+"tid": 3431,
+"p1Id": 51100,
+"p2Id": 66086,
+"pinQuelle": "propline",
+"sapId": 17727784,
+"landA": "ES",
+"landB": "AR",
+"runde": "Final",
+"gt": "Red clay",
+"form": {
+"a": {
+"spiele7": 4,
+"saetze7": 10,
+"games7": 96,
+"min7": 515,
+"minN": 4,
+"letztesMin": 196,
+"letztesGames": 32,
+"dreisatz7": 2,
+"siege7": 4,
+"letztes": "2026-12-19T17:30:00Z",
+"quali": false,
+"vorOrt": {
+"land": "BR",
+"tz": -3,
+"start": "2026-12-19T15:30:00Z",
+"turnier": "Blumenau, Brazil"
+}
+},
+"b": {
+"spiele7": 4,
+"saetze7": 10,
+"games7": 99,
+"min7": 497,
+"minN": 4,
+"letztesMin": 107,
+"letztesGames": 21,
+"dreisatz7": 2,
+"siege7": 4,
+"letztes": "2026-12-19T15:30:00Z",
+"quali": false,
+"vorOrt": {
+"land": "BR",
+"tz": -3,
+"start": "2026-12-19T17:30:00Z",
+"turnier": "Blumenau, Brazil"
+}
+}
+},
+"ort": {
+"land": "BR",
+"tz": -3
+},
+"rangA": 232,
+"rangB": 295
+},
+{
+"id": "id1205352877651994",
+"start": "2026-12-20T16:00:00.000Z",
+"turnier": "La Paz 2 Challenger",
+"kategorie": "Challenger",
+"belag": "clay",
+"belagQuelle": "spieldaten",
+"a": "Mateus Alves",
+"b": "Juan Pablo Ficovich",
+"aRoh": "Alves, Mateus",
+"bRoh": "Ficovich, Juan Pablo",
+"aInDb": true,
+"bInDb": true,
+"hatQuoten": true,
+"quoten": {
+"winamax": [
+1.88,
+1.8
+]
+},
+"pausiert": [
+"winamax"
+],
+"pinnacle": [
+2.02,
+1.84
+],
+"maerkte": null,
+"tid": 53528,
+"p1Id": 221556,
+"p2Id": 113979,
+"pinQuelle": "propline",
+"sapId": 17727812,
+"landA": "BR",
+"landB": "AR",
+"runde": "Final",
+"gt": "Red clay",
+"form": {
+"a": {
+"spiele7": 4,
+"saetze7": 8,
+"games7": 74,
+"min7": 369,
+"minN": 4,
+"letztesMin": 115,
+"letztesGames": 23,
+"dreisatz7": 0,
+"siege7": 4,
+"letztes": "2026-12-19T16:00:00Z",
+"quali": false,
+"vorOrt": {
+"land": "BO",
+"tz": -4,
+"start": "2026-12-19T18:10:00Z",
+"turnier": "La Paz 2, Bolivia"
+}
+},
+"b": {
+"spiele7": 4,
+"saetze7": 10,
+"games7": 89,
+"min7": 428,
+"minN": 4,
+"letztesMin": 79,
+"letztesGames": 20,
+"dreisatz7": 2,
+"siege7": 4,
+"letztes": "2026-12-19T18:10:00Z",
+"quali": false,
+"vorOrt": {
+"land": "BO",
+"tz": -4,
+"start": "2026-12-19T16:00:00Z",
+"turnier": "La Paz 2, Bolivia"
+}
+}
+},
+"ort": {
+"land": "BO",
+"tz": -4
+},
+"rangA": 381,
+"rangB": 374
 }
 ]
 }
