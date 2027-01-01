@@ -1,56 +1,48 @@
 {
- "quelle": "Tennis Abstract – ATP Surface Speed Ratings 2023–2025, gewichtetes Mittel (neuere Jahre stärker), 1,00 = Tour-Schnitt, Asse bereinigt um Aufschläger/Returner – nur privat",
+ "quelle": "Tennis Abstract – ATP Surface Speed Ratings 2024–2024, gewichtetes Mittel (neuere Jahre stärker), 1,00 = Tour-Schnitt, Asse bereinigt um Aufschläger/Returner – nur privat",
  "url": "https://www.tennisabstract.com/cgi-bin/surface-speed.cgi",
  "jahre": [
-  2024,
-  2025,
-  2026
+  2024
  ],
- "stand": "2026-12-02",
+ "stand": "2027-01-01",
  "turniere": [
   {
-   "name": "Gstaad",
+   "name": "Santiago",
    "belag": "clay",
    "jahre": {
-    "2024": 0.79,
-    "2025": 1.06,
-    "2026": 0.9
+    "2024": 1.19
    },
-   "speed": 0.94,
-   "alias": []
-  },
-  {
-   "name": "Rio De Janeiro",
-   "belag": "clay",
-   "jahre": {
-    "2024": 0.67,
-    "2025": 0.91,
-    "2026": 0.95
-   },
-   "speed": 0.89,
+   "speed": 1.19,
    "alias": []
   },
   {
    "name": "Marrakech",
    "belag": "clay",
    "jahre": {
-    "2024": 0.9,
-    "2025": 0.78,
-    "2026": 0.91
+    "2024": 0.9
    },
-   "speed": 0.87,
+   "speed": 0.9,
    "alias": []
   },
   {
-   "name": "Santiago",
+   "name": "Hamburg",
    "belag": "clay",
    "jahre": {
-    "2024": 1.19,
-    "2025": 0.71,
-    "2026": 0.81
+    "2024": 0.89
    },
-   "speed": 0.84,
+   "speed": 0.89,
    "alias": []
+  },
+  {
+   "name": "Kitzbuhel",
+   "belag": "clay",
+   "jahre": {
+    "2024": 0.83
+   },
+   "speed": 0.83,
+   "alias": [
+    "Kitzbühel"
+   ]
   },
   {
    "name": "Lyon",
@@ -62,54 +54,21 @@
    "alias": []
   },
   {
-   "name": "Madrid Masters",
+   "name": "Houston",
    "belag": "clay",
    "jahre": {
-    "2024": 0.71,
-    "2025": 0.78,
-    "2026": 0.85
+    "2024": 0.8
    },
    "speed": 0.8,
-   "alias": [
-    "Madrid"
-   ]
+   "alias": []
   },
   {
-   "name": "Kitzbuhel",
+   "name": "Gstaad",
    "belag": "clay",
    "jahre": {
-    "2024": 0.83,
-    "2025": 0.8,
-    "2026": 0.76
+    "2024": 0.79
    },
    "speed": 0.79,
-   "alias": [
-    "Kitzbühel"
-   ]
-  },
-  {
-   "name": "Roland Garros",
-   "belag": "clay",
-   "jahre": {
-    "2024": 0.67,
-    "2025": 0.68,
-    "2026": 0.84
-   },
-   "speed": 0.76,
-   "alias": [
-    "French Open",
-    "Roland"
-   ]
-  },
-  {
-   "name": "Bastad",
-   "belag": "clay",
-   "jahre": {
-    "2024": 0.61,
-    "2025": 0.85,
-    "2026": 0.73
-   },
-   "speed": 0.75,
    "alias": []
   },
   {
@@ -122,74 +81,23 @@
    "alias": []
   },
   {
-   "name": "Houston",
+   "name": "Madrid Masters",
    "belag": "clay",
    "jahre": {
-    "2024": 0.8,
-    "2025": 0.76,
-    "2026": 0.66
+    "2024": 0.71
    },
-   "speed": 0.72,
-   "alias": []
-  },
-  {
-   "name": "Umag",
-   "belag": "clay",
-   "jahre": {
-    "2024": 0.55,
-    "2025": 0.8,
-    "2026": 0.69
-   },
-   "speed": 0.7,
-   "alias": []
-  },
-  {
-   "name": "Buenos Aires",
-   "belag": "clay",
-   "jahre": {
-    "2024": 0.67,
-    "2025": 0.9,
-    "2026": 0.54
-   },
-   "speed": 0.68,
-   "alias": []
-  },
-  {
-   "name": "Geneva",
-   "belag": "clay",
-   "jahre": {
-    "2024": 0.69,
-    "2025": 0.71,
-    "2026": 0.63
-   },
-   "speed": 0.67,
+   "speed": 0.71,
    "alias": [
-    "Genf"
-   ]
-  },
-  {
-   "name": "Munich",
-   "belag": "clay",
-   "jahre": {
-    "2024": 0.64,
-    "2025": 0.64,
-    "2026": 0.7
-   },
-   "speed": 0.67,
-   "alias": [
-    "Muenchen",
-    "München"
+    "Madrid"
    ]
   },
   {
    "name": "Rome Masters",
    "belag": "clay",
    "jahre": {
-    "2024": 0.7,
-    "2025": 0.6,
-    "2026": 0.65
+    "2024": 0.7
    },
-   "speed": 0.64,
+   "speed": 0.7,
    "alias": [
     "Rom",
     "Roma",
@@ -197,141 +105,181 @@
    ]
   },
   {
-   "name": "Hamburg",
+   "name": "Geneva",
    "belag": "clay",
    "jahre": {
-    "2024": 0.89,
-    "2025": 0.57,
-    "2026": 0.52
+    "2024": 0.69
    },
-   "speed": 0.6,
+   "speed": 0.69,
+   "alias": [
+    "Genf"
+   ]
+  },
+  {
+   "name": "Buenos Aires",
+   "belag": "clay",
+   "jahre": {
+    "2024": 0.67
+   },
+   "speed": 0.67,
+   "alias": []
+  },
+  {
+   "name": "Rio De Janeiro",
+   "belag": "clay",
+   "jahre": {
+    "2024": 0.67
+   },
+   "speed": 0.67,
+   "alias": []
+  },
+  {
+   "name": "Roland Garros",
+   "belag": "clay",
+   "jahre": {
+    "2024": 0.67
+   },
+   "speed": 0.67,
+   "alias": [
+    "French Open",
+    "Roland"
+   ]
+  },
+  {
+   "name": "Munich",
+   "belag": "clay",
+   "jahre": {
+    "2024": 0.64
+   },
+   "speed": 0.64,
+   "alias": [
+    "Muenchen",
+    "München"
+   ]
+  },
+  {
+   "name": "Barcelona",
+   "belag": "clay",
+   "jahre": {
+    "2024": 0.62
+   },
+   "speed": 0.62,
    "alias": []
   },
   {
    "name": "Monte Carlo Masters",
    "belag": "clay",
    "jahre": {
-    "2024": 0.61,
-    "2025": 0.55
+    "2024": 0.61
    },
-   "speed": 0.57,
+   "speed": 0.61,
    "alias": [
     "Monte Carlo",
     "Monte-Carlo"
    ]
   },
   {
-   "name": "Estoril",
+   "name": "Bastad",
    "belag": "clay",
    "jahre": {
-    "2024": 0.58,
-    "2026": 0.55
+    "2024": 0.61
    },
-   "speed": 0.56,
+   "speed": 0.61,
    "alias": []
   },
   {
-   "name": "Barcelona",
+   "name": "Estoril",
    "belag": "clay",
    "jahre": {
-    "2024": 0.62,
-    "2025": 0.57,
-    "2026": 0.54
+    "2024": 0.58
    },
-   "speed": 0.56,
+   "speed": 0.58,
+   "alias": []
+  },
+  {
+   "name": "Umag",
+   "belag": "clay",
+   "jahre": {
+    "2024": 0.55
+   },
+   "speed": 0.55,
    "alias": []
   },
   {
    "name": "Bucharest",
    "belag": "clay",
    "jahre": {
-    "2024": 0.54,
-    "2025": 0.43,
-    "2026": 0.54
+    "2024": 0.54
    },
-   "speed": 0.5,
+   "speed": 0.54,
    "alias": [
     "Bukarest"
    ]
   },
   {
-   "name": "Stuttgart",
-   "belag": "grass",
-   "jahre": {
-    "2024": 1.27,
-    "2025": 1.38,
-    "2026": 1.29
-   },
-   "speed": 1.32,
-   "alias": []
-  },
-  {
    "name": "Halle",
    "belag": "grass",
    "jahre": {
-    "2024": 1.35,
-    "2025": 1.24,
-    "2026": 1.16
+    "2024": 1.35
    },
-   "speed": 1.22,
+   "speed": 1.35,
    "alias": []
   },
   {
-   "name": "Queen's Club",
+   "name": "Stuttgart",
    "belag": "grass",
    "jahre": {
-    "2024": 1.24,
-    "2025": 1.35,
-    "2026": 1.03
+    "2024": 1.27
    },
-   "speed": 1.17,
-   "alias": [
-    "London",
-    "Queens"
-   ]
-  },
-  {
-   "name": "Mallorca",
-   "belag": "grass",
-   "jahre": {
-    "2024": 1.26,
-    "2025": 1.07,
-    "2026": 1.19
-   },
-   "speed": 1.16,
-   "alias": []
-  },
-  {
-   "name": "Wimbledon",
-   "belag": "grass",
-   "jahre": {
-    "2024": 1.19,
-    "2025": 1.09,
-    "2026": 1.1
-   },
-   "speed": 1.11,
+   "speed": 1.27,
    "alias": []
   },
   {
    "name": "Eastbourne",
    "belag": "grass",
    "jahre": {
-    "2024": 1.26,
-    "2025": 0.75,
-    "2026": 1.16
+    "2024": 1.26
    },
-   "speed": 1.04,
+   "speed": 1.26,
+   "alias": []
+  },
+  {
+   "name": "Mallorca",
+   "belag": "grass",
+   "jahre": {
+    "2024": 1.26
+   },
+   "speed": 1.26,
+   "alias": []
+  },
+  {
+   "name": "Queen's Club",
+   "belag": "grass",
+   "jahre": {
+    "2024": 1.24
+   },
+   "speed": 1.24,
+   "alias": [
+    "London",
+    "Queens"
+   ]
+  },
+  {
+   "name": "Wimbledon",
+   "belag": "grass",
+   "jahre": {
+    "2024": 1.19
+   },
+   "speed": 1.19,
    "alias": []
   },
   {
    "name": "s Hertogenbosch",
    "belag": "grass",
    "jahre": {
-    "2024": 0.92,
-    "2025": 0.99,
-    "2026": 0.95
+    "2024": 0.92
    },
-   "speed": 0.96,
+   "speed": 0.92,
    "alias": [
     "'s-Hertogenbosch",
     "Hertogenbosch"
@@ -347,39 +295,34 @@
    "alias": []
   },
   {
-   "name": "Tour Finals",
+   "name": "Basel",
    "belag": "hard",
    "jahre": {
-    "2024": 1.37,
-    "2025": 1.4,
-    "2026": 1.81
+    "2024": 1.48
    },
-   "speed": 1.6,
-   "alias": [
-    "ATP Finals",
-    "Nitto",
-    "Turin"
-   ]
+   "speed": 1.48,
+   "alias": []
   },
   {
-   "name": "Athens",
+   "name": "Chengdu",
    "belag": "hard",
    "jahre": {
-    "2025": 1.45
+    "2024": 1.45
    },
    "speed": 1.45,
-   "alias": [
-    "Athen"
-   ]
+   "alias": []
   },
   {
-   "name": "Paris",
+   "name": "Next Gen Finals",
    "belag": "hard",
    "jahre": {
-    "2026": 1.43
+    "2024": 1.39
    },
-   "alias": [],
-   "speed": 1.43
+   "speed": 1.39,
+   "alias": [
+    "Dschidda",
+    "Jeddah"
+   ]
   },
   {
    "name": "Antwerp",
@@ -391,47 +334,34 @@
    "alias": []
   },
   {
-   "name": "Chengdu",
+   "name": "Tour Finals",
    "belag": "hard",
    "jahre": {
-    "2024": 1.45,
-    "2025": 1.18,
-    "2026": 1.42
+    "2024": 1.37
    },
-   "speed": 1.34,
-   "alias": []
+   "speed": 1.37,
+   "alias": [
+    "ATP Finals",
+    "Nitto",
+    "Turin"
+   ]
   },
   {
-   "name": "Basel",
+   "name": "Brisbane",
    "belag": "hard",
    "jahre": {
-    "2024": 1.48,
-    "2025": 1.44,
-    "2026": 1.21
-   },
-   "speed": 1.33,
-   "alias": []
-  },
-  {
-   "name": "Hangzhou",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.11,
-    "2025": 1.38,
-    "2026": 1.33
-   },
-   "speed": 1.31,
-   "alias": []
-  },
-  {
-   "name": "Dallas",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.12,
-    "2025": 1.2,
-    "2026": 1.43
+    "2024": 1.3
    },
    "speed": 1.3,
+   "alias": []
+  },
+  {
+   "name": "Marseille",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.29
+   },
+   "speed": 1.29,
    "alias": []
   },
   {
@@ -439,17 +369,6 @@
    "belag": "hard",
    "jahre": {
     "2024": 1.28
-   },
-   "speed": 1.28,
-   "alias": []
-  },
-  {
-   "name": "Montpellier",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.0,
-    "2025": 1.09,
-    "2026": 1.5
    },
    "speed": 1.28,
    "alias": []
@@ -464,343 +383,268 @@
    "alias": []
   },
   {
-   "name": "Metz",
+   "name": "Rotterdam",
    "belag": "hard",
    "jahre": {
-    "2024": 1.03,
-    "2025": 1.34
+    "2024": 1.25
    },
-   "speed": 1.24,
+   "speed": 1.25,
    "alias": []
-  },
-  {
-   "name": "Lyon",
-   "belag": "hard",
-   "jahre": {
-    "2026": 1.24
-   },
-   "alias": [],
-   "speed": 1.24
-  },
-  {
-   "name": "Brussels",
-   "belag": "hard",
-   "jahre": {
-    "2025": 1.34,
-    "2026": 1.15
-   },
-   "speed": 1.23,
-   "alias": [
-    "Brüssel"
-   ]
-  },
-  {
-   "name": "Brisbane",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.3,
-    "2025": 1.27,
-    "2026": 1.14
-   },
-   "speed": 1.21,
-   "alias": []
-  },
-  {
-   "name": "Shanghai Masters",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.16,
-    "2025": 1.08,
-    "2026": 1.26
-   },
-   "speed": 1.18,
-   "alias": [
-    "Shanghai"
-   ]
-  },
-  {
-   "name": "Dubai",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.13,
-    "2025": 1.0,
-    "2026": 1.31
-   },
-   "speed": 1.18,
-   "alias": []
-  },
-  {
-   "name": "Hong Kong",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.08,
-    "2025": 1.31,
-    "2026": 1.1
-   },
-   "speed": 1.17,
-   "alias": []
-  },
-  {
-   "name": "Miami Masters",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.11,
-    "2025": 1.17,
-    "2026": 1.17
-   },
-   "speed": 1.16,
-   "alias": [
-    "Miami"
-   ]
   },
   {
    "name": "Washington",
    "belag": "hard",
    "jahre": {
-    "2024": 1.21,
-    "2025": 1.17,
-    "2026": 1.13
+    "2024": 1.21
    },
-   "speed": 1.16,
-   "alias": []
-  },
-  {
-   "name": "Delray Beach",
-   "belag": "hard",
-   "jahre": {
-    "2024": 0.97,
-    "2025": 1.09,
-    "2026": 1.27
-   },
-   "speed": 1.16,
-   "alias": []
-  },
-  {
-   "name": "Paris Masters",
-   "belag": "hard",
-   "jahre": {
-    "2025": 0.99
-   },
-   "speed": 1.15,
-   "alias": [
-    "Bercy",
-    "Paris"
-   ],
-   "ta_speed": 0.99,
-   "manuell": {
-    "jahr": 2026,
-    "grund": "2026 laut Turnier und Spielern deutlich schneller als 2025; eigene Auswertung der ersten Runden (Hold 82,8 %, TB 23 % je Satz)"
-   }
-  },
-  {
-   "name": "Vienna",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.15,
-    "2025": 1.25,
-    "2026": 1.07
-   },
-   "speed": 1.14,
-   "alias": [
-    "Wien"
-   ]
-  },
-  {
-   "name": "Cincinnati Masters",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.1,
-    "2025": 1.19,
-    "2026": 1.11
-   },
-   "speed": 1.14,
-   "alias": [
-    "Cincinnati"
-   ]
-  },
-  {
-   "name": "Marseille",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.29,
-    "2025": 1.05
-   },
-   "speed": 1.13,
-   "alias": []
-  },
-  {
-   "name": "Almaty",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.06,
-    "2025": 1.16,
-    "2026": 1.12
-   },
-   "speed": 1.12,
-   "alias": []
-  },
-  {
-   "name": "Australian Open",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.14,
-    "2025": 1.07,
-    "2026": 1.12
-   },
-   "speed": 1.11,
-   "alias": [
-    "Melbourne"
-   ]
-  },
-  {
-   "name": "United Cup",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.02,
-    "2025": 1.17,
-    "2026": 1.08
-   },
-   "speed": 1.1,
-   "alias": []
-  },
-  {
-   "name": "Stockholm",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.08,
-    "2025": 0.9,
-    "2026": 1.18
-   },
-   "speed": 1.07,
-   "alias": []
-  },
-  {
-   "name": "Winston-Salem",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.02,
-    "2025": 1.1,
-    "2026": 1.04
-   },
-   "speed": 1.06,
+   "speed": 1.21,
    "alias": []
   },
   {
    "name": "Tokyo",
    "belag": "hard",
    "jahre": {
-    "2024": 1.17,
-    "2025": 1.18,
-    "2026": 0.93
+    "2024": 1.17
    },
-   "speed": 1.05,
+   "speed": 1.17,
    "alias": []
+  },
+  {
+   "name": "Shanghai Masters",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.16
+   },
+   "speed": 1.16,
+   "alias": [
+    "Shanghai"
+   ]
+  },
+  {
+   "name": "Vienna",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.15
+   },
+   "speed": 1.15,
+   "alias": [
+    "Wien"
+   ]
+  },
+  {
+   "name": "Paris Masters",
+   "belag": "hard",
+   "jahre": {},
+   "alias": [
+    "Paris",
+    "Bercy"
+   ],
+   "ta_speed": null,
+   "speed": 1.15,
+   "manuell": {
+    "jahr": 2026,
+    "grund": "2026 laut Turnier und Spielern deutlich schneller als 2025; eigene Auswertung der ersten Runden (Hold 82,8 %, TB 23 % je Satz)"
+   }
+  },
+  {
+   "name": "Australian Open",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.14
+   },
+   "speed": 1.14,
+   "alias": [
+    "Melbourne"
+   ]
+  },
+  {
+   "name": "Dubai",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.13
+   },
+   "speed": 1.13,
+   "alias": []
+  },
+  {
+   "name": "Dallas",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.12
+   },
+   "speed": 1.12,
+   "alias": []
+  },
+  {
+   "name": "Miami Masters",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.11
+   },
+   "speed": 1.11,
+   "alias": [
+    "Miami"
+   ]
+  },
+  {
+   "name": "Hangzhou",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.11
+   },
+   "speed": 1.11,
+   "alias": []
+  },
+  {
+   "name": "Cincinnati Masters",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.1
+   },
+   "speed": 1.1,
+   "alias": [
+    "Cincinnati"
+   ]
   },
   {
    "name": "Adelaide",
    "belag": "hard",
    "jahre": {
-    "2024": 1.09,
-    "2025": 1.1,
-    "2026": 1.01
+    "2024": 1.09
    },
-   "speed": 1.05,
+   "speed": 1.09,
+   "alias": []
+  },
+  {
+   "name": "Stockholm",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.08
+   },
+   "speed": 1.08,
+   "alias": []
+  },
+  {
+   "name": "Hong Kong",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.08
+   },
+   "speed": 1.08,
+   "alias": []
+  },
+  {
+   "name": "Almaty",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.06
+   },
+   "speed": 1.06,
    "alias": []
   },
   {
    "name": "Auckland",
    "belag": "hard",
    "jahre": {
-    "2024": 1.05,
-    "2025": 0.93,
-    "2026": 1.13
+    "2024": 1.05
    },
    "speed": 1.05,
+   "alias": []
+  },
+  {
+   "name": "US Open",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.04
+   },
+   "speed": 1.04,
+   "alias": [
+    "New York"
+   ]
+  },
+  {
+   "name": "Metz",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.03
+   },
+   "speed": 1.03,
+   "alias": []
+  },
+  {
+   "name": "United Cup",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.02
+   },
+   "speed": 1.02,
+   "alias": []
+  },
+  {
+   "name": "Winston-Salem",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.02
+   },
+   "speed": 1.02,
+   "alias": []
+  },
+  {
+   "name": "Montpellier",
+   "belag": "hard",
+   "jahre": {
+    "2024": 1.0
+   },
+   "speed": 1.0,
+   "alias": []
+  },
+  {
+   "name": "Delray Beach",
+   "belag": "hard",
+   "jahre": {
+    "2024": 0.97
+   },
+   "speed": 0.97,
    "alias": []
   },
   {
    "name": "Beijing",
    "belag": "hard",
    "jahre": {
-    "2024": 0.89,
-    "2025": 1.05,
-    "2026": 1.04
+    "2024": 0.89
    },
-   "speed": 1.02,
+   "speed": 0.89,
    "alias": [
     "Peking"
-   ]
-  },
-  {
-   "name": "Next Gen Finals",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.39,
-    "2025": 0.81
-   },
-   "speed": 1.0,
-   "alias": [
-    "Dschidda",
-    "Jeddah"
-   ]
-  },
-  {
-   "name": "US Open",
-   "belag": "hard",
-   "jahre": {
-    "2024": 1.04,
-    "2025": 0.96,
-    "2026": 0.96
-   },
-   "speed": 0.97,
-   "alias": [
-    "New York"
    ]
   },
   {
    "name": "Acapulco",
    "belag": "hard",
    "jahre": {
-    "2024": 0.88,
-    "2025": 0.81,
-    "2026": 1.1
+    "2024": 0.88
    },
-   "speed": 0.97,
+   "speed": 0.88,
    "alias": []
   },
   {
    "name": "Indian Wells Masters",
    "belag": "hard",
    "jahre": {
-    "2024": 0.84,
-    "2025": 0.73,
-    "2026": 1.12
+    "2024": 0.84
    },
-   "speed": 0.94,
+   "speed": 0.84,
    "alias": [
     "Indian Wells"
    ]
   },
   {
-   "name": "Doha",
-   "belag": "hard",
-   "jahre": {
-    "2024": 0.77,
-    "2025": 1.07,
-    "2026": 0.89
-   },
-   "speed": 0.93,
-   "alias": []
-  },
-  {
    "name": "Canada Masters",
    "belag": "hard",
    "jahre": {
-    "2024": 0.83,
-    "2025": 1.02,
-    "2026": 0.86
+    "2024": 0.83
    },
-   "speed": 0.91,
+   "speed": 0.83,
    "alias": [
     "Canadian Open",
     "Montreal",
@@ -809,38 +653,31 @@
    ]
   },
   {
-   "name": "Rotterdam",
+   "name": "Doha",
    "belag": "hard",
    "jahre": {
-    "2024": 1.25,
-    "2025": 0.77,
-    "2026": 0.88
+    "2024": 0.77
    },
-   "speed": 0.9,
-   "alias": []
-  },
-  {
-   "name": "Los Cabos",
-   "belag": "hard",
-   "jahre": {
-    "2024": 0.74,
-    "2025": 1.01,
-    "2026": 0.55
-   },
-   "speed": 0.73,
+   "speed": 0.77,
    "alias": []
   },
   {
    "name": "Laver Cup",
    "belag": "hard",
    "jahre": {
-    "2024": 0.77,
-    "2025": 0.55,
-    "2026": 0.45
+    "2024": 0.77
    },
-   "speed": 0.54,
+   "speed": 0.77,
+   "alias": []
+  },
+  {
+   "name": "Los Cabos",
+   "belag": "hard",
+   "jahre": {
+    "2024": 0.74
+   },
+   "speed": 0.74,
    "alias": []
   }
- ],
- "tag": "2026-12-14"
+ ]
 }
