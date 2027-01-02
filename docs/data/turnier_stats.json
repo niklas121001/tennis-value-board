@@ -157,15 +157,15 @@
    "halle": false,
    "level": "250",
    "alias": [],
-   "n": 220,
-   "glatt": 0.641,
+   "n": 227,
+   "glatt": 0.63,
    "erwartet": 0.523,
-   "tb_satz": 0.25,
-   "saetze_schnitt": 2.36,
-   "tb_faktor": 1.16,
-   "erster_satz": 0.786,
-   "faktor_roh": 1.015,
-   "faktor": 1.006,
+   "tb_satz": 0.249,
+   "saetze_schnitt": 2.37,
+   "tb_faktor": 1.159,
+   "erster_satz": 0.784,
+   "faktor_roh": 0.997,
+   "faktor": 0.999,
    "jahre": {
     "2015": [
      27,
@@ -202,8 +202,15 @@
      20,
      22,
      70
+    ],
+    "2027": [
+     7,
+     2,
+     4,
+     19
     ]
-   }
+   },
+   "archiv_n": 7
   },
   "Hong Kong": {
    "name": "Hong Kong",
@@ -6740,5 +6747,5 @@
    }
   }
  },
- "stand_archiv": "2027-01-01"
+ "stand_archiv": "2027-01-02"
 }
